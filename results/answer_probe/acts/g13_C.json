@@ -1,0 +1,27 @@
+{
+ "tag": "g13",
+ "model": "m-a-p/1.3B-100B-GatedDeltaNet-pure",
+ "softmax_layers": [],
+ "n_linear": 24,
+ "conv_backend": "triton",
+ "checks": {
+  "C": {
+   "identity_max": 2.833709515925875e-07,
+   "plain_vs_seg_max": 2.288818359375e-05,
+   "pure_hid_vs_vis_act": 0.0,
+   "pure_hid_vs_vis_logit": 0.0,
+   "hide_changes_logits_min": 1000000000.0
+  }
+ },
+ "elapsed_C": 198.28053855895996,
+ "arms": [
+  "F_vis",
+  "F_hid",
+  "N_vis",
+  "N_hid"
+ ],
+ "n_items": 256,
+ "draws": [
+  "C"
+ ]
+}

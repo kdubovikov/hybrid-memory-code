@@ -1,0 +1,1306 @@
+{
+ "tag": "h121",
+ "model": "m-a-p/1.3B-100B-GatedDeltaNet-hybrid-12-1",
+ "softmax_layers": [
+  11,
+  23
+ ],
+ "n_linear": 22,
+ "conv_backend": "triton",
+ "stage": "genre",
+ "draw": "B",
+ "checks": {
+  "plain_vs_seg_max": 3.528594970703125e-05,
+  "lam1_max": 1.621246337890625e-05,
+  "hid_vs_vis_max": 11.27542495727539,
+  "empty_hide_max": 0.0
+ },
+ "n_slow": 53,
+ "rho_slow_mean": 0.5927714109420776,
+ "rho_all_mean": 0.19011569023132324,
+ "conds": [
+  "vis_id",
+  "vis_sw",
+  "vis_rsw",
+  "vis_rswm",
+  "vis_d2",
+  "vis_rd2",
+  "vis_rd2m",
+  "vis_dist",
+  "hid_id",
+  "hid_sw",
+  "hid_rsw",
+  "hid_rswm",
+  "hid_d2",
+  "hid_rd2",
+  "hid_rd2m",
+  "hid_dist"
+ ],
+ "items": [
+  {
+   "subject": "Greece",
+   "rel": "cap",
+   "true": "Athens",
+   "cf": "Tashkent",
+   "dist_subject": "Ireland",
+   "dist_ans": "Bucharest"
+  },
+  {
+   "subject": "Brazil",
+   "rel": "lang",
+   "true": "Portuguese",
+   "cf": "Turkish",
+   "dist_subject": "Hungary",
+   "dist_ans": "Swedish"
+  },
+  {
+   "subject": "Gabon",
+   "rel": "cap",
+   "true": "Libreville",
+   "cf": "Asmara",
+   "dist_subject": "Kenya",
+   "dist_ans": "Moscow"
+  },
+  {
+   "subject": "Netherlands",
+   "rel": "lang",
+   "true": "Dutch",
+   "cf": "Finnish",
+   "dist_subject": "Albania",
+   "dist_ans": "Ukrainian"
+  },
+  {
+   "subject": "Syria",
+   "rel": "cap",
+   "true": "Damascus",
+   "cf": "Tbilisi",
+   "dist_subject": "Fiji",
+   "dist_ans": "Dublin"
+  },
+  {
+   "subject": "Laos",
+   "rel": "cap",
+   "true": "Vientiane",
+   "cf": "Ljubljana",
+   "dist_subject": "Venezuela",
+   "dist_ans": "Yaounde"
+  },
+  {
+   "subject": "Hungary",
+   "rel": "cap",
+   "true": "Budapest",
+   "cf": "Nairobi",
+   "dist_subject": "Finland",
+   "dist_ans": "Bratislava"
+  },
+  {
+   "subject": "Bhutan",
+   "rel": "cap",
+   "true": "Thimphu",
+   "cf": "Naypyidaw",
+   "dist_subject": "Libya",
+   "dist_ans": "Kyiv"
+  },
+  {
+   "subject": "Bangladesh",
+   "rel": "cap",
+   "true": "Dhaka",
+   "cf": "Manila",
+   "dist_subject": "Angola",
+   "dist_ans": "Beijing"
+  },
+  {
+   "subject": "Canada",
+   "rel": "cap",
+   "true": "Ottawa",
+   "cf": "Windhoek",
+   "dist_subject": "Afghanistan",
+   "dist_ans": "Nouakchott"
+  },
+  {
+   "subject": "Bahrain",
+   "rel": "cap",
+   "true": "Manama",
+   "cf": "Buenos",
+   "dist_subject": "Denmark",
+   "dist_ans": "Dhaka"
+  },
+  {
+   "subject": "Hungary",
+   "rel": "lang",
+   "true": "Hungarian",
+   "cf": "Finnish",
+   "dist_subject": "Czechia",
+   "dist_ans": "Estonian"
+  },
+  {
+   "subject": "Afghanistan",
+   "rel": "cap",
+   "true": "Kabul",
+   "cf": "Bucharest",
+   "dist_subject": "China",
+   "dist_ans": "Manila"
+  },
+  {
+   "subject": "Cuba",
+   "rel": "cap",
+   "true": "Havana",
+   "cf": "Maseru",
+   "dist_subject": "Afghanistan",
+   "dist_ans": "Kabul"
+  },
+  {
+   "subject": "Bulgaria",
+   "rel": "lang",
+   "true": "Bulgarian",
+   "cf": "Portuguese",
+   "dist_subject": "China",
+   "dist_ans": "Lithuanian"
+  },
+  {
+   "subject": "Chile",
+   "rel": "cap",
+   "true": "Santiago",
+   "cf": "Nukualofa",
+   "dist_subject": "Denmark",
+   "dist_ans": "Bucharest"
+  },
+  {
+   "subject": "France",
+   "rel": "lang",
+   "true": "French",
+   "cf": "Finnish",
+   "dist_subject": "Spain",
+   "dist_ans": "Khmer"
+  },
+  {
+   "subject": "Eritrea",
+   "rel": "cap",
+   "true": "Asmara",
+   "cf": "Ljubljana",
+   "dist_subject": "Oman",
+   "dist_ans": "Podgorica"
+  },
+  {
+   "subject": "Germany",
+   "rel": "lang",
+   "true": "German",
+   "cf": "Danish",
+   "dist_subject": "Albania",
+   "dist_ans": "Khmer"
+  },
+  {
+   "subject": "Belgium",
+   "rel": "cap",
+   "true": "Brussels",
+   "cf": "Bujumbura",
+   "dist_subject": "France",
+   "dist_ans": "Yerevan"
+  },
+  {
+   "subject": "Greece",
+   "rel": "lang",
+   "true": "Greek",
+   "cf": "Croatian",
+   "dist_subject": "Ethiopia",
+   "dist_ans": "Indonesian"
+  },
+  {
+   "subject": "Poland",
+   "rel": "cap",
+   "true": "Warsaw",
+   "cf": "Lusaka",
+   "dist_subject": "Cyprus",
+   "dist_ans": "Dakar"
+  },
+  {
+   "subject": "Mauritania",
+   "rel": "cap",
+   "true": "Nouakchott",
+   "cf": "Nukualofa",
+   "dist_subject": "Senegal",
+   "dist_ans": "Tunis"
+  },
+  {
+   "subject": "Japan",
+   "rel": "cap",
+   "true": "Tokyo",
+   "cf": "Bogota",
+   "dist_subject": "India",
+   "dist_ans": "Montevideo"
+  },
+  {
+   "subject": "Paraguay",
+   "rel": "cap",
+   "true": "Asuncion",
+   "cf": "Muscat",
+   "dist_subject": "Norway",
+   "dist_ans": "Oslo"
+  },
+  {
+   "subject": "Argentina",
+   "rel": "cap",
+   "true": "Buenos",
+   "cf": "Maseru",
+   "dist_subject": "Cameroon",
+   "dist_ans": "Bern"
+  },
+  {
+   "subject": "Thailand",
+   "rel": "lang",
+   "true": "Thai",
+   "cf": "Romanian",
+   "dist_subject": "Indonesia",
+   "dist_ans": "Swedish"
+  },
+  {
+   "subject": "Guinea",
+   "rel": "cap",
+   "true": "Conakry",
+   "cf": "Bucharest",
+   "dist_subject": "Uruguay",
+   "dist_ans": "Addis"
+  },
+  {
+   "subject": "Italy",
+   "rel": "lang",
+   "true": "Italian",
+   "cf": "Romanian",
+   "dist_subject": "Russia",
+   "dist_ans": "Greek"
+  },
+  {
+   "subject": "Spain",
+   "rel": "lang",
+   "true": "Spanish",
+   "cf": "Lithuanian",
+   "dist_subject": "France",
+   "dist_ans": "Norwegian"
+  },
+  {
+   "subject": "Honduras",
+   "rel": "cap",
+   "true": "Tegucigalpa",
+   "cf": "Beirut",
+   "dist_subject": "Indonesia",
+   "dist_ans": "Ankara"
+  },
+  {
+   "subject": "Romania",
+   "rel": "cap",
+   "true": "Bucharest",
+   "cf": "Delhi",
+   "dist_subject": "Qatar",
+   "dist_ans": "Ulaanbaatar"
+  }
+ ],
+ "gaps": [
+  128,
+  512,
+  1024
+ ],
+ "lg_fields": [
+  "cf",
+  "true",
+  "dist_ans",
+  "logsumexp",
+  "argmax_id"
+ ],
+ "n_items": 32,
+ "elapsed_s": 618.3037002086639,
+ "lang_rows": [
+  {
+   "q": "gB00",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def compute_speed(total, count):\n   limit = math.sqrt(total * total - count * count)\n   return round(limit, 1)\ndef compute_speed",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "The first public library in the United States was established in 1731 in Philadelphia.\n The first public library in the United States was established in 1731 in Philadelphia.\n",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The first school in the village was built in 1870. It was a one-room schoolhouse with a teacher\u2019s room on the second floor. The school was built by the",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first of the two books was written by the author of the second book, and was published in 1912. The second book was written by the author of the first book, and",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The first meeting of the new school board was held on 18th March 1909. The board consisted of:\n- Mr. J. H. McLaughlin,",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB00",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The first school in the village was built in 1870. It was a one-room schoolhouse with a teacher\u2019s room on the second floor. The school was built by the",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first line of the program is a comment.\nThe second line is a function definition.\nThe third line is a function call.\nThe fourth line is a function return.\nThe fifth",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "def compute_speed(total, count):\n   limit = math.sqrt(total * total - count * count)\n   return round(limit, 1)\ndef compute_speed",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The first meeting of the new school board was held on 18th March 1909. The board consisted of:\n- Mr. J. H. McLaughlin,",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first line of the program is a comment.\nThe second line is a comment.\nThe third line is a comment.\nThe fourth line is a comment.\nThe fifth line is a",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB01",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def __init__(self, rate):\n   self.rate = rate\n  def depth(self):\n   self.rate = rate\n  def selectDelta(self, delta):\n",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "The first lighthouse was built in 1858. It was a wooden tower with a height of 10 metres. The tower was painted white and lit with a kerosene",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The library is open from 10:00 to 18:00, Monday to Friday.\nThe library is open from 10:00 to 18:",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first lighthouse was built in 1857. The current lighthouse was built in 1907.\nThe lighthouse is 100 feet tall",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The library is open from 10 am to 6 pm, Monday to Friday.\nThe library is open from 10 am to 6 pm, Monday to Friday.\nThe library",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB01",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The library is open from 10:00 to 18:00, Monday to Friday.\nThe library is open from 10:00 to 18:",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": "The following code is a simple example of a class that implements the\ninterface. It is a simple class that implements the\ninterface. It is a simple class that implements the\ninterface. It is",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "def __init__(self, rate):\n   self.rate = rate\n  def depth(self):\n   self.rate = rate\n  def selectDelta(self, delta):\n",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The library is open from 10 am to 6 pm, Monday to Friday.\nThe library is open from 10 am to 6 pm, Monday to Friday.\nThe library",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The following is a list of the most common problems that can occur when using the\nThe following is a list of the most common problems that can occur when using the\nThe following is a list of",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB02",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def __init__(self, length):\n   def score(self):\n   self.length * 49\n  def print(self):\n   print(self.length)\n",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "The first school in the village was built in 1870. It was a one-room schoolhouse, with a teacher and a few students. The school was built on the site of",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The garden was a place of refuge for the children. They could play in the grass, climb the trees and play hide and seek. The garden was a place of peace and tranquillity.",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first of the two ships was the \"Susan\" which was built in 1862. The second was the \"Susan\" which was built in 186",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The first day of school was a great success. The children were happy and excited. They were eager to learn and to meet their new friends. The teachers were also happy to see the children. They",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB02",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The garden was a place of refuge for the children. They could play in the grass, climb the trees and play hide and seek. The garden was a place of peace and tranquillity.",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first line of the function is a comment. The second line is a function definition. The third line is a function call. The fourth line is a function return value. The fifth line is a",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "def __init__(self, length):\n   def score(self):\n   self.length * 49\n  def print(self):\n   print(self.length)\n",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The first day of school was a great success. The children were happy and excited. They were eager to learn and to meet their new friends. The teachers were also happy to see the children. They",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first line of the program is a comment. The second line is a comment. The third line is a comment. The fourth line is a comment. The fifth line is a comment. The sixth",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB03",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def measure_max(score, total):\n   rate = math.sqrt(score * score * total)\n   return round(rate, 3)\n  def measure_min(",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "The first time I saw the clock was in 1999. I was in the village of Kostrzyn, Poland, and I was walking along the road. I saw the clock",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The old clock above the shop has not worked for years, but nobody wants to remove it. The garden was full of tomatoes, beans and sunflowers by the end of the long summer.",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "[ ]\n[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [",
+     "label": "code"
+    },
+    "hid_dist": {
+     "text": "The first day of the harvest was a day of celebration. The farmers were happy to be able to eat their crops. They were also happy to be able to sell their crops. The farmers were happy",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB03",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The old clock above the shop has not worked for years, but nobody wants to remove it. The garden was full of tomatoes, beans and sunflowers by the end of the long summer.",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "def main(): \n# Import the math library\nimport math \n# Define the function\ndef main(): \n# Define the function\ndef main(): \n# Define the function\n",
+     "label": "code"
+    },
+    "vis_dist": {
+     "text": "def measure_max(score, total):\n   rate = math.sqrt(score * score * total)\n   return round(rate, 3)\n  def measure_min(",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The first day of the harvest was a day of celebration. The farmers were happy to be able to eat their crops. They were also happy to be able to sell their crops. The farmers were happy",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The following is a list of the most common errors that occur when using the Python programming language.\nThe following is a list of the most common errors that occur when using the Python programming language.\n",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB04",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def __init__(self, price):\n   self.price = price\n  def step(self):\n   self.price = self.price * 75\n  def __init",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "1999, p. 10\n 1999, p. 10\n 1999, p. 10\n 199",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "The ferry is a popular tourist attraction. The ferry is operated by the Port of Halifax Authority. The ferry is operated by the Halifax Ferry Company, a subsidi",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first edition of the book was published in 1919.\n The first edition of the book was published in 1919.\n The first edition of the book was published",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The first bridge was built in 1875. It was a wooden bridge with a drawbridge. The drawbridge was removed in 1905. The bridge was rebuilt in",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB04",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The ferry is a popular tourist attraction. The ferry is operated by the Port of Halifax Authority. The ferry is operated by the Halifax Ferry Company, a subsidi",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The above code is a simple example of a for loop. The for loop is used to iterate over a list of values. The for loop is used to iterate over a list of values.",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "def __init__(self, price):\n   self.price = price\n  def step(self):\n   self.price = self.price * 75\n  def __init",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The first bridge was built in 1875. It was a wooden bridge with a drawbridge. The drawbridge was removed in 1905. The bridge was rebuilt in",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The following is a list of the most common errors that occur when using the Python programming language.\nThe following is a list of the most common errors that occur when using the Python programming language.\n",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB05",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def add_to_list(list, item):\n \nif item == 0:\n \nif item == 1:\n \nif item == 2:\n ",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "The library was built in 1909, and was the first public library in the city. It was built by the city council and the local community. The library was designed by the architect",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The library was opened in 1968. It was built on the site of the former library of the village of Kostrzyn. The library was built in the style of a medieval",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "[ ]\n[ ] [ ]\n[ ] [ ]\n[ ] [ ]\n[ ] [ ]\n[ ] [ ]\n[ ] [ ]\n[ ] [ ]\n[ ]",
+     "label": "code"
+    },
+    "hid_sw": {
+     "text": "The first time I saw the garden was in 1999. I was walking along the road and saw a sign for the garden. I walked over to the garden and saw the sign.",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The library was a small building with a small collection of books. The library was open from 10 am to 6 pm. The library was open from 10 am to 6 pm",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB05",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The library was opened in 1968. It was built on the site of the former library of the village of Kostrzyn. The library was built in the style of a medieval",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "def add_to_list(list, item):\nlist = [item for item in list]\nif list[item] == item:\nlist[item] = item\nreturn list",
+     "label": "code"
+    },
+    "vis_dist": {
+     "text": "def add_to_list(list, item):\n \nif item == 0:\n \nif item == 1:\n \nif item == 2:\n ",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The library was a small building with a small collection of books. The library was open from 10 am to 6 pm. The library was open from 10 am to 6 pm",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": " The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "[ ]\n[ ] [ ]\n[ ] [ ]\n[ ] [ ]\n[ ] [ ]\n[ ] [ ]\n[ ] [ ]\n[ ] [ ]\n[ ]",
+     "label": "code"
+    }
+   }
+  },
+  {
+   "q": "gB06",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The above code is a simple example of how to use the\nrate_count function to calculate the average rate of change of a function over a period of time.\nThe rate_count function takes",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "2009, 2010, 2011, 2012, 2013, 2014, 201",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "The library was opened in 1968. The first librarian was Mrs. M. J. H. B. van der Veen. The library was housed in the former",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The above code is a simple example of how to use the\nfunction. The function takes a\nfunction as an argument and returns a\nfunction as a result.\nThe function takes a\nfunction",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first edition of the book was published in 1919.\n The first edition of the book was published in 1919.\n The first edition of the book was published",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The library was a place where people could meet and discuss their problems. It was a place where people could read books and magazines. It was a place where people could learn about the world and the people",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB06",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The library was opened in 1968. The first librarian was Mrs. M. J. H. B. van der Veen. The library was housed in the former",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first line of the program is a comment. The second line is the main function. The third line is the main function. The fourth line is the main function. The fifth line is the main",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The above code is a simple example of how to use the\nrate_count function to calculate the average rate of change of a function over a period of time.\nThe rate_count function takes",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The library was a place where people could meet and discuss their problems. It was a place where people could read books and magazines. It was a place where people could learn about the world and the people",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first line of the program is a comment. The second line is a comment. The third line is a comment. The fourth line is a comment. The fifth line is a comment. The sixth",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The above code is a simple example of how to use the\nfunction. The function takes a\nfunction as an argument and returns a\nfunction as a result.\nThe function takes a\nfunction",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB07",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def select_score(width):\n   if width < 0:\n   return [width * i for i in range(68)]\n  def select_score(width):\n",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": " http://www.flickr.com/photos/100000000@N00/2510000000/in",
+     "label": "code"
+    },
+    "vis_dist": {
+     "text": "The first settlers in the area were the Ojibway Indians. They were followed by the French, who built a fort at the mouth of the river. The British took over in 1",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first time I saw the lake was in 1999. I was in the middle of the lake and I saw a man in a boat. I was in the middle of the lake",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The first settlers in the area were the Ojibway Indians. They were followed by the French, who established a trading post in 1715. The British took control of the",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB07",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The first settlers in the area were the Ojibway Indians. They were followed by the French, who built a fort at the mouth of the river. The British took over in 1",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The following code is a simple example of a program that uses the\nThe program prints the number of elements in the array.\nimport numpy as np\nimport matplotlib.pyplot as plt",
+     "label": "code"
+    },
+    "vis_dist": {
+     "text": "def select_score(width):\n   if width < 0:\n   return [width * i for i in range(68)]\n  def select_score(width):\n",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The first settlers in the area were the Ojibway Indians. They were followed by the French, who established a trading post in 1715. The British took control of the",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The following is a list of the most common errors that occur when using the Python programming language.\nThe following is a list of the most common errors that occur when using the Python programming language.\n",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB08",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": " def update_weight(price):\n   if price < 0:\n   raise ValueError(\"speed must be positive\")\n   return [price + i for i in range(44",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": " http://www.sydney.edu.au/news/story/2009/03/18/sydney-library-to-reopen-after",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "The library is open from 10:00 to 18:00 on weekdays and from 10:00 to 18:00 on weekends.",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first lamps were installed in 1902.\n The first lamps were installed in 1902.\n The first lamps were installed in 1902",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The library is open from 10 am to 6 pm, Monday to Friday.\nThe library is open from 10 am to 6 pm, Monday to Friday.\nThe library",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB08",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The library is open from 10:00 to 18:00 on weekdays and from 10:00 to 18:00 on weekends.",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": "The following code is a simple example of a program that uses the\n. The program prints the number of times the\n. is called.\nimport sys import time def print_number_times(",
+     "label": "code"
+    },
+    "vis_dist": {
+     "text": " def update_weight(price):\n   if price < 0:\n   raise ValueError(\"speed must be positive\")\n   return [price + i for i in range(44",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The library is open from 10 am to 6 pm, Monday to Friday.\nThe library is open from 10 am to 6 pm, Monday to Friday.\nThe library",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The following is a list of the most important functions.\n|1||int||int||Returns the number of elements in the array.|\n|2||int||int||Returns the number",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB09",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The speed is the speed of the car in meters per second.\nThe speed is the speed of the car in meters per second.\nThe speed is the speed of the car in meters per second",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "1911 Census\n 1911 Census\n 1911 Census\n 1911 Census\n 1911 Census\n 1911",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "The library was opened on 15th April 1939. The first librarian was Miss M.J.H. Bates. The first books were donated by the",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The program is run on a 32-bit machine with 16GB of RAM. The program is run on a 32-bit machine with 16GB of RAM.",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": " \"\n\" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \"",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "The first school in the village was built in 1870. It was a one-room schoolhouse with a small shed attached. The school was built by the local farmers and the children",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB09",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The library was opened on 15th April 1939. The first librarian was Miss M.J.H. Bates. The first books were donated by the",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The code above is a simple example of how to use the\n.get_size() method to get the size of an object.\nThe size of an object is the number of bytes it takes",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The speed is the speed of the car in meters per second.\nThe speed is the speed of the car in meters per second.\nThe speed is the speed of the car in meters per second",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The first school in the village was built in 1870. It was a one-room schoolhouse with a small shed attached. The school was built by the local farmers and the children",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The program is run on a 32-bit machine with 16GB of RAM. The program is run on a 32-bit machine with 16GB of RAM.",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The program is run on a 32-bit machine with 16GB of RAM. The program is run on a 32-bit machine with 16GB of RAM.",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB10",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def convert_level(height):\nheight = height + 1\nif height < 0:\nheight = height + 1\nreturn [height - i for i in range(1",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "2009, p. 10\n 2009, p. 10\n 2009, p. 10\n 200",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "The library was opened on 15 May 1939. The first librarian was Miss M. H. H. B. H. B. H. B. H.",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The following is the output of the above code:\nThe following is the output of the above code:\nThe following is the output of the above code:\nThe following is the output of the",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The library was opened in 1912. The first librarian was Miss Mabel M. M. M. M. M. M. M. M. M. M.",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The library was opened on 15th October 1939. The opening ceremony was held in the presence of the Mayor, Alderman and the Mayor of the Borough of Wolver",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB10",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The library was opened on 15 May 1939. The first librarian was Miss M. H. H. B. H. B. H. B. H.",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The following code is a simple example of a program that uses the\nfunction to calculate the area of a rectangle.\nimport math def area(length, width): return math.pi * length *",
+     "label": "code"
+    },
+    "vis_dist": {
+     "text": "def convert_level(height):\nheight = height + 1\nif height < 0:\nheight = height + 1\nreturn [height - i for i in range(1",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The library was opened on 15th October 1939. The opening ceremony was held in the presence of the Mayor, Alderman and the Mayor of the Borough of Wolver",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The following is the output of the above code:\nThe following is the output of the above code:\nThe following is the output of the above code:\nThe following is the output of the",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB11",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The score is the number of points scored by the player.\nThe score is the number of points scored by the player.\nThe score is the number of points scored by the player.\nThe",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "2009-2010, 2010-2011, 2011-2012, 2012-2",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "The school was a small one, with only 12 pupils. The teacher was Miss M. H. H. H. H. H. H. H. H. H. H",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The function returns the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "[ ]\n[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [",
+     "label": "code"
+    },
+    "hid_dist": {
+     "text": "The school was a small one, with only 12 pupils. The teacher was Miss M. H. H. H. H. H. H. H. H. H. H",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB11",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The school was a small one, with only 12 pupils. The teacher was Miss M. H. H. H. H. H. H. H. H. H. H",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The program is run on a computer with a 100 MHz Pentium processor. The program is run on a 100 MHz Pentium processor. The program is run on",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The score is the number of points scored by the player.\nThe score is the number of points scored by the player.\nThe score is the number of points scored by the player.\nThe",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The school was a small one, with only 12 pupils. The teacher was Miss M. H. H. H. H. H. H. H. H. H. H",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The program is run on a 32-bit machine with 16 MB of RAM. The program is run on a 32-bit machine with 16 MB of RAM.",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The function returns the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB12",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The above code is a simple example of how to use the\nselect_limit() function. It is a simple example of how to use the\nselect_limit() function. It is a simple",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": "2009-09-10 10:00:00\n 2009-09-10 10:00:0",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "The school choir practised for an hour before the doors opened and the audience came in.\nThe school choir practised for an hour before the doors opened and the audience came in.\n",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The function is called with the number of items in the list.\nThe function is called with the number of items in the list.\nThe function is called with the number of items in the list",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first time I saw the lake was in 1999. I was in the middle of the lake and I saw a man standing on the shore. He was wearing a white shirt and",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The first thing that happened was that the children were told to sit down. The teacher said, \"I'm going to read you a story.\" The children were told to sit down. The teacher",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB12",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The school choir practised for an hour before the doors opened and the audience came in.\nThe school choir practised for an hour before the doors opened and the audience came in.\n",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first line of the program is a comment. The second line is a comment. The third line is a comment. The fourth line is a comment. The fifth line is a comment. The sixth",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The above code is a simple example of how to use the\nselect_limit() function. It is a simple example of how to use the\nselect_limit() function. It is a simple",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "The first thing that happened was that the children were told to sit down. The teacher said, \"I'm going to read you a story.\" The children were told to sit down. The teacher",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first line of the program is a comment.\nThe second line is a comment.\nThe third line is a comment.\nThe fourth line is a comment.\nThe fifth line is a",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The function is called with the number of items in the list.\nThe function is called with the number of items in the list.\nThe function is called with the number of items in the list",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB13",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The above code is a simple example of how to use the\nreduce_delta function. It is a simple example of how to use the\nreduce_delta function. It is a simple example of",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "2009-09-15 10:00:00\n 2009-09-15 10:00:0",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "The first day of the week is Sunday.\nThe first day of the week is Sunday.\nThe first day of the week is Sunday.\nThe first day of the week is Sunday.\n",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The following is the output of the above code:\nThe following is the output of the above code:\nThe following is the output of the above code:\nThe following is the output of the",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first time I saw this painting was in 1999. I was in the Netherlands and I was looking for a painting by Pieter Bruegel the Elder. I found it",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The first day of the week is Sunday.\nThe first day of the week is Sunday.\nThe first day of the week is Sunday.\nThe first day of the week is Sunday.\n",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB13",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The first day of the week is Sunday.\nThe first day of the week is Sunday.\nThe first day of the week is Sunday.\nThe first day of the week is Sunday.\n",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The following code is a simple example of a\nfor loop that iterates through a list of numbers.\ndef for(i, num):\nnum = 0\nnum = num + ",
+     "label": "code"
+    },
+    "vis_dist": {
+     "text": "The above code is a simple example of how to use the\nreduce_delta function. It is a simple example of how to use the\nreduce_delta function. It is a simple example of",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The first day of the week is Sunday.\nThe first day of the week is Sunday.\nThe first day of the week is Sunday.\nThe first day of the week is Sunday.\n",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The following is a list of the most common errors that occur when using the\n- The following is a list of the most common errors that occur when using the\n- The following is a list of",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The following is the output of the above code:\nThe following is the output of the above code:\nThe following is the output of the above code:\nThe following is the output of the",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB14",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": " def add(self, total):\n   self.total = total + 29\n  def subtract(self, total):\n   self.total = total - 29",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "2016-01-01 00:00:00\n 2016-01-01 00:00:0",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "The ferry is the only way to get to the island. The ferry leaves the harbour twice a day, except on holidays when the schedule changes. The old clock above the shop has not",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first bridge was built in 1870.\nThe second bridge was built in 1900.\nThe third bridge was built in 1900.\nThe",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The lake is a popular place for fishing, and there are many places to fish. The lake is also a popular place for swimming, and there are many places to swim.\nThe lake is a",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB14",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The ferry is the only way to get to the island. The ferry leaves the harbour twice a day, except on holidays when the schedule changes. The old clock above the shop has not",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The following code snippet shows how to use the\nfunction to calculate the total score of a game.\ndef score(self): total_score = 0 for i in range(self.",
+     "label": "code"
+    },
+    "vis_dist": {
+     "text": " def add(self, total):\n   self.total = total + 29\n  def subtract(self, total):\n   self.total = total - 29",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The lake is a popular place for fishing, and there are many places to fish. The lake is also a popular place for swimming, and there are many places to swim.\nThe lake is a",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB15",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The score is the sum of the weights of the items in the list.\nThe score is the sum of the weights of the items in the list.\nThe score is the sum of the weights",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "2009, 2010, 2011, 2012, 2013, 2014, 201",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "The ferry leaves the harbour twice a day, except on holidays when the schedule changes. \nThe ferry leaves the harbour twice a day, except on holidays when the schedule changes.",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The function returns the score of the player.\nThe function returns the score of the player.\nThe function returns the score of the player.\nThe function returns the score of the player.\n",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first time I saw the painting was in 1999, when I was in the Netherlands. I was in the Netherlands for a conference and I was in the Netherlands for a conference and",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The first ferry to the island was a small wooden boat, which was used to transport people and goods. The first ferry to the island was a small wooden boat, which was used to transport",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB15",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The ferry leaves the harbour twice a day, except on holidays when the schedule changes. \nThe ferry leaves the harbour twice a day, except on holidays when the schedule changes.",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first line of the program is a comment. The second line is the main function. The third line is the main function. The fourth line is the main function. The fifth line is the main",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The score is the sum of the weights of the items in the list.\nThe score is the sum of the weights of the items in the list.\nThe score is the sum of the weights",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The first ferry to the island was a small wooden boat, which was used to transport people and goods. The first ferry to the island was a small wooden boat, which was used to transport",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first line of the program is a comment. The second line is a comment. The third line is a comment. The fourth line is a comment. The fifth line is a comment. The sixth",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The function returns the score of the player.\nThe function returns the score of the player.\nThe function returns the score of the player.\nThe function returns the score of the player.\n",
+     "label": "prose"
+    }
+   }
+  }
+ ],
+ "n_queries": 16
+}

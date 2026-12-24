@@ -1,0 +1,314 @@
+{
+ "tag": "h121",
+ "model": "m-a-p/1.3B-100B-GatedDeltaNet-hybrid-12-1",
+ "family": "gdn",
+ "softmax_layers": [
+  11,
+  23
+ ],
+ "n_linear": 22,
+ "conv_backend": "triton",
+ "conv_size": 4,
+ "draw": "A",
+ "conds": [
+  "vis_id",
+  "vis_dist",
+  "hid_id",
+  "hid_sw",
+  "hid_rsw",
+  "hid_rswm",
+  "hid_swC",
+  "hid_rC",
+  "hid_swSC",
+  "hid_rSC",
+  "hid_dist"
+ ],
+ "gaps": [
+  0,
+  128,
+  512,
+  1024
+ ],
+ "read": [
+  "cf",
+  "true",
+  "dist_ans",
+  "logsumexp",
+  "argmax_id"
+ ],
+ "items": [
+  {
+   "subject": "Germany",
+   "rel": "cap",
+   "true": "Berlin",
+   "cf": "Havana",
+   "dist_subject": "Mauritania",
+   "dist_ans": "Nouakchott"
+  },
+  {
+   "subject": "Turkey",
+   "rel": "cap",
+   "true": "Ankara",
+   "cf": "Brussels",
+   "dist_subject": "Bangladesh",
+   "dist_ans": "Nukualofa"
+  },
+  {
+   "subject": "Tanzania",
+   "rel": "lang",
+   "true": "Swahili",
+   "cf": "Hebrew",
+   "dist_subject": "Indonesia",
+   "dist_ans": "Romanian"
+  },
+  {
+   "subject": "Estonia",
+   "rel": "lang",
+   "true": "Estonian",
+   "cf": "Japanese",
+   "dist_subject": "Hungary",
+   "dist_ans": "Maltese"
+  },
+  {
+   "subject": "Zambia",
+   "rel": "cap",
+   "true": "Lusaka",
+   "cf": "Doha",
+   "dist_subject": "Oman",
+   "dist_ans": "Astana"
+  },
+  {
+   "subject": "Iran",
+   "rel": "lang",
+   "true": "Persian",
+   "cf": "Estonian",
+   "dist_subject": "Romania",
+   "dist_ans": "Ukrainian"
+  },
+  {
+   "subject": "Sudan",
+   "rel": "cap",
+   "true": "Khartoum",
+   "cf": "Manama",
+   "dist_subject": "Eritrea",
+   "dist_ans": "Tripoli"
+  },
+  {
+   "subject": "Croatia",
+   "rel": "lang",
+   "true": "Croatian",
+   "cf": "Slovak",
+   "dist_subject": "Georgia",
+   "dist_ans": "Polish"
+  },
+  {
+   "subject": "Rwanda",
+   "rel": "cap",
+   "true": "Kigali",
+   "cf": "Bamako",
+   "dist_subject": "Croatia",
+   "dist_ans": "Brussels"
+  },
+  {
+   "subject": "Venezuela",
+   "rel": "cap",
+   "true": "Caracas",
+   "cf": "Maseru",
+   "dist_subject": "Finland",
+   "dist_ans": "Bishkek"
+  },
+  {
+   "subject": "Russia",
+   "rel": "cap",
+   "true": "Moscow",
+   "cf": "Antananarivo",
+   "dist_subject": "Niger",
+   "dist_ans": "Muscat"
+  },
+  {
+   "subject": "Portugal",
+   "rel": "lang",
+   "true": "Portuguese",
+   "cf": "German",
+   "dist_subject": "Netherlands",
+   "dist_ans": "Kazakh"
+  },
+  {
+   "subject": "Latvia",
+   "rel": "cap",
+   "true": "Riga",
+   "cf": "Paris",
+   "dist_subject": "China",
+   "dist_ans": "Bucharest"
+  },
+  {
+   "subject": "Finland",
+   "rel": "cap",
+   "true": "Helsinki",
+   "cf": "Riga",
+   "dist_subject": "Madagascar",
+   "dist_ans": "Tunis"
+  },
+  {
+   "subject": "Namibia",
+   "rel": "cap",
+   "true": "Windhoek",
+   "cf": "Harare",
+   "dist_subject": "Pakistan",
+   "dist_ans": "Lome"
+  },
+  {
+   "subject": "Senegal",
+   "rel": "cap",
+   "true": "Dakar",
+   "cf": "Dushanbe",
+   "dist_subject": "Peru",
+   "dist_ans": "Buenos"
+  },
+  {
+   "subject": "Tunisia",
+   "rel": "cap",
+   "true": "Tunis",
+   "cf": "Montevideo",
+   "dist_subject": "Iran",
+   "dist_ans": "Asmara"
+  },
+  {
+   "subject": "Norway",
+   "rel": "lang",
+   "true": "Norwegian",
+   "cf": "Persian",
+   "dist_subject": "Finland",
+   "dist_ans": "German"
+  },
+  {
+   "subject": "Egypt",
+   "rel": "cap",
+   "true": "Cairo",
+   "cf": "Yaounde",
+   "dist_subject": "Canada",
+   "dist_ans": "Hanoi"
+  },
+  {
+   "subject": "Madagascar",
+   "rel": "cap",
+   "true": "Antananarivo",
+   "cf": "Manila",
+   "dist_subject": "Latvia",
+   "dist_ans": "Gaborone"
+  },
+  {
+   "subject": "Spain",
+   "rel": "cap",
+   "true": "Madrid",
+   "cf": "Port",
+   "dist_subject": "Egypt",
+   "dist_ans": "Lisbon"
+  },
+  {
+   "subject": "Ukraine",
+   "rel": "lang",
+   "true": "Ukrainian",
+   "cf": "Czech",
+   "dist_subject": "Romania",
+   "dist_ans": "Vietnamese"
+  },
+  {
+   "subject": "Togo",
+   "rel": "cap",
+   "true": "Lome",
+   "cf": "Nouakchott",
+   "dist_subject": "Serbia",
+   "dist_ans": "Bangkok"
+  },
+  {
+   "subject": "Georgia",
+   "rel": "cap",
+   "true": "Tbilisi",
+   "cf": "Helsinki",
+   "dist_subject": "Madagascar",
+   "dist_ans": "Bratislava"
+  },
+  {
+   "subject": "Liberia",
+   "rel": "cap",
+   "true": "Monrovia",
+   "cf": "Montevideo",
+   "dist_subject": "Albania",
+   "dist_ans": "Astana"
+  },
+  {
+   "subject": "Cameroon",
+   "rel": "cap",
+   "true": "Yaounde",
+   "cf": "Podgorica",
+   "dist_subject": "Tajikistan",
+   "dist_ans": "Banjul"
+  },
+  {
+   "subject": "Gambia",
+   "rel": "cap",
+   "true": "Banjul",
+   "cf": "Valletta",
+   "dist_subject": "Colombia",
+   "dist_ans": "Thimphu"
+  },
+  {
+   "subject": "Lesotho",
+   "rel": "cap",
+   "true": "Maseru",
+   "cf": "Athens",
+   "dist_subject": "France",
+   "dist_ans": "Tripoli"
+  },
+  {
+   "subject": "Nepal",
+   "rel": "lang",
+   "true": "Nepali",
+   "cf": "Indonesian",
+   "dist_subject": "Iceland",
+   "dist_ans": "Japanese"
+  },
+  {
+   "subject": "Malta",
+   "rel": "cap",
+   "true": "Valletta",
+   "cf": "Yerevan",
+   "dist_subject": "Portugal",
+   "dist_ans": "Montevideo"
+  },
+  {
+   "subject": "Denmark",
+   "rel": "lang",
+   "true": "Danish",
+   "cf": "Nepali",
+   "dist_subject": "Georgia",
+   "dist_ans": "Norwegian"
+  },
+  {
+   "subject": "Croatia",
+   "rel": "cap",
+   "true": "Zagreb",
+   "cf": "Harare",
+   "dist_subject": "Slovakia",
+   "dist_ans": "Lome"
+  }
+ ],
+ "n_items": 32,
+ "checks": {
+  "plain_vs_seg_max": 2.956390380859375e-05,
+  "lam1_max": 6.198883056640625e-06,
+  "empty_hide_max": 0.0,
+  "hid_vs_vis_max": 9.742547035217285,
+  "noop_C_max": 0.0,
+  "noop_SC_max": 0.0,
+  "repro_zk4": {
+   "hid_id": 0.0,
+   "hid_sw": 0.0,
+   "hid_rsw": 0.0,
+   "hid_rswm": 0.0
+  }
+ },
+ "checks_pass": true,
+ "elapsed_s": 279.1634020805359
+}

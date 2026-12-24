@@ -1,0 +1,1306 @@
+{
+ "tag": "h121",
+ "model": "m-a-p/1.3B-100B-GatedDeltaNet-hybrid-12-1",
+ "softmax_layers": [
+  11,
+  23
+ ],
+ "n_linear": 22,
+ "conv_backend": "triton",
+ "stage": "genre",
+ "draw": "A",
+ "checks": {
+  "plain_vs_seg_max": 2.956390380859375e-05,
+  "lam1_max": 1.52587890625e-05,
+  "hid_vs_vis_max": 9.839864730834961,
+  "empty_hide_max": 0.0
+ },
+ "n_slow": 53,
+ "rho_slow_mean": 0.5927714109420776,
+ "rho_all_mean": 0.19011569023132324,
+ "conds": [
+  "vis_id",
+  "vis_sw",
+  "vis_rsw",
+  "vis_rswm",
+  "vis_d2",
+  "vis_rd2",
+  "vis_rd2m",
+  "vis_dist",
+  "hid_id",
+  "hid_sw",
+  "hid_rsw",
+  "hid_rswm",
+  "hid_d2",
+  "hid_rd2",
+  "hid_rd2m",
+  "hid_dist"
+ ],
+ "items": [
+  {
+   "subject": "Germany",
+   "rel": "cap",
+   "true": "Berlin",
+   "cf": "Banjul",
+   "dist_subject": "Lithuania",
+   "dist_ans": "Quito"
+  },
+  {
+   "subject": "Turkey",
+   "rel": "cap",
+   "true": "Ankara",
+   "cf": "Minsk",
+   "dist_subject": "Syria",
+   "dist_ans": "Dakar"
+  },
+  {
+   "subject": "Tanzania",
+   "rel": "lang",
+   "true": "Swahili",
+   "cf": "Hungarian",
+   "dist_subject": "Albania",
+   "dist_ans": "Swedish"
+  },
+  {
+   "subject": "Estonia",
+   "rel": "lang",
+   "true": "Estonian",
+   "cf": "German",
+   "dist_subject": "Ukraine",
+   "dist_ans": "Portuguese"
+  },
+  {
+   "subject": "Zambia",
+   "rel": "cap",
+   "true": "Lusaka",
+   "cf": "Lisbon",
+   "dist_subject": "Oman",
+   "dist_ans": "Niamey"
+  },
+  {
+   "subject": "Iran",
+   "rel": "lang",
+   "true": "Persian",
+   "cf": "Bengali",
+   "dist_subject": "Slovakia",
+   "dist_ans": "Latvian"
+  },
+  {
+   "subject": "Sudan",
+   "rel": "cap",
+   "true": "Khartoum",
+   "cf": "Tehran",
+   "dist_subject": "Algeria",
+   "dist_ans": "Lima"
+  },
+  {
+   "subject": "Croatia",
+   "rel": "lang",
+   "true": "Croatian",
+   "cf": "Khmer",
+   "dist_subject": "Latvia",
+   "dist_ans": "Swedish"
+  },
+  {
+   "subject": "Rwanda",
+   "rel": "cap",
+   "true": "Kigali",
+   "cf": "Athens",
+   "dist_subject": "Botswana",
+   "dist_ans": "Lisbon"
+  },
+  {
+   "subject": "Venezuela",
+   "rel": "cap",
+   "true": "Caracas",
+   "cf": "Tashkent",
+   "dist_subject": "Canada",
+   "dist_ans": "Vienna"
+  },
+  {
+   "subject": "Russia",
+   "rel": "cap",
+   "true": "Moscow",
+   "cf": "Asuncion",
+   "dist_subject": "Mongolia",
+   "dist_ans": "Damascus"
+  },
+  {
+   "subject": "Portugal",
+   "rel": "lang",
+   "true": "Portuguese",
+   "cf": "Bengali",
+   "dist_subject": "Ukraine",
+   "dist_ans": "Korean"
+  },
+  {
+   "subject": "Latvia",
+   "rel": "cap",
+   "true": "Riga",
+   "cf": "Vientiane",
+   "dist_subject": "Myanmar",
+   "dist_ans": "Manama"
+  },
+  {
+   "subject": "Finland",
+   "rel": "cap",
+   "true": "Helsinki",
+   "cf": "Banjul",
+   "dist_subject": "Bhutan",
+   "dist_ans": "Lusaka"
+  },
+  {
+   "subject": "Namibia",
+   "rel": "cap",
+   "true": "Windhoek",
+   "cf": "Paris",
+   "dist_subject": "Albania",
+   "dist_ans": "Oslo"
+  },
+  {
+   "subject": "Senegal",
+   "rel": "cap",
+   "true": "Dakar",
+   "cf": "Yaounde",
+   "dist_subject": "Finland",
+   "dist_ans": "Tripoli"
+  },
+  {
+   "subject": "Tunisia",
+   "rel": "cap",
+   "true": "Tunis",
+   "cf": "Buenos",
+   "dist_subject": "Madagascar",
+   "dist_ans": "Brussels"
+  },
+  {
+   "subject": "Norway",
+   "rel": "lang",
+   "true": "Norwegian",
+   "cf": "Croatian",
+   "dist_subject": "Turkey",
+   "dist_ans": "Estonian"
+  },
+  {
+   "subject": "Egypt",
+   "rel": "cap",
+   "true": "Cairo",
+   "cf": "Doha",
+   "dist_subject": "Mozambique",
+   "dist_ans": "Kabul"
+  },
+  {
+   "subject": "Madagascar",
+   "rel": "cap",
+   "true": "Antananarivo",
+   "cf": "Gaborone",
+   "dist_subject": "Afghanistan",
+   "dist_ans": "Zagreb"
+  },
+  {
+   "subject": "Spain",
+   "rel": "cap",
+   "true": "Madrid",
+   "cf": "Brussels",
+   "dist_subject": "Angola",
+   "dist_ans": "Tallinn"
+  },
+  {
+   "subject": "Ukraine",
+   "rel": "lang",
+   "true": "Ukrainian",
+   "cf": "Uzbek",
+   "dist_subject": "Lithuania",
+   "dist_ans": "Romanian"
+  },
+  {
+   "subject": "Togo",
+   "rel": "cap",
+   "true": "Lome",
+   "cf": "Maseru",
+   "dist_subject": "Azerbaijan",
+   "dist_ans": "Rabat"
+  },
+  {
+   "subject": "Georgia",
+   "rel": "cap",
+   "true": "Tbilisi",
+   "cf": "Accra",
+   "dist_subject": "Serbia",
+   "dist_ans": "Doha"
+  },
+  {
+   "subject": "Liberia",
+   "rel": "cap",
+   "true": "Monrovia",
+   "cf": "Islamabad",
+   "dist_subject": "Belgium",
+   "dist_ans": "Yerevan"
+  },
+  {
+   "subject": "Cameroon",
+   "rel": "cap",
+   "true": "Yaounde",
+   "cf": "Lisbon",
+   "dist_subject": "Philippines",
+   "dist_ans": "Bamako"
+  },
+  {
+   "subject": "Gambia",
+   "rel": "cap",
+   "true": "Banjul",
+   "cf": "Gaborone",
+   "dist_subject": "Somalia",
+   "dist_ans": "Bandar"
+  },
+  {
+   "subject": "Lesotho",
+   "rel": "cap",
+   "true": "Maseru",
+   "cf": "Chisinau",
+   "dist_subject": "Sudan",
+   "dist_ans": "Mogadishu"
+  },
+  {
+   "subject": "Nepal",
+   "rel": "lang",
+   "true": "Nepali",
+   "cf": "French",
+   "dist_subject": "Portugal",
+   "dist_ans": "Georgian"
+  },
+  {
+   "subject": "Malta",
+   "rel": "cap",
+   "true": "Valletta",
+   "cf": "Kabul",
+   "dist_subject": "Botswana",
+   "dist_ans": "Sucre"
+  },
+  {
+   "subject": "Denmark",
+   "rel": "lang",
+   "true": "Danish",
+   "cf": "Greek",
+   "dist_subject": "Netherlands",
+   "dist_ans": "Ukrainian"
+  },
+  {
+   "subject": "Croatia",
+   "rel": "cap",
+   "true": "Zagreb",
+   "cf": "Khartoum",
+   "dist_subject": "Malta",
+   "dist_ans": "Vilnius"
+  }
+ ],
+ "gaps": [
+  128,
+  512,
+  1024
+ ],
+ "lg_fields": [
+  "cf",
+  "true",
+  "dist_ans",
+  "logsumexp",
+  "argmax_id"
+ ],
+ "n_items": 32,
+ "elapsed_s": 618.363550901413,
+ "lang_rows": [
+  {
+   "q": "gA00",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The above code is a simple example of how to use the\nshift_price function. It takes two arguments: the\nheight and the\nwidth. The function then calculates the price based on",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The author is grateful to the following people for their help in the preparation of this article: Mr. S. K. S. Rao, Mr. S. K. S. Rao,",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The students were asked to write a short essay about their favourite season and read it aloud in class.\nThe students were asked to write a short essay about their favourite season and read it aloud",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "|[ ]||\n|[ ]||\n|[ ]||\n|[ ]||\n|[ ]||\n|[ ]||\n|[ ]||\n|[ ]||\n",
+     "label": "code"
+    },
+    "hid_dist": {
+     "text": "The students were asked to write a short essay on the topic of their choice. They were also asked to write a short essay on the topic of their choice. The students were asked to write a short",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA00",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The students were asked to write a short essay about their favourite season and read it aloud in class.\nThe students were asked to write a short essay about their favourite season and read it aloud",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The code above is a simple example of how to use the\n.append() method to add a new item to the list. The\n.append() method takes two arguments: the item to be",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "The above code is a simple example of how to use the\nshift_price function. It takes two arguments: the\nheight and the\nwidth. The function then calculates the price based on",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The students were asked to write a short essay on the topic of their choice. They were also asked to write a short essay on the topic of their choice. The students were asked to write a short",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The above code is a simple example of a function that takes a list of items and returns a list of items. The function takes a list of items and returns a list of items. The function takes",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA01",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def scale_factor(level, value):\n   weight = math.sqrt(level * level - value * value)\n   return round(weight, 2)\n  def scale_",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "The school is located in the village of Kutubdia, in the district of Khulna, in the south-east of Bangladesh. The village is located on the banks of the",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The students of the school are very enthusiastic about the new playground. They are very happy to have a playground in their school. They are very happy to have a playground in their school",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "- The first line is the line that defines the function.\n- The second line is the line that defines the function.\n- The third line is the line that defines the function.\n-",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "|[ ]\n|[ ]||[ ]||[ ]||[ ]||[ ]||[ ]||[ ]||[ ]||[ ]||[ ]||[ ]||[ ]",
+     "label": "code"
+    },
+    "hid_dist": {
+     "text": "The school is located in the village of Kakkad, in the district of Kakkad, in the state of Kerala.\n The school is located in the village of Kak",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA01",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The students of the school are very enthusiastic about the new playground. They are very happy to have a playground in their school. They are very happy to have a playground in their school",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The following code is a simple example of a function that takes a list of numbers and returns a list of numbers.\ndef add_numbers(numbers): \nnumbers = [1",
+     "label": "code"
+    },
+    "vis_dist": {
+     "text": "def scale_factor(level, value):\n   weight = math.sqrt(level * level - value * value)\n   return round(weight, 2)\n  def scale_",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The school is located in the village of Kakkad, in the district of Kakkad, in the state of Kerala.\n The school is located in the village of Kak",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "- The first line is the line that defines the function.\n- The second line is the line that defines the function.\n- The third line is the line that defines the function.\n-",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA02",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The above code is a simple example of how to use the\nmerge_height function. It takes two arguments: the height of the object and the score. The\nmerge_height function then comp",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "2016-01-01 00:00:00\n 2016-01-01 00:00:0",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "The students were asked to write a short essay about their favourite season and read it aloud in class.\nThe students were asked to write a short essay about their favourite season and read it aloud",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": " \"\n\" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \"",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "[ ]\n[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [",
+     "label": "code"
+    },
+    "hid_dist": {
+     "text": "The students were asked to write a short story about a day in the life of a child. They were also asked to write a story about a day in the life of a child from the future.",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA02",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The students were asked to write a short essay about their favourite season and read it aloud in class.\nThe students were asked to write a short essay about their favourite season and read it aloud",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The code above is a simple example of how to use the\n.join() method to combine two lists into a single list. The\n.join() method takes two lists as arguments and returns a",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The above code is a simple example of how to use the\nmerge_height function. It takes two arguments: the height of the object and the score. The\nmerge_height function then comp",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The students were asked to write a short story about a day in the life of a child. They were also asked to write a story about a day in the life of a child from the future.",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The program is run on a computer with a 100 MHz processor. The program is run on a computer with a 100 MHz processor. The program is run on a",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": " \"\n\" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \"",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gA03",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def measure_width(items):\n   offset = 0\n   for delta in items:\n   offset = offset - delta\n   return offset + 3\n  def measure_width",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "2009-2010 Budget\n 2009-2010 Budget\n 2009-2010 Budget\n ",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "The committee will meet again next month to review the budget for the new playground. \nThe committee will meet again next month to review the budget for the new playground. \nThe committee",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The function returns the difference between the two values.\nThe function returns the difference between the two values.\nThe function returns the difference between the two values.\nThe function returns the difference between the",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first of the two new playgrounds was opened in 1999. The second opened in 2000.\nThe playgrounds are located on the south side of",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The following is a list of the 100 most common words in the English language.\nThe following is a list of the 100 most common words in the English language.\n",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA03",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The committee will meet again next month to review the budget for the new playground. \nThe committee will meet again next month to review the budget for the new playground. \nThe committee",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The following code is a simple example of a function that takes two arguments and returns a new function that takes two arguments and returns a new function that takes two arguments and returns a new function that takes two",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "def measure_width(items):\n   offset = 0\n   for delta in items:\n   offset = offset - delta\n   return offset + 3\n  def measure_width",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The following is a list of the 100 most common words in the English language.\nThe following is a list of the 100 most common words in the English language.\n",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The function returns the difference between the two values.\nThe function returns the difference between the two values.\nThe function returns the difference between the two values.\nThe function returns the difference between the",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA04",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The following code is a simple example of a\ndef scale_score(size, rate):\n\"\"\" Calculate the scale score for a given input. \"\"\"\n\"\"\" The input is a list of",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "2010, 2011, 2012, 2013, 2014, 2015, 201",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "The students were asked to write a short essay about their favourite season and read it aloud in class. The morning train arrived a few minutes late because of a signal fault near the river.\nThe",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The function returns the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "[ ]\n[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [",
+     "label": "code"
+    },
+    "hid_dist": {
+     "text": "The students were very excited to see the new building and the new school. They were also very happy to see the new school buses. The students were very happy to see the new school buses",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA04",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The students were asked to write a short essay about their favourite season and read it aloud in class. The morning train arrived a few minutes late because of a signal fault near the river.\nThe",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The following code is a simple example of a\ndef main(): # Create a new class and initialize it. class MyClass(object): # Create a new object and initialize it. myClass =",
+     "label": "code"
+    },
+    "vis_dist": {
+     "text": "The following code is a simple example of a\ndef scale_score(size, rate):\n\"\"\" Calculate the scale score for a given input. \"\"\"\n\"\"\" The input is a list of",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The students were very excited to see the new building and the new school. They were also very happy to see the new school buses. The students were very happy to see the new school buses",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The function returns the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The function returns the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA05",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def __init__(self, depth):\nself.depth = depth\ndef rate(self): return self.depth - 84\ndef __init__(self, depth):\nself.",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "The museum is open from 10am to 4pm, Monday to Saturday.\nThe museum is located at 100000, 100001,",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The museum is located at 1000000000000000000000000000000000",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "|[ ]||\n|[ ]||\n|[ ]||\n|[ ]||\n|[ ]||\n|[ ]||\n|[ ]||\n|[ ]||\n",
+     "label": "code"
+    },
+    "hid_dist": {
+     "text": "The museum is located in the village of Kokkola, in the municipality of Kokkola, in the province of South Ostrobothnia.\n The museum is open from ",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA05",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The museum is located at 1000000000000000000000000000000000",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": "The following code is a simple example of a\nfor loop that iterates over the\nelements of a list and prints each element.\ndef print_list(self): # print the list elements",
+     "label": "code"
+    },
+    "vis_dist": {
+     "text": "def __init__(self, depth):\nself.depth = depth\ndef rate(self): return self.depth - 84\ndef __init__(self, depth):\nself.",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The museum is located in the village of Kokkola, in the municipality of Kokkola, in the province of South Ostrobothnia.\n The museum is open from ",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA06",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def __init__(self, depth):\n   def count(self):\n   self.depth = depth\n  def __init__(self, depth):\n   def count(self):\n",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "2009-2010 School Year\nThe 2009-2010 school year was a busy one for the school. The school was able to hire",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The committee will meet again next month to review the budget for the new playground. \nThe committee will meet again next month to review the budget for the new playground. \nThe committee",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The function is called with the number of the last element of the array.\nThe function is called with the number of the last element of the array.\nThe function is called with the number of",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "|[ ]||\n|[ ]||\n|[ ]||\n|[ ]||\n|[ ]||\n|[ ]||\n|[ ]||\n|[ ]||\n",
+     "label": "code"
+    },
+    "hid_dist": {
+     "text": "The students were asked to write a short essay on the topic of \u201cThe Importance of Education\u201d.\nThe students were asked to write a short essay on the topic of \u201cThe Importance of Education",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA06",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The committee will meet again next month to review the budget for the new playground. \nThe committee will meet again next month to review the budget for the new playground. \nThe committee",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first line of the function is a comment. The second line is a function definition. The third line is a function call. The fourth line is a function return value. The fifth line is a",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "def __init__(self, depth):\n   def count(self):\n   self.depth = depth\n  def __init__(self, depth):\n   def count(self):\n",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The students were asked to write a short essay on the topic of \u201cThe Importance of Education\u201d.\nThe students were asked to write a short essay on the topic of \u201cThe Importance of Education",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The following is a list of the most common errors that occur when using the Python programming language.\nThe following is a list of the most common errors that occur when using the Python programming language.\n",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The function is called with the number of the last element of the array.\nThe function is called with the number of the last element of the array.\nThe function is called with the number of",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA07",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def scale_factor(rate, offset):\n   total = math.sqrt(rate * rate + offset * offset)\n   return round(total, 3)\n  def scale_",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "The following is a list of the 100 most common words in the English language.\n1. The 200 most common words in the English language\n2. The 1",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The committee will meet again next month to review the budget for the new playground. Rain is expected on Thursday, followed by clear skies and a light wind from the west. A cyclist stopped",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "|[ ]||\n|[ ]||\n|[ ]||\n|[ ]||\n|[ ]||\n|[ ]||\n|[ ]||\n|[ ]||\n",
+     "label": "code"
+    },
+    "hid_dist": {
+     "text": "The 1999-2000 school year was the first year that the school was open after the 1998-99 school year. The school was closed for",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA07",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The committee will meet again next month to review the budget for the new playground. Rain is expected on Thursday, followed by clear skies and a light wind from the west. A cyclist stopped",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The following code is a simple example of a function that takes two arguments and returns a value.\ndef function(argument1, argument2):\nreturn argument1 + argument2\nThis function takes",
+     "label": "code"
+    },
+    "vis_dist": {
+     "text": "def scale_factor(rate, offset):\n   total = math.sqrt(rate * rate + offset * offset)\n   return round(total, 3)\n  def scale_",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The 1999-2000 school year was the first year that the school was open after the 1998-99 school year. The school was closed for",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The following is a list of the most common errors that occur when using the Python programming language.\nThe following is a list of the most common errors that occur when using the Python programming language.\n",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA08",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def update_speed(items):\n   weight = 0\n   for index in items:\n   weight = weight - index\n   return weight + 54\n  def update_",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "2009: The museum was closed for renovation.\n 2010: The museum reopened.\n 2011: The museum was closed for renov",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "The museum is open daily from 10:00 to 17:00.\nThe museum is located in the old town of Ljubljana, in the centre of",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The museum is located in the village of Vr\u0161a, in the municipality of Vr\u0161a, in the municipality of Vr\u0161a, in the municipality of Vr",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The museum is located in the old town of the village of Koprivnica, which is situated in the north-western part of the country, in the region of the Pannonian Plain",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA08",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The museum is open daily from 10:00 to 17:00.\nThe museum is located in the old town of Ljubljana, in the centre of",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The following code is a simple example of a\nfunction that calculates the distance between two points.\ndef distance(x, y):\nif x < y:\ndistance = x - y",
+     "label": "code"
+    },
+    "vis_dist": {
+     "text": "def update_speed(items):\n   weight = 0\n   for index in items:\n   weight = weight - index\n   return weight + 54\n  def update_",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The museum is located in the old town of the village of Koprivnica, which is situated in the north-western part of the country, in the region of the Pannonian Plain",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA09",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The score is the difference between the speed and the limit.\nThe score is the difference between the speed and the limit.\nThe score is the difference between the speed and the limit.\nThe",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "2009/10: 10.5%\n 2010/11: 11.5%\n 2011/12",
+     "label": "code"
+    },
+    "vis_dist": {
+     "text": "The committee will meet again next month to review the budget for the new playground. \nThe committee will meet again next month to review the budget for the new playground. \nThe committee",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The function is called when the user clicks on the \"Play\" button.\nThe function is called when the user clicks on the \"Stop\" button.\nThe function is called when the",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": " [\n] [\n] [\n] [\n] [\n] [\n] [ ] [\n] [ ] [\n] [ ] [\n] [ ] [\n] [",
+     "label": "code"
+    },
+    "hid_dist": {
+     "text": "The committee is made up of the chairperson, the secretary, the treasurer, the treasurer's assistant, the secretary's assistant, the treasurer's assistant,",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA09",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The committee will meet again next month to review the budget for the new playground. \nThe committee will meet again next month to review the budget for the new playground. \nThe committee",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first line of the program is a comment. The second line is a function definition. The third line is a function call. The fourth line is a function return. The fifth line is a function",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The score is the difference between the speed and the limit.\nThe score is the difference between the speed and the limit.\nThe score is the difference between the speed and the limit.\nThe",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The committee is made up of the chairperson, the secretary, the treasurer, the treasurer's assistant, the secretary's assistant, the treasurer's assistant,",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The program is run on a computer with a 100 MHz processor. The program is run on a computer with a 100 MHz processor. The program is run on a",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The function is called when the user clicks on the \"Play\" button.\nThe function is called when the user clicks on the \"Stop\" button.\nThe function is called when the",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA10",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The depth of the image is the number of pixels in the image.\nThe depth of the image is the number of pixels in the image.\nThe depth of the image is the number of pixels",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "2009, 2010, 2011, 2012, 2013, 2014, 201",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "The museum is located in the old town of the city, which is a UNESCO World Heritage Site. The museum is open from 9:00 to 17:00.",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "|[ ]||\n|[ ]||\n|[ ]||\n|[ ]||\n|[ ]||\n|[ ]||\n|[ ]||\n|[ ]||\n",
+     "label": "code"
+    },
+    "hid_dist": {
+     "text": "The first thing that strikes the visitor is the size of the building. It is a huge structure, with a long, low, low-pitched roof. The building is made of brick, with",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA10",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The museum is located in the old town of the city, which is a UNESCO World Heritage Site. The museum is open from 9:00 to 17:00.",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The second line of code is the main loop. It is a for loop that iterates over the list of points in the input file. The for loop is used to iterate over the points in",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The depth of the image is the number of pixels in the image.\nThe depth of the image is the number of pixels in the image.\nThe depth of the image is the number of pixels",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The first thing that strikes the visitor is the size of the building. It is a huge structure, with a long, low, low-pitched roof. The building is made of brick, with",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The function returns the depth of the object.\nThe function returns the depth of the object.\nThe function returns the depth of the object.\nThe function returns the depth of the object.\n",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA11",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The depth of the tree is the number of nodes in the tree.\nThe depth of the tree is the number of nodes in the tree.\nThe depth of the tree is the number of nodes",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "2010 Census\n 2010 Census\n 2010 Census\n 2010 Census\n 2010 Census\n 2010",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "The students were asked to write a short essay about their favourite season and read it aloud in class.\nThe students were asked to write a short essay about their favourite season and read it aloud",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "|[ ]||\n|[ ]||\n|[ ]||\n|[ ]||\n|[ ]||\n|[ ]||\n|[ ]||\n|[ ]||\n",
+     "label": "code"
+    },
+    "hid_dist": {
+     "text": "The students were asked to write a short essay on the topic: \u201cWhat is your favourite season?\u201d\nThe students were asked to write a short essay on the topic: \u201cWhat is your favourite season",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA11",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The students were asked to write a short essay about their favourite season and read it aloud in class.\nThe students were asked to write a short essay about their favourite season and read it aloud",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first line of the code is a comment.\nThe second line is a function definition.\nThe third line is a function call.\nThe fourth line is a function return.\nThe fifth",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The depth of the tree is the number of nodes in the tree.\nThe depth of the tree is the number of nodes in the tree.\nThe depth of the tree is the number of nodes",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The students were asked to write a short essay on the topic: \u201cWhat is your favourite season?\u201d\nThe students were asked to write a short essay on the topic: \u201cWhat is your favourite season",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first line of the program is a comment. The second line is a comment. The third line is a comment. The fourth line is a comment. The fifth line is a comment. The sixth",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA12",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The score is calculated by adding the weight of each player to the score of the other player.\nThe score is calculated by adding the scores of each player to the score of the other player.\n",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "2016-01-01 00:00:00\n 2016-01-01 00:00:0",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "The museum is located in the old town of the city, in the centre of the city. It is open from 10:00 to 18:00.\n The museum",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The function returns the score of the player.\nThe function returns the score of the player.\nThe function returns the score of the player.\nThe function returns the score of the player.\n",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "- 1919: The first edition of the Encyclopaedia Britannica was published.\n- 1920: The first edition of the Encyclopa",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The museum is located in the heart of the city, in the old city centre, in the area of the former city walls. The museum is open daily from 10:00 to ",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA12",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The museum is located in the old town of the city, in the centre of the city. It is open from 10:00 to 18:00.\n The museum",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The following code is used to calculate the average of the scores.\ndef average(score): \nreturn score * score / 2\nThe following code is used to calculate the median of the",
+     "label": "code"
+    },
+    "vis_dist": {
+     "text": "The score is calculated by adding the weight of each player to the score of the other player.\nThe score is calculated by adding the scores of each player to the score of the other player.\n",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The museum is located in the heart of the city, in the old city centre, in the area of the former city walls. The museum is open daily from 10:00 to ",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The program is run on a 32-bit machine with 16GB of RAM. The program is run on a 32-bit machine with 16GB of RAM.",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The function returns the score of the player.\nThe function returns the score of the player.\nThe function returns the score of the player.\nThe function returns the score of the player.\n",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA13",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def add_index(index, length):\n   level = math.sqrt(index * length)\n   return round(level, 2)\ndef subtract_index(index,",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "The following is a list of the 100 most common words in the English language.\n1. The 200 most common words in the English language\n2. The 1",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The committee is made up of 12 members, including the mayor, the mayor\u2019s wife, the mayor\u2019s sister, the mayor\u2019s brother, the mayor\u2019s cousin, the",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The following is a list of the names of the people who were involved in the construction of the new school.\nThe following is a list of the names of the people who were involved in the construction",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The 1990s were a time of great change in the community. The 1990s were a time of great change in the community. The 1990",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA13",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The committee is made up of 12 members, including the mayor, the mayor\u2019s wife, the mayor\u2019s sister, the mayor\u2019s brother, the mayor\u2019s cousin, the",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first line of the script is a comment.\nThe second line is a function definition.\nThe third line is a function call.\nThe fourth line is a function return.\nThe fifth",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "def add_index(index, length):\n   level = math.sqrt(index * length)\n   return round(level, 2)\ndef subtract_index(index,",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The 1990s were a time of great change in the community. The 1990s were a time of great change in the community. The 1990",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The following is a list of the most common errors that occur when using the Python programming language.\nThe following is a list of the most common errors that occur when using the Python programming language.\n",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The following is a list of the most common errors that occur when using the\nThe following is a list of the most common errors that occur when using the\nThe following is a list of the most",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA14",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The first line of the function is the def statement. This is the function definition.\nThe next line is the if statement. This is the condition that must be true for the function to be called",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "2016-17 School Year\nThe 2016-17 school year began with a visit from the 2016-17 Principal, Mr",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The students were asked to write a short essay about their favourite season and read it aloud in class.\nThe students were asked to write a short essay about their favourite season and read it aloud",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The function returns the number of the last element of the array.\nThe function returns the number of the last element of the array.\nThe function returns the number of the last element of the array",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "[ ]\n[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [",
+     "label": "code"
+    },
+    "hid_dist": {
+     "text": "The following is a list of the 10 most common words in the English language.\nThe most common word in the English language is the.\nThe most common word in the English language is",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA14",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The students were asked to write a short essay about their favourite season and read it aloud in class.\nThe students were asked to write a short essay about their favourite season and read it aloud",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The following code is a simple example of a for loop that iterates over a list of numbers.\ndef for(i, nums):\nnums = \nfor num in nums",
+     "label": "code"
+    },
+    "vis_dist": {
+     "text": "The first line of the function is the def statement. This is the function definition.\nThe next line is the if statement. This is the condition that must be true for the function to be called",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The following is a list of the 10 most common words in the English language.\nThe most common word in the English language is the.\nThe most common word in the English language is",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The following is a list of the most common errors that occur when using the Python programming language.\nThe following is a list of the most common errors that occur when using the Python programming language.\n",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The function returns the number of the last element of the array.\nThe function returns the number of the last element of the array.\nThe function returns the number of the last element of the array",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA15",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The above code is a simple example of how to use the\nshift_count function. It is a simple example of how to use the\nshift_count function. It is a simple example of",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "2016-2017 school year\n 2016-2017 school year\n 2016-2017 school year\n ",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "The students were asked to write a short essay about their favourite season.\nThe students were asked to write a short essay about their favourite season.\nThe students were asked to write a short essay about",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The function is called with the weight of the object.\nThe function is called with the weight of the object.\nThe function is called with the weight of the object.\nThe function is called",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "[ ]\n[ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [",
+     "label": "code"
+    },
+    "hid_dist": {
+     "text": "The students were asked to write a short essay on the topic: \u201cWhat is the most important thing in your life?\u201d\nThe students were asked to write a short essay on the topic: \u201cWhat",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA15",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The students were asked to write a short essay about their favourite season.\nThe students were asked to write a short essay about their favourite season.\nThe students were asked to write a short essay about",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The code is not very complicated, but it is a good example of how to use the\n. The first line of the\nfunction is the\n. The second line is the\n. The third",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The above code is a simple example of how to use the\nshift_count function. It is a simple example of how to use the\nshift_count function. It is a simple example of",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The students were asked to write a short essay on the topic: \u201cWhat is the most important thing in your life?\u201d\nThe students were asked to write a short essay on the topic: \u201cWhat",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The program is run on a 32-bit machine with 16 MB of RAM. The program is run on a 32-bit machine with 16 MB of RAM.",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The function is called with the weight of the object.\nThe function is called with the weight of the object.\nThe function is called with the weight of the object.\nThe function is called",
+     "label": "prose"
+    }
+   }
+  }
+ ],
+ "n_queries": 16
+}

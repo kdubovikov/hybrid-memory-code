@@ -1,0 +1,43 @@
+[project]
+name = "hybridmem"
+version = "1.0.0"
+description = "Code and saved outputs for: How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Anonymous authors" }]
+requires-python = ">=3.11,<3.12"
+# The CPU part (re-running every analysis on the saved outputs and regenerating the tables and figure) needs only these.
+dependencies = [
+    "numpy==2.4.6",
+    "matplotlib==3.11.2",
+    "py3langid==0.4.0",
+]
+
+[project.optional-dependencies]
+# Running the experiments (model forward passes). Versions are those of the environment the paper's runs used.
+models = [
+    "torch==2.15.0",
+    "transformers==5.22.1",
+    "safetensors==0.8.0",
+    "tokenizers==0.23.3",
+    "huggingface-hub==2.4.0",
+    "accelerate==1.15.0",
+]
+# fla kernels: the m-a-p research models (Gated DeltaNet, DeltaNet, GLA, HGRN2, RetNet) and the fast linear-attention path.
+gpu = [
+    "flash-linear-attention==0.6.0",
+    "fla-core==0.6.0",
+    "einops==0.8.2",
+    "triton==3.9.0",
+]
+dev = ["pytest==9.2.0"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["hybridmem*", "experiments*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

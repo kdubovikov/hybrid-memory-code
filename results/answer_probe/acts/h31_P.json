@@ -1,0 +1,36 @@
+{
+ "tag": "h31",
+ "model": "m-a-p/1.3B-100B-GatedDeltaNet-hybrid-3-1",
+ "softmax_layers": [
+  2,
+  5,
+  8,
+  11,
+  14,
+  17,
+  20,
+  23
+ ],
+ "n_linear": 16,
+ "conv_backend": "triton",
+ "checks": {
+  "P": {
+   "identity_max": 3.020286385435611e-07,
+   "plain_vs_seg_max": 3.24249267578125e-05,
+   "pure_hid_vs_vis_act": 0.0,
+   "pure_hid_vs_vis_logit": 0.0,
+   "hide_changes_logits_min": 4.118627071380615
+  }
+ },
+ "elapsed_P": 61.95231771469116,
+ "arms": [
+  "F_vis",
+  "F_hid",
+  "N_vis",
+  "N_hid"
+ ],
+ "n_items": 96,
+ "draws": [
+  "P"
+ ]
+}

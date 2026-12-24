@@ -1,0 +1,172 @@
+case   olmo_base d1 v0 n=24x4 E   1.08 Ealt   0.99 acc   1.00 cS   0.63 ckv   0.39 y   0.23 same   0.00 rand  -0.00 randn  -0.00 leak   0.01 -> MIXED            (share 0.91; alt NOT_TESTABLE, share 0.57; gate 0.92)
+case   olmo_base d2 v0 n=24x4 E   1.08 Ealt   0.98 acc   1.00 cS   0.66 ckv   0.36 y   0.30 same   0.02 rand  -0.01 randn  -0.01 leak   0.04 -> MIXED            (share 0.48; alt NOT_TESTABLE, share 0.66; gate 0.91)
+case   olmo_sft  d1 v0 n=24x4 E   0.31 Ealt   1.14 acc   1.00 cS   0.76 ckv   0.50 y   0.26 same   0.00 rand  -0.23 randn  -0.21 leak   0.04 -> NOT_TESTABLE     (share 1.00; alt REDUNDANT, share 0.92; gate 0.00)
+case   olmo_sft  d2 v0 n=24x4 E   0.25 Ealt   1.09 acc   1.00 cS   1.10 ckv   0.46 y   0.65 same   0.10 rand   0.04 randn   0.04 leak   0.08 -> NOT_TESTABLE     (share 1.00; alt REDUNDANT, share 0.79; gate 0.00)
+case   q4_base   d1 v0 n=24x4 E   0.57 Ealt   0.47 acc   1.00 cS   0.32 ckv   0.62 y  -0.30 same   0.03 rand  -0.58 randn  -0.17 leak   0.00 -> NOT_TESTABLE     (share 1.00; alt NOT_TESTABLE, share 1.00; gate 0.00)
+case   q4_base   d2 v0 n=24x4 E   0.52 Ealt   0.44 acc   1.00 cS   0.37 ckv   0.56 y  -0.20 same  -0.00 rand  -0.44 randn  -0.15 leak   0.02 -> NOT_TESTABLE     (share 1.00; alt NOT_TESTABLE, share 1.00; gate 0.00)
+case   q4_chat   d1 v0 n=24x4 E   1.11 Ealt   3.09 acc   1.00 cS   0.33 ckv   0.63 y  -0.30 same  -0.02 rand   0.88 randn   0.19 leak   0.03 -> MIXED            (share 0.19; alt REDUNDANT, share 0.83; gate 0.66)
+case   q4_chat   d2 v0 n=24x4 E   1.07 Ealt   3.13 acc   1.00 cS   0.40 ckv   0.65 y  -0.25 same   0.02 rand   0.65 randn  -0.10 leak   0.06 -> MIXED            (share 0.24; alt REDUNDANT, share 0.87; gate 0.60)
+case   q9_chat   d1 v1 n=24x4 E   0.85 Ealt   1.84 acc   0.99 cS   0.59 ckv   0.39 y   0.20 same   0.03 rand  -0.63 randn  -0.83 leak   0.03 -> NOT_TESTABLE     (share 0.72; alt REDUNDANT, share 0.56; gate 0.28)
+case   q9_chat   d2 v1 n=24x4 E   0.55 Ealt   1.63 acc   0.99 cS   1.06 ckv  -0.02 y   1.09 same   0.10 rand  -1.55 randn  -1.79 leak   0.06 -> NOT_TESTABLE     (share 0.99; alt MIXED, share 0.95; gate 0.01)
+case8  olmo_base d1 v0 n=24x4 E   2.83 Ealt   2.73 acc   1.00 cS   0.57 ckv   0.32 y   0.25 same   0.02 rand   0.04 randn   0.04 leak   0.14 -> MIXED            (share 0.98; alt MIXED, share 0.95; gate 1.00)
+case8  olmo_base d2 v0 n=24x4 E   2.74 Ealt   2.64 acc   1.00 cS   0.59 ckv   0.29 y   0.29 same   0.00 rand   0.02 randn   0.01 leak   0.09 -> MIXED            (share 0.64; alt STATE, share 0.57; gate 1.00)
+case8  q4_base   d1 v0 n=24x4 E   1.24 Ealt   1.18 acc   1.00 cS   0.33 ckv   0.59 y  -0.26 same   0.00 rand   0.50 randn   0.42 leak   0.04 -> MIXED            (share 0.87; alt MIXED, share 0.77; gate 1.00)
+case8  q4_base   d2 v0 n=24x4 E   1.20 Ealt   1.14 acc   1.00 cS   0.37 ckv   0.59 y  -0.22 same   0.03 rand   0.19 randn   0.17 leak   0.06 -> MIXED            (share 0.99; alt MIXED, share 0.96; gate 1.00)
+cnt    olmo_base d1 v0 n=24x4 E   2.69 Ealt   4.02 acc   1.00 cS   0.87 ckv   0.66 y   0.21 same  -0.02 rand   0.06 randn   0.05 leak   0.00 -> MIXED            (share 0.76; alt MIXED, share 0.98; gate 1.00)
+cnt    olmo_base d2 v0 n=24x4 E   2.44 Ealt   3.73 acc   0.99 cS   0.88 ckv   0.63 y   0.25 same  -0.02 rand   0.00 randn  -0.02 leak   0.00 -> MIXED            (share 0.67; alt MIXED, share 0.96; gate 1.00)
+cnt    olmo_sft  d1 v0 n=24x4 E  11.84 Ealt  15.05 acc   1.00 cS   0.89 ckv   0.33 y   0.57 same   0.08 rand   0.01 randn   0.01 leak   0.00 -> STATE            (share 1.00; alt STATE, share 0.99; gate 1.00)
+cnt    olmo_sft  d2 v0 n=24x4 E  11.40 Ealt  14.53 acc   1.00 cS   0.79 ckv   0.34 y   0.46 same   0.09 rand   0.01 randn   0.00 leak   0.00 -> STATE            (share 0.96; alt STATE, share 0.80; gate 1.00)
+cnt    q4_base   d1 v0 n=24x4 E   1.95 Ealt   2.73 acc   0.97 cS   0.21 ckv   0.79 y  -0.58 same  -0.41 rand  -0.27 randn  -0.39 leak   0.00 -> ATT              (share 0.99; alt ATT, share 0.83; gate 1.00)
+cnt    q4_base   d2 v0 n=24x4 E   1.40 Ealt   2.89 acc   0.98 cS   0.10 ckv   0.82 y  -0.71 same  -0.15 rand  -0.68 randn  -0.36 leak   0.00 -> ATT              (share 0.97; alt MIXED, share 0.90; gate 0.97)
+cnt    q4_chat   d1 v0 n=24x4 E   9.20 Ealt  12.04 acc   1.00 cS   0.85 ckv   0.26 y   0.59 same  -0.09 rand   0.42 randn  -0.17 leak   0.00 -> STATE            (share 0.98; alt STATE, share 0.91; gate 1.00)
+cnt    q4_chat   d2 v0 n=24x4 E   8.92 Ealt  12.78 acc   1.00 cS   0.96 ckv   0.32 y   0.64 same  -0.08 rand   0.51 randn  -0.13 leak   0.00 -> STATE            (share 0.98; alt STATE, share 0.91; gate 1.00)
+cnt    q9_chat   d1 v0 n=24x4 E  11.72 Ealt  14.36 acc   1.00 cS   1.00 ckv   0.09 y   0.91 same   0.02 rand   0.67 randn   0.41 leak   0.00 -> STATE            (share 0.98; alt STATE, share 0.52; gate 1.00)
+cnt    q9_chat   d2 v0 n=24x4 E  12.12 Ealt  14.83 acc   1.00 cS   1.00 ckv   0.10 y   0.89 same   0.03 rand   0.66 randn   0.32 leak   0.00 -> STATE            (share 1.00; alt STATE, share 0.90; gate 1.00)
+lang   olmo_base d1 v0 n=24x4 E   1.22 Ealt   1.62 acc   1.00 cS   1.18 ckv  -0.48 y   1.66 same  -0.06 rand  -0.00 randn  -0.00 leak   0.00 -> STATE            (share 0.99; alt STATE, share 1.00; gate 0.99)
+lang   olmo_base d2 v0 n=24x4 E   1.36 Ealt   1.74 acc   1.00 cS   1.16 ckv  -0.43 y   1.59 same  -0.02 rand   0.05 randn   0.05 leak   0.00 -> STATE            (share 1.00; alt STATE, share 1.00; gate 1.00)
+lang   olmo_sft  d1 v0 n=24x4 E   3.86 Ealt   4.30 acc   1.00 cS   1.01 ckv  -0.05 y   1.06 same   0.02 rand   0.01 randn   0.01 leak   0.05 -> STATE            (share 1.00; alt STATE, share 1.00; gate 1.00)
+lang   olmo_sft  d2 v0 n=24x4 E   3.55 Ealt   3.85 acc   1.00 cS   1.02 ckv  -0.05 y   1.07 same  -0.02 rand  -0.01 randn  -0.01 leak   0.00 -> STATE            (share 1.00; alt STATE, share 1.00; gate 1.00)
+lang   q4_base   d1 v0 n=24x4 E   1.13 Ealt   1.29 acc   1.00 cS   0.98 ckv  -0.08 y   1.06 same  -0.03 rand  -0.58 randn  -0.29 leak   0.00 -> STATE            (share 0.92; alt STATE, share 1.00; gate 0.92)
+lang   q4_base   d2 v0 n=24x4 E   1.15 Ealt   1.27 acc   1.00 cS   0.96 ckv  -0.06 y   1.02 same   0.03 rand  -0.49 randn  -0.22 leak   0.00 -> STATE            (share 0.97; alt STATE, share 1.00; gate 0.97)
+lang   q4_chat   d1 v0 n=24x4 E   5.18 Ealt   5.47 acc   1.00 cS   0.92 ckv  -0.07 y   1.00 same   0.02 rand   0.41 randn   0.25 leak   0.03 -> STATE            (share 1.00; alt STATE, share 1.00; gate 1.00)
+lang   q4_chat   d2 v0 n=24x4 E   5.35 Ealt   5.73 acc   1.00 cS   0.93 ckv  -0.07 y   1.00 same  -0.02 rand   0.41 randn   0.22 leak   0.02 -> STATE            (share 1.00; alt STATE, share 1.00; gate 1.00)
+lang   q9_chat   d1 v0 n=24x4 E   4.78 Ealt   4.62 acc   1.00 cS   0.93 ckv  -0.11 y   1.04 same   0.01 rand  -0.05 randn  -0.11 leak   0.00 -> STATE            (share 1.00; alt STATE, share 1.00; gate 1.00)
+lang   q9_chat   d2 v0 n=24x4 E   4.74 Ealt   4.73 acc   1.00 cS   0.96 ckv  -0.16 y   1.12 same  -0.02 rand   0.02 randn  -0.08 leak   0.01 -> STATE            (share 1.00; alt STATE, share 1.00; gate 1.00)
+reg    olmo_base d1 v0 n=24x4 E   2.11 Ealt   2.03 acc   1.00 cS   0.64 ckv   0.26 y   0.38 same   0.05 rand   0.13 randn   0.12 leak   0.00 -> STATE            (share 0.81; alt STATE, share 0.89; gate 1.00)
+reg    olmo_base d2 v0 n=24x4 E   2.20 Ealt   2.05 acc   1.00 cS   0.63 ckv   0.30 y   0.34 same   0.09 rand   0.12 randn   0.11 leak   0.00 -> STATE            (share 0.66; alt STATE, share 0.78; gate 1.00)
+reg    olmo_sft  d1 v0 n=24x4 E   7.91 Ealt   8.91 acc   1.00 cS   0.94 ckv  -0.01 y   0.95 same  -0.02 rand   0.05 randn   0.04 leak   0.00 -> STATE            (share 1.00; alt STATE, share 1.00; gate 1.00)
+reg    olmo_sft  d2 v0 n=24x4 E   7.72 Ealt   8.73 acc   1.00 cS   0.94 ckv  -0.00 y   0.94 same  -0.02 rand   0.02 randn   0.02 leak   0.00 -> STATE            (share 1.00; alt STATE, share 1.00; gate 1.00)
+reg    q4_base   d1 v0 n=24x4 E   1.30 Ealt   2.37 acc   1.00 cS   0.91 ckv  -0.10 y   1.00 same   0.01 rand   1.07 randn   0.58 leak   0.00 -> STATE_UNSPECIFIC (share 0.79; alt MIXED, share 0.55; gate 0.99)
+reg    q4_base   d2 v0 n=24x4 E   1.41 Ealt   2.41 acc   1.00 cS   0.85 ckv  -0.05 y   0.90 same   0.00 rand   0.85 randn   0.66 leak   0.00 -> STATE_UNSPECIFIC (share 0.91; alt MIXED, share 0.56; gate 1.00)
+reg    q4_chat   d1 v0 n=24x4 E   5.96 Ealt   8.22 acc   1.00 cS   0.98 ckv   0.02 y   0.96 same   0.07 rand   0.50 randn   0.53 leak   0.00 -> STATE_UNSPECIFIC (share 0.65; alt STATE_UNSPECIFIC, share 0.98; gate 1.00)
+reg    q4_chat   d2 v0 n=24x4 E   6.02 Ealt   8.28 acc   1.00 cS   0.98 ckv   0.02 y   0.96 same   0.07 rand   0.65 randn   0.58 leak   0.00 -> STATE_UNSPECIFIC (share 0.83; alt STATE_UNSPECIFIC, share 1.00; gate 1.00)
+reg    q9_chat   d1 v0 n=24x4 E   4.73 Ealt   6.45 acc   1.00 cS   0.94 ckv   0.12 y   0.82 same   0.11 rand   1.21 randn   1.22 leak   0.00 -> STATE_UNSPECIFIC (share 1.00; alt STATE_UNSPECIFIC, share 1.00; gate 1.00)
+reg    q9_chat   d2 v0 n=24x4 E   4.74 Ealt   6.35 acc   1.00 cS   0.90 ckv   0.16 y   0.75 same   0.11 rand   1.36 randn   1.33 leak   0.00 -> STATE_UNSPECIFIC (share 1.00; alt STATE_UNSPECIFIC, share 1.00; gate 1.00)
+rus    olmo_base d1 v0 n=24x4 E   3.03 Ealt   3.28 acc   1.00 cS   0.75 ckv   0.08 y   0.67 same  -0.01 rand  -0.00 randn  -0.00 leak   0.00 -> STATE            (share 1.00; alt STATE, share 1.00; gate 1.00)
+rus    olmo_base d2 v0 n=24x4 E   3.00 Ealt   3.26 acc   1.00 cS   0.76 ckv   0.07 y   0.69 same   0.00 rand  -0.01 randn  -0.01 leak   0.00 -> STATE            (share 1.00; alt STATE, share 1.00; gate 1.00)
+rus    olmo_sft  d1 v0 n=24x4 E   3.82 Ealt   4.24 acc   1.00 cS   0.94 ckv  -0.15 y   1.09 same   0.00 rand  -0.00 randn  -0.00 leak   0.04 -> STATE            (share 1.00; alt STATE, share 1.00; gate 1.00)
+rus    olmo_sft  d2 v0 n=24x4 E   3.39 Ealt   3.78 acc   1.00 cS   0.97 ckv  -0.16 y   1.13 same  -0.01 rand   0.07 randn   0.06 leak   0.03 -> STATE            (share 1.00; alt STATE, share 1.00; gate 1.00)
+rus    q4_base   d1 v0 n=24x4 E   3.48 Ealt   3.74 acc   1.00 cS   0.77 ckv   0.08 y   0.69 same   0.00 rand   0.21 randn   0.12 leak   0.00 -> STATE            (share 1.00; alt STATE, share 1.00; gate 1.00)
+rus    q4_base   d2 v0 n=24x4 E   3.43 Ealt   3.68 acc   1.00 cS   0.75 ckv   0.10 y   0.66 same   0.01 rand   0.07 randn  -0.00 leak   0.00 -> STATE            (share 1.00; alt STATE, share 1.00; gate 1.00)
+rus    q4_chat   d1 v0 n=24x4 E   5.69 Ealt   5.83 acc   1.00 cS   0.58 ckv  -0.00 y   0.59 same   0.01 rand   0.59 randn   0.30 leak   0.01 -> STATE_UNSPECIFIC (share 0.53; alt STATE_UNSPECIFIC, share 0.58; gate 1.00)
+rus    q4_chat   d2 v0 n=24x4 E   5.31 Ealt   5.42 acc   1.00 cS   0.58 ckv   0.02 y   0.56 same  -0.02 rand   0.45 randn   0.17 leak   0.01 -> STATE            (share 0.93; alt STATE, share 0.92; gate 1.00)
+rus    q9_chat   d1 v0 n=24x4 E   4.66 Ealt   4.43 acc   1.00 cS   0.80 ckv  -0.15 y   0.95 same  -0.00 rand   0.03 randn  -0.04 leak   0.01 -> STATE            (share 1.00; alt STATE, share 1.00; gate 1.00)
+rus    q9_chat   d2 v0 n=24x4 E   4.09 Ealt   3.93 acc   1.00 cS   0.81 ckv  -0.16 y   0.97 same  -0.03 rand  -0.10 randn  -0.19 leak   0.01 -> STATE            (share 1.00; alt STATE, share 1.00; gate 1.00)
+sa3a   olmo_base d1 v0 n=24x4 E   3.60 Ealt   3.56 acc   1.00 cS   0.55 ckv   0.38 y   0.17 same  -0.01 rand   0.00 randn  -0.00 leak   0.00 -> MIXED            (share 0.79; alt MIXED, share 0.81; gate 1.00)
+sa3a   olmo_base d2 v0 n=24x4 E   3.84 Ealt   3.84 acc   1.00 cS   0.56 ckv   0.36 y   0.20 same  -0.03 rand  -0.01 randn  -0.01 leak   0.00 -> MIXED            (share 0.76; alt MIXED, share 0.78; gate 1.00)
+sa3a   olmo_sft  d1 v0 n=24x4 E   5.26 Ealt   6.78 acc   1.00 cS   0.58 ckv   0.18 y   0.39 same  -0.03 rand   0.03 randn   0.03 leak   0.00 -> STATE            (share 0.68; alt MIXED, share 0.78; gate 1.00)
+sa3a   olmo_sft  d2 v0 n=24x4 E   5.49 Ealt   6.98 acc   1.00 cS   0.55 ckv   0.21 y   0.34 same  -0.02 rand   0.05 randn   0.05 leak   0.00 -> STATE            (share 0.57; alt MIXED, share 0.84; gate 1.00)
+sa3a   q4_base   d1 v0 n=24x4 E   4.88 Ealt   5.30 acc   1.00 cS   0.09 ckv   0.67 y  -0.58 same  -0.01 rand   0.44 randn   0.27 leak   0.00 -> ATT              (share 1.00; alt ATT, share 0.95; gate 1.00)
+sa3a   q4_base   d2 v0 n=24x4 E   4.83 Ealt   5.44 acc   1.00 cS   0.08 ckv   0.68 y  -0.60 same  -0.01 rand   0.54 randn   0.27 leak   0.00 -> ATT              (share 1.00; alt ATT, share 0.90; gate 1.00)
+sa3a   q4_chat   d1 v0 n=24x4 E   7.82 Ealt   8.71 acc   1.00 cS   0.04 ckv   0.68 y  -0.64 same   0.01 rand   0.90 randn   0.44 leak   0.00 -> ATT              (share 1.00; alt ATT, share 1.00; gate 1.00)
+sa3a   q4_chat   d2 v0 n=24x4 E   7.68 Ealt   8.71 acc   1.00 cS   0.03 ckv   0.68 y  -0.65 same   0.01 rand   0.90 randn   0.49 leak   0.00 -> ATT              (share 1.00; alt ATT, share 1.00; gate 1.00)
+sa3a   q9_chat   d1 v0 n=24x4 E  13.68 Ealt  13.53 acc   1.00 cS   0.03 ckv   0.80 y  -0.78 same   0.00 rand   0.77 randn   0.73 leak   0.00 -> ATT              (share 1.00; alt ATT, share 1.00; gate 1.00)
+sa3a   q9_chat   d2 v0 n=24x4 E  13.81 Ealt  13.16 acc   1.00 cS   0.02 ckv   0.80 y  -0.78 same   0.01 rand   0.76 randn   0.71 leak   0.00 -> ATT              (share 1.00; alt ATT, share 1.00; gate 1.00)
+sa3c   olmo_base d1 v0 n=24x2 E   0.97 Ealt   2.82 acc   1.00 cS   2.00 ckv  -1.11 y   3.11 same  -0.33 rand   0.16 randn   0.16 leak   0.00 -> NOT_TESTABLE     (share 0.54; alt STATE, share 1.00; gate 0.46)
+sa3c   olmo_base d2 v0 n=24x2 E   0.80 Ealt   2.99 acc   1.00 cS   2.35 ckv  -1.74 y   4.09 same  -0.27 rand   0.11 randn   0.11 leak   0.00 -> NOT_TESTABLE     (share 0.69; alt STATE, share 0.99; gate 0.31)
+sa3c   olmo_sft  d1 v0 n=24x2 E   3.90 Ealt   6.15 acc   1.00 cS   1.26 ckv  -0.22 y   1.48 same  -0.14 rand   0.02 randn   0.01 leak   0.00 -> STATE            (share 1.00; alt STATE, share 1.00; gate 1.00)
+sa3c   olmo_sft  d2 v0 n=24x2 E   4.27 Ealt   7.00 acc   1.00 cS   1.16 ckv  -0.13 y   1.29 same  -0.11 rand   0.01 randn   0.01 leak   0.00 -> STATE            (share 1.00; alt STATE, share 1.00; gate 1.00)
+sa3c   q4_base   d1 v0 n=24x2 E  -1.28 Ealt   2.51 acc   1.00 cS  -1.74 ckv   1.91 y  -3.65 same   0.29 rand   1.20 randn   0.43 leak   0.00 -> NOT_TESTABLE     (share 1.00; alt STATE, share 0.56; gate 0.00)
+sa3c   q4_base   d2 v0 n=24x2 E  -1.04 Ealt   2.81 acc   1.00 cS  -2.18 ckv   2.29 y  -4.47 same   0.37 rand   1.36 randn   0.68 leak   0.00 -> NOT_TESTABLE     (share 1.00; alt STATE_UNSPECIFIC, share 0.83; gate 0.00)
+sa3c   q4_chat   d1 v0 n=24x2 E  -5.77 Ealt   0.99 acc   0.79 cS  -0.16 ckv   1.17 y  -1.33 same   0.10 rand   0.85 randn   0.30 leak   0.00 -> NOT_TESTABLE     (share 1.00; alt NOT_TESTABLE, share 0.55; gate 0.00)
+sa3c   q4_chat   d2 v0 n=24x2 E  -4.72 Ealt   1.55 acc   0.83 cS  -0.26 ckv   1.21 y  -1.47 same   0.06 rand   1.01 randn   0.50 leak   0.00 -> NOT_TESTABLE     (share 1.00; alt STATE_UNSPECIFIC, share 0.65; gate 0.00)
+sa3c   q9_chat   d1 v0 n=24x2 E  -2.98 Ealt   1.52 acc   0.79 cS  -0.49 ckv   1.46 y  -1.95 same   0.09 rand   1.00 randn   1.14 leak   0.00 -> NOT_TESTABLE     (share 1.00; alt STATE_UNSPECIFIC, share 0.68; gate 0.00)
+sa3c   q9_chat   d2 v0 n=24x2 E  -2.18 Ealt   2.56 acc   0.85 cS  -0.98 ckv   1.76 y  -2.74 same   0.25 rand   1.39 randn   1.45 leak   0.00 -> NOT_TESTABLE     (share 1.00; alt STATE_UNSPECIFIC, share 0.95; gate 0.00)
+sa3k   olmo_base d1 v0 n=24x4 E   5.45 Ealt   7.46 acc   1.00 cS   0.38 ckv   0.58 y  -0.20 same   0.07 rand   0.01 randn   0.01 leak   0.00 -> MIXED            (share 0.95; alt MIXED, share 1.00; gate 1.00)
+sa3k   olmo_base d2 v0 n=24x4 E   5.48 Ealt   7.44 acc   1.00 cS   0.34 ckv   0.59 y  -0.25 same   0.06 rand   0.00 randn   0.00 leak   0.00 -> MIXED            (share 0.84; alt MIXED, share 1.00; gate 1.00)
+sa3k   olmo_sft  d1 v0 n=24x4 E  10.62 Ealt  13.01 acc   1.00 cS   0.32 ckv   0.55 y  -0.23 same   0.05 rand   0.01 randn   0.01 leak   0.00 -> MIXED            (share 0.90; alt MIXED, share 0.99; gate 1.00)
+sa3k   olmo_sft  d2 v0 n=24x4 E  10.49 Ealt  12.81 acc   1.00 cS   0.23 ckv   0.55 y  -0.32 same   0.03 rand   0.01 randn   0.01 leak   0.00 -> ATT              (share 0.73; alt MIXED, share 0.96; gate 1.00)
+sa3k   q4_base   d1 v0 n=24x4 E   5.83 Ealt  10.20 acc   1.00 cS   0.16 ckv   0.81 y  -0.65 same   0.02 rand   0.51 randn   0.23 leak   0.00 -> ATT              (share 1.00; alt MIXED, share 0.90; gate 1.00)
+sa3k   q4_base   d2 v0 n=24x4 E   5.98 Ealt  10.32 acc   1.00 cS   0.14 ckv   0.82 y  -0.67 same  -0.00 rand   0.55 randn   0.20 leak   0.00 -> ATT              (share 1.00; alt MIXED, share 0.79; gate 1.00)
+sa3k   q4_chat   d1 v0 n=24x4 E   7.96 Ealt  14.52 acc   1.00 cS   0.09 ckv   0.87 y  -0.78 same   0.03 rand   0.72 randn   0.29 leak   0.00 -> ATT              (share 1.00; alt MIXED, share 0.81; gate 1.00)
+sa3k   q4_chat   d2 v0 n=24x4 E   8.09 Ealt  14.69 acc   1.00 cS   0.08 ckv   0.88 y  -0.80 same   0.01 rand   0.68 randn   0.30 leak   0.00 -> ATT              (share 1.00; alt MIXED, share 0.77; gate 1.00)
+sa3k   q9_chat   d1 v0 n=24x4 E   9.91 Ealt  15.40 acc   1.00 cS   0.12 ckv   0.84 y  -0.73 same   0.02 rand   1.03 randn   0.95 leak   0.00 -> ATT              (share 1.00; alt ATT, share 0.93; gate 1.00)
+sa3k   q9_chat   d2 v0 n=24x4 E  10.49 Ealt  16.09 acc   1.00 cS   0.09 ckv   0.85 y  -0.75 same   0.01 rand   0.94 randn   0.85 leak   0.00 -> ATT              (share 1.00; alt ATT, share 0.95; gate 1.00)
+scr    olmo_base d1 v0 n=24x4 E   2.65 Ealt   2.91 acc   1.00 cS   0.69 ckv   0.17 y   0.51 same  -0.01 rand   0.02 randn   0.02 leak   0.00 -> STATE            (share 1.00; alt STATE, share 1.00; gate 1.00)
+scr    olmo_base d2 v0 n=24x4 E   2.74 Ealt   3.02 acc   1.00 cS   0.70 ckv   0.17 y   0.54 same   0.01 rand   0.01 randn   0.01 leak   0.00 -> STATE            (share 1.00; alt STATE, share 1.00; gate 1.00)
+scr    olmo_sft  d1 v0 n=24x4 E   2.73 Ealt   3.19 acc   1.00 cS   0.93 ckv  -0.16 y   1.10 same   0.01 rand  -0.02 randn  -0.02 leak   0.05 -> STATE            (share 1.00; alt STATE, share 1.00; gate 1.00)
+scr    olmo_sft  d2 v0 n=24x4 E   2.53 Ealt   2.90 acc   1.00 cS   0.96 ckv  -0.16 y   1.12 same  -0.02 rand   0.07 randn   0.07 leak   0.07 -> STATE            (share 1.00; alt STATE, share 1.00; gate 1.00)
+scr    q4_base   d1 v0 n=24x4 E   3.01 Ealt   3.24 acc   1.00 cS   0.58 ckv   0.30 y   0.28 same  -0.00 rand   0.02 randn   0.01 leak   0.00 -> MIXED            (share 0.76; alt MIXED, share 0.92; gate 1.00)
+scr    q4_base   d2 v0 n=24x4 E   3.25 Ealt   3.44 acc   1.00 cS   0.56 ckv   0.29 y   0.27 same  -0.00 rand   0.05 randn  -0.02 leak   0.00 -> MIXED            (share 0.78; alt MIXED, share 0.88; gate 1.00)
+scr    q4_chat   d1 v0 n=24x4 E   4.43 Ealt   4.66 acc   1.00 cS   0.43 ckv   0.13 y   0.30 same  -0.02 rand   0.44 randn   0.36 leak   0.02 -> MIXED            (share 0.99; alt MIXED, share 1.00; gate 1.00)
+scr    q4_chat   d2 v0 n=24x4 E   4.22 Ealt   4.23 acc   1.00 cS   0.39 ckv   0.17 y   0.22 same  -0.01 rand   0.44 randn   0.46 leak   0.01 -> MIXED            (share 1.00; alt MIXED, share 1.00; gate 1.00)
+scr    q9_chat   d1 v0 n=24x4 E   3.06 Ealt   2.79 acc   1.00 cS   0.68 ckv   0.11 y   0.57 same   0.01 rand  -0.27 randn  -0.36 leak   0.00 -> STATE            (share 1.00; alt STATE, share 1.00; gate 1.00)
+scr    q9_chat   d2 v0 n=24x4 E   2.65 Ealt   2.46 acc   1.00 cS   0.64 ckv   0.11 y   0.53 same  -0.04 rand  -0.35 randn  -0.34 leak   0.00 -> STATE            (share 0.99; alt STATE, share 1.00; gate 1.00)
+topic  olmo_base d1 v0 n=20x4 E  15.05 Ealt  15.51 acc   1.00 cS   0.98 ckv   0.03 y   0.96 same   0.02 rand   0.04 randn   0.03 leak   0.00 -> STATE            (share 1.00; alt STATE, share 1.00; gate 1.00)
+topic  olmo_base d2 v0 n=20x4 E  15.51 Ealt  15.99 acc   1.00 cS   0.99 ckv   0.03 y   0.96 same   0.00 rand   0.03 randn   0.02 leak   0.00 -> STATE            (share 1.00; alt STATE, share 1.00; gate 1.00)
+topic  olmo_sft  d1 v0 n=20x4 E  19.93 Ealt  19.88 acc   1.00 cS   0.95 ckv   0.01 y   0.94 same  -0.02 rand   0.02 randn   0.02 leak   0.00 -> STATE            (share 1.00; alt STATE, share 1.00; gate 1.00)
+topic  olmo_sft  d2 v0 n=20x4 E  21.47 Ealt  21.62 acc   1.00 cS   0.97 ckv   0.01 y   0.96 same  -0.04 rand   0.02 randn   0.02 leak   0.00 -> STATE            (share 1.00; alt STATE, share 1.00; gate 1.00)
+topic  q4_base   d1 v0 n=20x4 E  10.18 Ealt  12.26 acc   1.00 cS   0.74 ckv   0.19 y   0.55 same   0.02 rand   0.45 randn   0.12 leak   0.00 -> STATE            (share 1.00; alt STATE, share 1.00; gate 1.00)
+topic  q4_base   d2 v0 n=20x4 E  10.79 Ealt  13.00 acc   1.00 cS   0.77 ckv   0.14 y   0.63 same   0.04 rand   0.41 randn   0.18 leak   0.00 -> STATE            (share 1.00; alt STATE, share 0.99; gate 1.00)
+topic  q4_chat   d1 v0 n=20x4 E  19.50 Ealt  20.90 acc   1.00 cS   0.62 ckv   0.10 y   0.52 same  -0.02 rand   0.55 randn   0.49 leak   0.00 -> STATE_UNSPECIFIC (share 1.00; alt STATE_UNSPECIFIC, share 0.99; gate 1.00)
+topic  q4_chat   d2 v0 n=20x4 E  18.40 Ealt  20.02 acc   1.00 cS   0.64 ckv   0.08 y   0.56 same  -0.04 rand   0.51 randn   0.44 leak   0.00 -> STATE_UNSPECIFIC (share 1.00; alt STATE_UNSPECIFIC, share 0.99; gate 1.00)
+topic  q9_chat   d1 v0 n=20x4 E  18.19 Ealt  20.28 acc   1.00 cS   0.79 ckv   0.10 y   0.68 same  -0.03 rand   0.57 randn   0.55 leak   0.00 -> STATE_UNSPECIFIC (share 1.00; alt STATE_UNSPECIFIC, share 1.00; gate 1.00)
+topic  q9_chat   d2 v0 n=20x4 E  18.85 Ealt  21.12 acc   1.00 cS   0.75 ckv   0.10 y   0.65 same  -0.05 rand   0.51 randn   0.50 leak   0.00 -> STATE_UNSPECIFIC (share 1.00; alt STATE_UNSPECIFIC, share 1.00; gate 1.00)
+
+pair case     olmo_base MIXED
+pair case     olmo_sft  NOT_TESTABLE
+pair case     q4_base   NOT_TESTABLE
+pair case     q4_chat   MIXED
+pair case     q9_chat   NOT_TESTABLE
+pair case8    olmo_base MIXED
+pair case8    q4_base   MIXED
+pair case_eff olmo_base MIXED
+pair case_eff olmo_sft  NOT_TESTABLE
+pair case_eff q4_base   MIXED
+pair case_eff q4_chat   MIXED
+pair case_eff q9_chat   NOT_TESTABLE
+pair cnt      olmo_base MIXED
+pair cnt      olmo_sft  STATE
+pair cnt      q4_base   ATT
+pair cnt      q4_chat   STATE
+pair cnt      q9_chat   STATE
+pair lang     olmo_base STATE
+pair lang     olmo_sft  STATE
+pair lang     q4_base   STATE
+pair lang     q4_chat   STATE
+pair lang     q9_chat   STATE
+pair reg      olmo_base STATE
+pair reg      olmo_sft  STATE
+pair reg      q4_base   STATE_UNSPECIFIC
+pair reg      q4_chat   STATE_UNSPECIFIC
+pair reg      q9_chat   STATE_UNSPECIFIC
+pair rus      olmo_base STATE
+pair rus      olmo_sft  STATE
+pair rus      q4_base   STATE
+pair rus      q4_chat   UNSTABLE
+pair rus      q9_chat   STATE
+pair sa3a     olmo_base MIXED
+pair sa3a     olmo_sft  STATE
+pair sa3a     q4_base   ATT
+pair sa3a     q4_chat   ATT
+pair sa3a     q9_chat   ATT
+pair sa3c     olmo_base NOT_TESTABLE
+pair sa3c     olmo_sft  STATE
+pair sa3c     q4_base   NOT_TESTABLE
+pair sa3c     q4_chat   NOT_TESTABLE
+pair sa3c     q9_chat   NOT_TESTABLE
+pair sa3k     olmo_base MIXED
+pair sa3k     olmo_sft  UNSTABLE
+pair sa3k     q4_base   ATT
+pair sa3k     q4_chat   ATT
+pair sa3k     q9_chat   ATT
+pair scr      olmo_base STATE
+pair scr      olmo_sft  STATE
+pair scr      q4_base   MIXED
+pair scr      q4_chat   MIXED
+pair scr      q9_chat   STATE
+pair topic    olmo_base STATE
+pair topic    olmo_sft  STATE
+pair topic    q4_base   STATE
+pair topic    q4_chat   STATE_UNSPECIFIC
+pair topic    q9_chat   STATE_UNSPECIFIC
+
+flip olmo_base: ok=False d1: 0.37 [0.159258128953839, 0.7409942811061465] d2: 0.45 [0.26859297105090296, 0.7681263205222926]
+flip olmo_sft: ok=True d1: 0.62 [0.3510236522191834, 0.9829836244105697] d2: 0.66 [0.4015035526167115, 1.0275165998763827]
+flip q4_base: ok=False d1: 0.06 [-0.027557160122293804, 0.16183961700168367] d2: 0.08 [0.005706584762935855, 0.15133394082534987]
+flip q4_chat: ok=False d1: 0.15 [0.10911480267699264, 0.18711563324932243] d2: 0.15 [0.10139270687280723, 0.20879900790990769]
+flip q9_chat: ok=False d1: -0.05 [-0.11590958630305814, 0.019826150384434946] d2: -0.03 [-0.0917284668263737, 0.033994016544510446]
+
+VERDICTS {"SCRIPT": "SCRIPT_STATE", "LEXICAL_NOT_MODE": false, "CASE": "CASE_NOT_STATE", "COUNT": "COUNT_STATE", "SA3": "SA3_ATT_BOTH", "TOPIC": "TOPIC_NOT_STATE_QWEN", "REGISTER": "REGISTER_NOT_STATE_QWEN", "PASSAGE": "LANGUAGE_ONLY", "CONTROL": "LANG_CONTROL_OK"}
+RESAMPLE SHARES {"SCRIPT": {"SCRIPT_STATE": 0.995, "SCRIPT_NOT_STATE": 0.005}, "LEXICAL_NOT_MODE": {"false": 0.737, "true": 0.263}, "CASE": {"UNDERPOWERED": 0.5945, "CASE_NOT_STATE": 0.402, "CASE_OPEN": 0.0035}, "COUNT": {"COUNT_STATE": 0.9085, "COUNT_MIXED": 0.0915}, "SA3": {"SA3_ATT_BOTH": 1.0}, "TOPIC": {"TOPIC_NOT_STATE_QWEN": 0.998, "TOPIC_OPEN": 0.002}, "REGISTER": {"REGISTER_NOT_STATE_QWEN": 0.8285, "REGISTER_OPEN": 0.169, "REGISTER_STATE": 0.0025}, "PASSAGE": {"LANGUAGE_ONLY": 1.0}, "CONTROL": {"LANG_CONTROL_OK": 1.0}}
+SA3 under 30 seeds {"43250": "SA3_ATT_BOTH", "43251": "SA3_ATT_BOTH", "43252": "SA3_ATT_BOTH", "43253": "SA3_ATT_BOTH", "43254": "SA3_ATT_BOTH", "43255": "SA3_ATT_BOTH", "43256": "SA3_ATT_BOTH", "43257": "SA3_ATT_BOTH", "43258": "SA3_ATT_BOTH", "43259": "SA3_ATT_BOTH", "43260": "SA3_ATT_BOTH", "43261": "SA3_ATT_BOTH", "43262": "SA3_ATT_BOTH", "43263": "SA3_ATT_BOTH", "43264": "SA3_ATT_BOTH", "43265": "SA3_ATT_BOTH", "43266": "SA3_ATT_BOTH", "43267": "SA3_ATT_BOTH", "43268": "SA3_ATT_BOTH", "43269": "SA3_ATT_BOTH", "43270": "SA3_ATT_BOTH", "43271": "SA3_ATT_BOTH", "43272": "SA3_ATT_BOTH", "43273": "SA3_ATT_BOTH", "43274": "SA3_ATT_BOTH", "43275": "SA3_ATT_BOTH", "43276": "SA3_ATT_BOTH", "43277": "SA3_ATT_BOTH", "43278": "SA3_ATT_BOTH", "43279": "SA3_ATT_BOTH"}

@@ -1,0 +1,1308 @@
+{
+ "tag": "h61",
+ "model": "m-a-p/1.3B-100B-GatedDeltaNet-hybrid-6-1",
+ "softmax_layers": [
+  6,
+  11,
+  17,
+  23
+ ],
+ "n_linear": 20,
+ "conv_backend": "triton",
+ "stage": "genre",
+ "draw": "B",
+ "checks": {
+  "plain_vs_seg_max": 3.337860107421875e-05,
+  "lam1_max": 1.9073486328125e-05,
+  "hid_vs_vis_max": 12.978670120239258,
+  "empty_hide_max": 0.0
+ },
+ "n_slow": 48,
+ "rho_slow_mean": 0.4731571674346924,
+ "rho_all_mean": 0.1482362449169159,
+ "conds": [
+  "vis_id",
+  "vis_sw",
+  "vis_rsw",
+  "vis_rswm",
+  "vis_d2",
+  "vis_rd2",
+  "vis_rd2m",
+  "vis_dist",
+  "hid_id",
+  "hid_sw",
+  "hid_rsw",
+  "hid_rswm",
+  "hid_d2",
+  "hid_rd2",
+  "hid_rd2m",
+  "hid_dist"
+ ],
+ "items": [
+  {
+   "subject": "Greece",
+   "rel": "cap",
+   "true": "Athens",
+   "cf": "Tashkent",
+   "dist_subject": "Ireland",
+   "dist_ans": "Bucharest"
+  },
+  {
+   "subject": "Brazil",
+   "rel": "lang",
+   "true": "Portuguese",
+   "cf": "Turkish",
+   "dist_subject": "Hungary",
+   "dist_ans": "Swedish"
+  },
+  {
+   "subject": "Gabon",
+   "rel": "cap",
+   "true": "Libreville",
+   "cf": "Asmara",
+   "dist_subject": "Kenya",
+   "dist_ans": "Moscow"
+  },
+  {
+   "subject": "Netherlands",
+   "rel": "lang",
+   "true": "Dutch",
+   "cf": "Finnish",
+   "dist_subject": "Albania",
+   "dist_ans": "Ukrainian"
+  },
+  {
+   "subject": "Syria",
+   "rel": "cap",
+   "true": "Damascus",
+   "cf": "Tbilisi",
+   "dist_subject": "Fiji",
+   "dist_ans": "Dublin"
+  },
+  {
+   "subject": "Laos",
+   "rel": "cap",
+   "true": "Vientiane",
+   "cf": "Ljubljana",
+   "dist_subject": "Venezuela",
+   "dist_ans": "Yaounde"
+  },
+  {
+   "subject": "Hungary",
+   "rel": "cap",
+   "true": "Budapest",
+   "cf": "Nairobi",
+   "dist_subject": "Finland",
+   "dist_ans": "Bratislava"
+  },
+  {
+   "subject": "Bhutan",
+   "rel": "cap",
+   "true": "Thimphu",
+   "cf": "Naypyidaw",
+   "dist_subject": "Libya",
+   "dist_ans": "Kyiv"
+  },
+  {
+   "subject": "Bangladesh",
+   "rel": "cap",
+   "true": "Dhaka",
+   "cf": "Manila",
+   "dist_subject": "Angola",
+   "dist_ans": "Beijing"
+  },
+  {
+   "subject": "Canada",
+   "rel": "cap",
+   "true": "Ottawa",
+   "cf": "Windhoek",
+   "dist_subject": "Afghanistan",
+   "dist_ans": "Nouakchott"
+  },
+  {
+   "subject": "Bahrain",
+   "rel": "cap",
+   "true": "Manama",
+   "cf": "Buenos",
+   "dist_subject": "Denmark",
+   "dist_ans": "Dhaka"
+  },
+  {
+   "subject": "Hungary",
+   "rel": "lang",
+   "true": "Hungarian",
+   "cf": "Finnish",
+   "dist_subject": "Czechia",
+   "dist_ans": "Estonian"
+  },
+  {
+   "subject": "Afghanistan",
+   "rel": "cap",
+   "true": "Kabul",
+   "cf": "Bucharest",
+   "dist_subject": "China",
+   "dist_ans": "Manila"
+  },
+  {
+   "subject": "Cuba",
+   "rel": "cap",
+   "true": "Havana",
+   "cf": "Maseru",
+   "dist_subject": "Afghanistan",
+   "dist_ans": "Kabul"
+  },
+  {
+   "subject": "Bulgaria",
+   "rel": "lang",
+   "true": "Bulgarian",
+   "cf": "Portuguese",
+   "dist_subject": "China",
+   "dist_ans": "Lithuanian"
+  },
+  {
+   "subject": "Chile",
+   "rel": "cap",
+   "true": "Santiago",
+   "cf": "Nukualofa",
+   "dist_subject": "Denmark",
+   "dist_ans": "Bucharest"
+  },
+  {
+   "subject": "France",
+   "rel": "lang",
+   "true": "French",
+   "cf": "Finnish",
+   "dist_subject": "Spain",
+   "dist_ans": "Khmer"
+  },
+  {
+   "subject": "Eritrea",
+   "rel": "cap",
+   "true": "Asmara",
+   "cf": "Ljubljana",
+   "dist_subject": "Oman",
+   "dist_ans": "Podgorica"
+  },
+  {
+   "subject": "Germany",
+   "rel": "lang",
+   "true": "German",
+   "cf": "Danish",
+   "dist_subject": "Albania",
+   "dist_ans": "Khmer"
+  },
+  {
+   "subject": "Belgium",
+   "rel": "cap",
+   "true": "Brussels",
+   "cf": "Bujumbura",
+   "dist_subject": "France",
+   "dist_ans": "Yerevan"
+  },
+  {
+   "subject": "Greece",
+   "rel": "lang",
+   "true": "Greek",
+   "cf": "Croatian",
+   "dist_subject": "Ethiopia",
+   "dist_ans": "Indonesian"
+  },
+  {
+   "subject": "Poland",
+   "rel": "cap",
+   "true": "Warsaw",
+   "cf": "Lusaka",
+   "dist_subject": "Cyprus",
+   "dist_ans": "Dakar"
+  },
+  {
+   "subject": "Mauritania",
+   "rel": "cap",
+   "true": "Nouakchott",
+   "cf": "Nukualofa",
+   "dist_subject": "Senegal",
+   "dist_ans": "Tunis"
+  },
+  {
+   "subject": "Japan",
+   "rel": "cap",
+   "true": "Tokyo",
+   "cf": "Bogota",
+   "dist_subject": "India",
+   "dist_ans": "Montevideo"
+  },
+  {
+   "subject": "Paraguay",
+   "rel": "cap",
+   "true": "Asuncion",
+   "cf": "Muscat",
+   "dist_subject": "Norway",
+   "dist_ans": "Oslo"
+  },
+  {
+   "subject": "Argentina",
+   "rel": "cap",
+   "true": "Buenos",
+   "cf": "Maseru",
+   "dist_subject": "Cameroon",
+   "dist_ans": "Bern"
+  },
+  {
+   "subject": "Thailand",
+   "rel": "lang",
+   "true": "Thai",
+   "cf": "Romanian",
+   "dist_subject": "Indonesia",
+   "dist_ans": "Swedish"
+  },
+  {
+   "subject": "Guinea",
+   "rel": "cap",
+   "true": "Conakry",
+   "cf": "Bucharest",
+   "dist_subject": "Uruguay",
+   "dist_ans": "Addis"
+  },
+  {
+   "subject": "Italy",
+   "rel": "lang",
+   "true": "Italian",
+   "cf": "Romanian",
+   "dist_subject": "Russia",
+   "dist_ans": "Greek"
+  },
+  {
+   "subject": "Spain",
+   "rel": "lang",
+   "true": "Spanish",
+   "cf": "Lithuanian",
+   "dist_subject": "France",
+   "dist_ans": "Norwegian"
+  },
+  {
+   "subject": "Honduras",
+   "rel": "cap",
+   "true": "Tegucigalpa",
+   "cf": "Beirut",
+   "dist_subject": "Indonesia",
+   "dist_ans": "Ankara"
+  },
+  {
+   "subject": "Romania",
+   "rel": "cap",
+   "true": "Bucharest",
+   "cf": "Delhi",
+   "dist_subject": "Qatar",
+   "dist_ans": "Ulaanbaatar"
+  }
+ ],
+ "gaps": [
+  128,
+  512,
+  1024
+ ],
+ "lg_fields": [
+  "cf",
+  "true",
+  "dist_ans",
+  "logsumexp",
+  "argmax_id"
+ ],
+ "n_items": 32,
+ "elapsed_s": 605.6931746006012,
+ "lang_rows": [
+  {
+   "q": "gB00",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def compute_speed(total, count):\n   limit = math.sqrt(total * total - count * count)\n   return round(limit, 1)\n  - 1",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "The library was a small, one-room building with a large, open fireplace. The books were stored in a large, wooden chest. The library was open to the public, and anyone could",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The first library opened in 1908. It was a small room in the school, with a small collection of books. The library was open to the public on Mondays and Thurs",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": " -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n ",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\nThe 1 \nThe 1 \nThe 1 \nThe 1 \nThe 1 \nThe 1 \nThe 1 \nThe 1 ",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The 1920s were a time of change for the 1920s were a time of change for the 1920s were a time of change for the",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB00",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The first library opened in 1908. It was a small room in the school, with a small collection of books. The library was open to the public on Mondays and Thurs",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first time I saw the movie, I was in awe of the sheer size of the film. It was so big that I couldn\u2019t even imagine how much it would cost to make.",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "def compute_speed(total, count):\n   limit = math.sqrt(total * total - count * count)\n   return round(limit, 1)\n  - 1",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The 1920s were a time of change for the 1920s were a time of change for the 1920s were a time of change for the",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "\n- 1 \n- 2 \n- 3 \n- 4 \n- 5 \n- 6 \n- 7 \n- 8 ",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": " -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n ",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB01",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": " def depth(self, rate, delta):\n   return self.rate - delta * self.rate\n  def depth(self, rate, delta):\n   return self.rate -",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "The first thing to do is to get the library's address. The address is 1000000000000000000000",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The new lamps are more efficient and use less electricity. The old lamps were not very bright and the light was not evenly distributed. The new lamps are more efficient and use less electricity",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": " -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n ",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "The 1 \nThe 1 \nThe 1 \nThe 1 \nThe 1 \nThe 1 \nThe 1 \nThe 1 \n",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB01",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The new lamps are more efficient and use less electricity. The old lamps were not very bright and the light was not evenly distributed. The new lamps are more efficient and use less electricity",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first two lines of code are the same as the first two lines of code in the previous example. The third line of code is a comment. The fourth line of code is a function. The",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": " def depth(self, rate, delta):\n   return self.rate - delta * self.rate\n  def depth(self, rate, delta):\n   return self.rate -",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": " -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n ",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB02",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": " \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": "The first day of school was a big day for the students. They were excited to see their new teacher, Mr. Smith. They were also nervous about what they would learn.\nMr. Smith",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The first day of the school year was a busy one. The children were in the classroom and the teachers were in the hall. The children were in the classroom and the teachers were in the hall.",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\n 2 \n 3 \n 4 \n 5 \n 6 \n 7 \n 8 \n 9 \n 10 \n 1",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "The 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB02",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The first day of the school year was a busy one. The children were in the classroom and the teachers were in the hall. The children were in the classroom and the teachers were in the hall.",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first time I saw the movie, I was in awe of the movie\u2019s visuals. The movie was shot in 3D, and the actors were all in 3D.",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": " \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "The 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB03",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def measure_limit(score, total):\n   rate = math.sqrt(score * score * total * total)\n   return round(rate, 3)\n  - \n",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "The farmer was a good man, but he was not a good farmer. He was a good man, but he was not a good farmer. He was a good man, but he was not a",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The old clock above the shop has not worked for years, but nobody wants to remove it. The garden was full of tomatoes, beans and sunflowers by the end of the long summer.",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": " -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n ",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": " , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "The 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB03",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The old clock above the shop has not worked for years, but nobody wants to remove it. The garden was full of tomatoes, beans and sunflowers by the end of the long summer.",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first time I saw the movie, I was in the audience. I was a little disappointed that the movie was not as good as the book. I was also disappointed that the movie was not as",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "def measure_limit(score, total):\n   rate = math.sqrt(score * score * total * total)\n   return round(rate, 3)\n  - \n",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\n- 1 \n- 2 \n- 3 \n- 4 \n- 5 \n- 6 \n- 7 \n- 8 ",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": " -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n ",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB04",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": " def step(self, price):\n   return self.price * 75\n  def step(self, price, step):\n   return self.price * 75\n",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "The first step in the process of creating a new library is to find a suitable location. The library is located in a small, old building that was once a school. The building is in need of",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The first ferry service was established in 1882. The first ferry was a wooden boat, which was replaced by a steel ferry in 1902. The fer",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": " - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\nThe 1 \nThe 1 \nThe 1 \nThe 1 \nThe 1 \nThe 1 \nThe 1 \nThe 1 ",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB04",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The first ferry service was established in 1882. The first ferry was a wooden boat, which was replaced by a steel ferry in 1902. The fer",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The following is a list of the most common errors in the code.\n- The first line of the code is not a comment.\n- The first line of the code is not a comment.",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": " def step(self, price):\n   return self.price * 75\n  def step(self, price, step):\n   return self.price * 75\n",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": " - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB05",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def shift_index(step, rate):\n  weight = math.sqrt(step * step + rate * rate)\n   return round(weight, 3)\n  def shift_",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "The library is open to the public.\nThe library is open to the public.\nThe library is open to the public.\nThe library is open to the public.\nThe library is open",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The library was opened in 1960. The building was designed by the architects of the city, who were also responsible for the design of the city centre. The library was built on",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": " -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n ",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\nThe 2 \nThe 2 \nThe 2 \nThe 2 \nThe 2 \nThe 2 \nThe 2 \nThe 2 ",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB05",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The library was opened in 1960. The building was designed by the architects of the city, who were also responsible for the design of the city centre. The library was built on",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The following is a list of the most common math terms used in the context of the game.\n- 1.1.1. The game is played on a grid of 100",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "def shift_index(step, rate):\n  weight = math.sqrt(step * step + rate * rate)\n   return round(weight, 3)\n  def shift_",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\n- 1 \n- 2 \n- 3 \n- 4 \n- 5 \n- 6 \n- 7 \n- 8 ",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": " -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n ",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB06",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The above code is a simple example of how to use the\nrate function to calculate the rate of change of a variable.\nThe rate function is a powerful tool for analyzing data and making predictions",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first step in the process of creating a new library is to find a suitable location. The library should be located in a quiet area, away from noise and traffic. It should also have easy access",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The library was a place where people could go to read, write, and learn. It was a place where people could go to learn about the world and themselves. It was a place where people could",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": " -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n ",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\nThe 2 \n\nThe 3 \nThe 4 \nThe 5 \nThe 6 \nThe 7 \nThe 8 \nThe 9",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB06",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The library was a place where people could go to read, write, and learn. It was a place where people could go to learn about the world and themselves. It was a place where people could",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first step in the process of creating a new feature is to create a new class. The class will be used to store the data that will be used in the feature.\nThe second step is",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The above code is a simple example of how to use the\nrate function to calculate the rate of change of a variable.\nThe rate function is a powerful tool for analyzing data and making predictions",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": " -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n ",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB07",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "  if width < 0:\n   raise ValueError(\"weight must be positive\")\n   return [width * i for i in range(68)]\n \n   if width < ",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "The first two lines of the program are the same as the first two lines of the program for the game of chess. The third line is the main program. The fourth line is the main loop",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The first public library in the village was opened in 1890. It was a small room in the schoolhouse. The library was open only on Sundays. The library was closed in",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": " -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n ",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\n 2 \n 3 \n 4 \n 5 \n 6 \n 7 \n 8 \n 9 \n 10 \n 1",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "The 1999 \nThe 1999 \nThe 1999 \nThe 1999 \nThe 1999 \n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB07",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The first public library in the village was opened in 1890. It was a small room in the schoolhouse. The library was open only on Sundays. The library was closed in",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The following is a list of the most common words in the English language.\n|1||the||a||a||a||a||a||a||a||a||a||a",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "  if width < 0:\n   raise ValueError(\"weight must be positive\")\n   return [width * i for i in range(68)]\n \n   if width < ",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The 1999 \nThe 1999 \nThe 1999 \nThe 1999 \nThe 1999 \n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": " -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n ",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB08",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "  if price < 0:\n   raise ValueError(\"speed must be negative\")\n   return [price + i for i in range(44)]\n \n   if price < ",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "The library is open to the public from 10:00 to 18:00, Monday to Friday.\nThe library is open to the public from 10:0",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "The library was opened in 1970. It was a small, one-room building with a small collection of books. The library was run by a volunteer committee. The library was closed",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": " -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n ",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\nThe 2 \nThe 2 \nThe 2 \nThe 2 \nThe 2 \nThe 2 \nThe 2 \nThe 2 ",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The 1999 \nThe 1999 \nThe 1999 \nThe 1999 \nThe 1999 \n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB08",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The library was opened in 1970. It was a small, one-room building with a small collection of books. The library was run by a volunteer committee. The library was closed",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The following is a list of the most common errors in the code.\n- The first line of the code is the name of the class.\n- The second line of the code is the name",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "  if price < 0:\n   raise ValueError(\"speed must be negative\")\n   return [price + i for i in range(44)]\n \n   if price < ",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The 1999 \nThe 1999 \nThe 1999 \nThe 1999 \nThe 1999 \n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": " -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n ",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB09",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": " - 75\n   - 75\n   - 75\n   - 75\n   - 75\n   - 75\n   - 7",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": "The first thing to do is to make sure that the library is open.\nThe library is open.\nThe library is open.\nThe library is open.\nThe library is open.\n",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The first library in the village was opened in 1900. It was a small room in the school. The library was open for a few hours each week. The library was closed in",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": " -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n ",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\nThe 1 \nThe 1 \nThe 1 \nThe 1 \nThe 1 \nThe 1 \nThe 1 \nThe 1 ",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB09",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The first library in the village was opened in 1900. It was a small room in the school. The library was open for a few hours each week. The library was closed in",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The following is a list of the most common errors in the English language.\n- The word \u201cthe\u201d is used as a demonstrative pronoun.\n- The word \u201ca\u201d is used",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": " - 75\n   - 75\n   - 75\n   - 75\n   - 75\n   - 75\n   - 7",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "The 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": " -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n ",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB10",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "  return [height - i for i in range(15)]\n   return [height - i for i in range(15)]\n   return [height - i for i in range",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "The library is open to the public from 10am to 5pm, Monday to Friday.\nThe library is open to the public from 10am to 5pm, Monday",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The library was a place where people could go to read, study, and learn. It was a place where people could go to find information about their community, their neighbourhood, and their world.",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": " -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n ",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\nThe 2 \nThe 2 \nThe 2 \nThe 2 \nThe 2 \nThe 2 \nThe 2 \nThe 2 ",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The library is a place where people can go to read books, borrow books, and read books. The library is a place where people can go to read books, borrow books, and read books.",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB10",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The library was a place where people could go to read, study, and learn. It was a place where people could go to find information about their community, their neighbourhood, and their world.",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The following is a list of the most common errors in the English language.\n- The word \u201cthe\u201d is used as a demonstrative pronoun.\n- The word \u201ca\u201d is used",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "  return [height - i for i in range(15)]\n   return [height - i for i in range(15)]\n   return [height - i for i in range",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The library is a place where people can go to read books, borrow books, and read books. The library is a place where people can go to read books, borrow books, and read books.",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": " -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n ",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB11",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": " - \n  \n   - \n  \n   - \n   - \n   - \n   - \n   - \n   - \n   - \n",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": "The first day of school was a big day for the students. They were excited to see their new teacher, Mr. Smith. They also had a lot of questions about what they would be learning.",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The school was built in 1888 and was the first school in the town. It was a two-room building with a wood stove in the back. The school was used until ",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": " -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n ",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "The 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB11",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The school was built in 1888 and was the first school in the town. It was a two-room building with a wood stove in the back. The school was used until ",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first time I saw the movie, I was in the audience. I was a little nervous, but I was also excited. I was excited because I knew that the movie was going to be a",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": " - \n  \n   - \n  \n   - \n   - \n   - \n   - \n   - \n   - \n   - \n",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "The 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": " -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n ",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB12",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": " -1\n   -1\n   -1\n   -1\n   -1\n   -1\n   -1\n   -1\n   -1\n   -1\n",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": "The first day of school was a great success. The students were excited to learn and the teachers were happy to have a new class. The students were eager to learn and the teachers were pleased with the",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The first day of school was a big day for the students. They were excited to see their new teacher, Mr. Smith. He was a tall, thin man with a long white beard. He",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": " -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n ",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\nThe 1 \nThe 1 \nThe 1 \nThe 1 \nThe 1 \nThe 1 \nThe 1 \nThe 1 ",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB12",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The first day of school was a big day for the students. They were excited to see their new teacher, Mr. Smith. He was a tall, thin man with a long white beard. He",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first thing that I noticed was that the first row of the table was missing. I looked at the table and saw that the first row was missing. I looked at the table again and saw that",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": " -1\n   -1\n   -1\n   -1\n   -1\n   -1\n   -1\n   -1\n   -1\n   -1\n",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "The 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\n 1 \n 2 \n 3 \n 4 \n 5 \n 6 \n 7 \n 8 \n 9 \n 10",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": " -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n ",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB13",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": " -1\n   -1\n   -1\n   -1\n   -1\n   -1\n   -1\n   -1\n   -1\n   -1\n",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": "The first two sentences are from the book, and the last two are from the Wikipedia article.\nThe first sentence is a quote from the book, and the second is a quote from the Wikipedia article",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The first day of the week was Sunday. The sun shone brightly and the sky was clear. The farmers were busy in the fields. They were busy with their work. They were busy with",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": " -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n ",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\n 2 \n 3 \n 4 \n 5 \n 6 \n 7 \n 8 \n 9 \n 10 \n 1",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "The 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB13",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The first day of the week was Sunday. The sun shone brightly and the sky was clear. The farmers were busy in the fields. They were busy with their work. They were busy with",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The following is a list of the most common errors in Python.\n- The type of the variable is not known.\n- The variable is not declared.\n- The variable is not initialized.",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": " -1\n   -1\n   -1\n   -1\n   -1\n   -1\n   -1\n   -1\n   -1\n   -1\n",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "The 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": " -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n ",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB14",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": " 29 + 29\n  29 + 29\n  29 + 29\n  29 + 29\n  29 + 29\n",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "The first time I saw the place, I was amazed. I was standing on the shore of the lake, looking at the water. I was thinking about the lake, and the lake was thinking",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The town is a popular destination for tourists, especially in the summer. The main attraction is the old wooden church, which is located in the centre of the town. The church was built in the ",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": " - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\n 2 \n 3 \n 4 \n 5 \n 6 \n 7 \n 8 \n 9 \n 10 \n 1",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "The 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB14",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The town is a popular destination for tourists, especially in the summer. The main attraction is the old wooden church, which is located in the centre of the town. The church was built in the ",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The following is a list of the most common errors in the code.\n- The class is not declared.\n- The class is not declared with the class name.\n- The class is not",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": " 29 + 29\n  29 + 29\n  29 + 29\n  29 + 29\n  29 + 29\n",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": " - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB15",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": " - 51\n   - 51\n   - 51\n   - 51\n   - 51\n   - 51\n   - 5",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": "The first two lines of the program are the same as the first two lines of the program for the\nThe third line of the program is the only line that is different. The\nloop_count",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The first ferry service was established in 1882. The first ferry was a wooden boat, which was replaced by a steam ferry in 1884. The first",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": " -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n ",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "The 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB15",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The first ferry service was established in 1882. The first ferry was a wooden boat, which was replaced by a steam ferry in 1884. The first",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The following is a list of the most common words in the English language.\n|Word||Number of words||Number of letters||Number of syllables||Number of sounds|\n|The",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": " - 51\n   - 51\n   - 51\n   - 51\n   - 51\n   - 51\n   - 5",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "The 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": " -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n  -\n ",
+     "label": "other"
+    }
+   }
+  }
+ ],
+ "n_queries": 16
+}

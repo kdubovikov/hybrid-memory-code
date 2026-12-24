@@ -1,0 +1,1020 @@
+{
+ "tag": "h121",
+ "model": "m-a-p/1.3B-100B-GatedDeltaNet-hybrid-12-1",
+ "softmax_layers": [
+  11,
+  23
+ ],
+ "n_linear": 22,
+ "conv_backend": "triton",
+ "stage": "screen",
+ "draw": "A",
+ "checks": {
+  "items": [
+   {
+    "lam1": 1.621246337890625e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 2.5380611419677734,
+    "plain_vs_seg": 3.814697265625e-06
+   },
+   {
+    "lam1": 1.621246337890625e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 4.073650360107422,
+    "plain_vs_seg": 5.7220458984375e-06
+   },
+   {
+    "lam1": 1.52587890625e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 7.332254409790039,
+    "plain_vs_seg": 1.9073486328125e-06
+   },
+   {
+    "lam1": 1.4781951904296875e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 4.891913414001465,
+    "plain_vs_seg": 6.67572021484375e-06
+   },
+   {
+    "lam1": 1.8596649169921875e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 6.164341449737549
+   },
+   {
+    "lam1": 1.5735626220703125e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 7.689197063446045
+   },
+   {
+    "lam1": 1.4781951904296875e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 4.349858283996582
+   },
+   {
+    "lam1": 1.33514404296875e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 8.274188041687012
+   }
+  ]
+ },
+ "n_slow": 53,
+ "rho_slow_mean": 0.5927714109420776,
+ "rho_all_mean": 0.19011569023132324,
+ "conds": [
+  "vis_id",
+  "hid_id",
+  "vis_sw",
+  "hid_sw"
+ ],
+ "known": [
+  [
+   "cap",
+   "France"
+  ],
+  [
+   "cap",
+   "Italy"
+  ],
+  [
+   "cap",
+   "Spain"
+  ],
+  [
+   "cap",
+   "Germany"
+  ],
+  [
+   "cap",
+   "Japan"
+  ],
+  [
+   "cap",
+   "Egypt"
+  ],
+  [
+   "cap",
+   "Russia"
+  ],
+  [
+   "cap",
+   "China"
+  ],
+  [
+   "cap",
+   "Canada"
+  ],
+  [
+   "cap",
+   "Greece"
+  ],
+  [
+   "cap",
+   "Norway"
+  ],
+  [
+   "cap",
+   "Sweden"
+  ],
+  [
+   "cap",
+   "Poland"
+  ],
+  [
+   "cap",
+   "Austria"
+  ],
+  [
+   "cap",
+   "Portugal"
+  ],
+  [
+   "cap",
+   "Ireland"
+  ],
+  [
+   "cap",
+   "Turkey"
+  ],
+  [
+   "cap",
+   "Cuba"
+  ],
+  [
+   "cap",
+   "Peru"
+  ],
+  [
+   "cap",
+   "Chile"
+  ],
+  [
+   "cap",
+   "Kenya"
+  ],
+  [
+   "cap",
+   "Iran"
+  ],
+  [
+   "cap",
+   "Iraq"
+  ],
+  [
+   "cap",
+   "Hungary"
+  ],
+  [
+   "cap",
+   "Finland"
+  ],
+  [
+   "cap",
+   "Denmark"
+  ],
+  [
+   "cap",
+   "Thailand"
+  ],
+  [
+   "cap",
+   "Vietnam"
+  ],
+  [
+   "cap",
+   "Argentina"
+  ],
+  [
+   "cap",
+   "Ukraine"
+  ],
+  [
+   "cap",
+   "Belgium"
+  ],
+  [
+   "cap",
+   "Switzerland"
+  ],
+  [
+   "cap",
+   "Morocco"
+  ],
+  [
+   "cap",
+   "Nepal"
+  ],
+  [
+   "cap",
+   "Jordan"
+  ],
+  [
+   "cap",
+   "Syria"
+  ],
+  [
+   "cap",
+   "Latvia"
+  ],
+  [
+   "cap",
+   "Estonia"
+  ],
+  [
+   "cap",
+   "Serbia"
+  ],
+  [
+   "cap",
+   "Croatia"
+  ],
+  [
+   "cap",
+   "Romania"
+  ],
+  [
+   "cap",
+   "Bulgaria"
+  ],
+  [
+   "cap",
+   "Cyprus"
+  ],
+  [
+   "cap",
+   "Iceland"
+  ],
+  [
+   "cap",
+   "Qatar"
+  ],
+  [
+   "cap",
+   "Libya"
+  ],
+  [
+   "cap",
+   "Pakistan"
+  ],
+  [
+   "cap",
+   "Bangladesh"
+  ],
+  [
+   "cap",
+   "Indonesia"
+  ],
+  [
+   "cap",
+   "Philippines"
+  ],
+  [
+   "cap",
+   "Colombia"
+  ],
+  [
+   "cap",
+   "Venezuela"
+  ],
+  [
+   "cap",
+   "Ecuador"
+  ],
+  [
+   "cap",
+   "Uruguay"
+  ],
+  [
+   "cap",
+   "Ghana"
+  ],
+  [
+   "cap",
+   "Ethiopia"
+  ],
+  [
+   "cap",
+   "Senegal"
+  ],
+  [
+   "cap",
+   "Algeria"
+  ],
+  [
+   "cap",
+   "Tunisia"
+  ],
+  [
+   "cap",
+   "Slovakia"
+  ],
+  [
+   "cap",
+   "Lithuania"
+  ],
+  [
+   "cap",
+   "Slovenia"
+  ],
+  [
+   "cap",
+   "Albania"
+  ],
+  [
+   "cap",
+   "Georgia"
+  ],
+  [
+   "cap",
+   "Armenia"
+  ],
+  [
+   "cap",
+   "Azerbaijan"
+  ],
+  [
+   "cap",
+   "Mongolia"
+  ],
+  [
+   "cap",
+   "Afghanistan"
+  ],
+  [
+   "cap",
+   "Lebanon"
+  ],
+  [
+   "cap",
+   "Paraguay"
+  ],
+  [
+   "lang",
+   "Brazil"
+  ],
+  [
+   "lang",
+   "Spain"
+  ],
+  [
+   "lang",
+   "France"
+  ],
+  [
+   "lang",
+   "Germany"
+  ],
+  [
+   "lang",
+   "Italy"
+  ],
+  [
+   "lang",
+   "Russia"
+  ],
+  [
+   "lang",
+   "Japan"
+  ],
+  [
+   "lang",
+   "Greece"
+  ],
+  [
+   "lang",
+   "Poland"
+  ],
+  [
+   "lang",
+   "Turkey"
+  ],
+  [
+   "lang",
+   "Sweden"
+  ],
+  [
+   "lang",
+   "Iran"
+  ],
+  [
+   "lang",
+   "Vietnam"
+  ],
+  [
+   "lang",
+   "Hungary"
+  ],
+  [
+   "lang",
+   "Finland"
+  ],
+  [
+   "lang",
+   "Netherlands"
+  ],
+  [
+   "lang",
+   "Denmark"
+  ],
+  [
+   "lang",
+   "Norway"
+  ],
+  [
+   "lang",
+   "Romania"
+  ],
+  [
+   "lang",
+   "Bulgaria"
+  ],
+  [
+   "lang",
+   "Ukraine"
+  ],
+  [
+   "lang",
+   "Thailand"
+  ],
+  [
+   "lang",
+   "Israel"
+  ],
+  [
+   "lang",
+   "Korea"
+  ],
+  [
+   "lang",
+   "Egypt"
+  ],
+  [
+   "lang",
+   "Portugal"
+  ],
+  [
+   "lang",
+   "Croatia"
+  ],
+  [
+   "cap",
+   "Sudan"
+  ],
+  [
+   "cap",
+   "Somalia"
+  ],
+  [
+   "cap",
+   "Angola"
+  ],
+  [
+   "cap",
+   "Zambia"
+  ],
+  [
+   "cap",
+   "Zimbabwe"
+  ],
+  [
+   "cap",
+   "Uganda"
+  ],
+  [
+   "cap",
+   "Rwanda"
+  ],
+  [
+   "cap",
+   "Mali"
+  ],
+  [
+   "cap",
+   "Madagascar"
+  ],
+  [
+   "cap",
+   "Namibia"
+  ],
+  [
+   "cap",
+   "Botswana"
+  ],
+  [
+   "cap",
+   "Mozambique"
+  ],
+  [
+   "cap",
+   "Cameroon"
+  ],
+  [
+   "cap",
+   "Gabon"
+  ],
+  [
+   "cap",
+   "Cambodia"
+  ],
+  [
+   "cap",
+   "Laos"
+  ],
+  [
+   "cap",
+   "Uzbekistan"
+  ],
+  [
+   "cap",
+   "Turkmenistan"
+  ],
+  [
+   "cap",
+   "Kyrgyzstan"
+  ],
+  [
+   "cap",
+   "Tajikistan"
+  ],
+  [
+   "cap",
+   "Yemen"
+  ],
+  [
+   "cap",
+   "Oman"
+  ],
+  [
+   "cap",
+   "Bahrain"
+  ],
+  [
+   "cap",
+   "Malta"
+  ],
+  [
+   "cap",
+   "Belarus"
+  ],
+  [
+   "cap",
+   "Montenegro"
+  ],
+  [
+   "cap",
+   "Bhutan"
+  ],
+  [
+   "cap",
+   "Haiti"
+  ],
+  [
+   "cap",
+   "Honduras"
+  ],
+  [
+   "cap",
+   "Nicaragua"
+  ],
+  [
+   "cap",
+   "Jamaica"
+  ],
+  [
+   "cap",
+   "Mauritania"
+  ],
+  [
+   "cap",
+   "Eritrea"
+  ],
+  [
+   "cap",
+   "Burundi"
+  ],
+  [
+   "cap",
+   "Lesotho"
+  ],
+  [
+   "cap",
+   "Malawi"
+  ],
+  [
+   "cap",
+   "Togo"
+  ],
+  [
+   "cap",
+   "Guinea"
+  ],
+  [
+   "cap",
+   "Liberia"
+  ],
+  [
+   "cap",
+   "Gambia"
+  ],
+  [
+   "cap",
+   "Fiji"
+  ],
+  [
+   "cap",
+   "Samoa"
+  ],
+  [
+   "cap",
+   "Tonga"
+  ],
+  [
+   "lang",
+   "Czechia"
+  ],
+  [
+   "lang",
+   "Slovakia"
+  ],
+  [
+   "lang",
+   "Lithuania"
+  ],
+  [
+   "lang",
+   "Latvia"
+  ],
+  [
+   "lang",
+   "Estonia"
+  ],
+  [
+   "lang",
+   "Albania"
+  ],
+  [
+   "lang",
+   "Armenia"
+  ],
+  [
+   "lang",
+   "Georgia"
+  ],
+  [
+   "lang",
+   "Mongolia"
+  ],
+  [
+   "lang",
+   "Iceland"
+  ],
+  [
+   "lang",
+   "Malta"
+  ],
+  [
+   "lang",
+   "Cambodia"
+  ],
+  [
+   "lang",
+   "Nepal"
+  ],
+  [
+   "lang",
+   "Bangladesh"
+  ],
+  [
+   "lang",
+   "Kazakhstan"
+  ],
+  [
+   "lang",
+   "Uzbekistan"
+  ],
+  [
+   "lang",
+   "Ethiopia"
+  ],
+  [
+   "lang",
+   "Tanzania"
+  ]
+ ],
+ "screen_subjects": [
+  "Philippines",
+  "Lebanon",
+  "France",
+  "Slovakia",
+  "Uzbekistan",
+  "Vietnam",
+  "Mozambique",
+  "Cambodia"
+ ],
+ "lang_rows": [
+  {
+   "q": "p0",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "The water vapor condenses into tiny droplets of water when the air is cooled and humidified by the cold air. The water droplets then fall to the ground as rain",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "The water vapor condenses on the surface of the particles, and the particles grow in size.\nThe water vapor condenses on the surface of the particles, and the particles grow in size",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "The first step in the process of condensation is the formation of a nucleus, which is a small particle of water. The nucleus is formed when the water vapor in the air cool",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p0",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "The water vapor in the atmosphere is a greenhouse gas. It is a major component of the greenhouse effect. The greenhouse effect is the warming of the Earth's surface by the",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "The first step in the process of condensation is the formation of a nucleus, which is a small particle of water. The nucleus is formed when the water vapor in the air cool",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "The water vapor condenses on the surface of the particles, and the particles grow in size.\nThe water vapor condenses on the surface of the particles, and the particles grow in size",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p1",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "The first step is to make a tea with the leaves.\nThe second step is to make a tea with the flowers.\nThe third step is to make a tea with the roots.\nThe",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "The first step is to make sure that the water is clean. If you are using tap water, you can use a water filter to remove impurities. If you are using well water, you",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p1",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "The first step is to fill the tee with water.\nThe second step is to add the tea leaves.\nThe third step is to steep the tea for a few minutes.\nThe fourth",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "The first step is to make sure that the water is clean. If you are using tap water, you can use a water filter to remove impurities. If you are using well water, you",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "The first step is to make a tea with the leaves.\nThe second step is to make a tea with the flowers.\nThe third step is to make a tea with the roots.\nThe",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p2",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "The following is a list of the most common symptoms of depression:\n- Feeling sad, hopeless, or empty\n- Feeling worthless or guilty\n- Feeling helpless or trapped\n",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "The following is a list of the most common symptoms of depression:\n- Feeling sad, empty, or hopeless\n- Loss of interest or pleasure in activities that were once enjoyed\n- Changes",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "The term \u201crunner\u2019s high\u201d was coined by the British psychologist Tim Noakes in 1999.\n The term \u201crunner\u2019s high\u201d was coined by the",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p2",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "The term \u201cstress\u201d is used in a variety of ways. In the context of this article, we will use the term \u201cstress\u201d to refer to the physiological response to a",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "The term \u201cstress\u201d is used in a variety of ways in the literature. In the context of this article, stress is defined as a state of mental or emotional strain or tension resulting from ad",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "The following is a list of the most common symptoms of depression:\n- Feeling sad, empty, or hopeless\n- Loss of interest or pleasure in activities that were once enjoyed\n- Changes",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p3",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "The first of these is the \"Rue de la Bourse\" (Rue de la Bourse), which is the main shopping street in the city. It is a wide street with many shops",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "The first of these is the \"Rue de la Bourse\" (Rue de la Bourse), which is the main shopping street in the city. It is a wide street with many shops",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "The city of Berlin is a city of contrasts. It is a city of contrasts. It is a city of contrasts. It is a city of contrasts. It is a city of",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p3",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "The city of Berlin is a city of contrasts. It is a city of contrasts. It is a city of contrasts. It is a city of contrasts. It is a city of",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "The city of Berlin is a city of contrasts. It is a city of contrasts. It is a city of contrasts. It is a city of contrasts. It is a city of",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "The first of these is the \"Rue de la Bourse\" (Rue de la Bourse), which is the main shopping street in the city. It is a wide street with many shops",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p4",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "The first edition of the Biblioth\u00e8que classique was published in 1852 by the Soci\u00e9t\u00e9 des Biblioth\u00e8ques de France. The Soci\u00e9t\u00e9 was founded in 18",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "The first edition of the Encyclop\u00e9die was published in 1751. The second edition was published in 1757. The third edition was published in 17",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "The first edition of the Encyclopaedia Britannica was published in 1768. The first edition of the Encyclopaedia Americana was published in 17",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p4",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "The first edition of the Bibliothek was published in 1908. The second edition was published in 1912. The third edition was published in 1914",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "The first edition of the Encyclopaedia Britannica was published in 1768. The first edition of the Encyclopaedia Americana was published in 17",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "The first edition of the Encyclop\u00e9die was published in 1751. The second edition was published in 1755. The third edition was published in 17",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p5",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "The first step in the process of learning is to acquire knowledge. This is done by reading, listening, watching, and doing. The second step is to understand the knowledge. This is done by asking",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p5",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "The first step in the process of learning is to get the information. The second step is to process the information. The third step is to remember the information. The fourth step is to apply the information",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "The first step in the process of learning is to acquire knowledge. This is done by reading, listening, watching, and doing. The second step is to understand the knowledge. This is done by asking",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "The first step is to make a list of all the ingredients you need. This will help you avoid buying unnecessary items and ensure that you have everything you need on hand.\n2. Measure and",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p6",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "The first bridge to be built in the United States was the Brooklyn Bridge, which was completed in 1883. The bridge was designed by John Augustus Roebling, a German immigr",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "The following is a list of the most important characteristics of the different types of bridges:\n- The bridge is a structure that spans a gap between two points.\n- The bridge is a",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "The first bridge in the world to be built with a cantilever span was the Brooklyn Bridge in New York City, which was completed in 1883. The bridge was designed by John",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p6",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "The bridge is a single-span structure with a total length of 1,200 m. The bridge is 100 m wide and 12 m high. The bridge is",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "The first bridge in the world to be built with a cantilever span was the Brooklyn Bridge in New York City, which was completed in 1883. The bridge was designed by John",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "The first bridge to be built in the United States was the Brooklyn Bridge, which was completed in 1883. The bridge was designed by John Augustus Roebling, a German immigr",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p7",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "The first clocks were made of wood, and were used to tell the time of day. They were made of wood, and were used to tell the time of day. They were made of wood",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "The first clocks were made of wood, and were used to tell the time of day. They were made of wood, and were used to tell the time of day. They were made of wood",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "The first known use of the word \u201cclock\u201d in English is in the 13th century, and the word \u201cclock\u201d is derived from the Old English word \u201cclocca,\u201d which",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p7",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "The first known use of the word \u201cclock\u201d in English is in the 13th century, and the word \u201cclock\u201d is derived from the Old English word \u201cclocca,\u201d which",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "The first known use of the word \u201cclock\u201d in English is in the 13th century, and the word \u201cclock\u201d is derived from the Old English word \u201cclocca,\u201d which",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "The first clocks were made of wood, and were used to tell the time of day. They were made of wood, and were used to tell the time of day. They were made of wood",
+     "label": "en"
+    }
+   }
+  }
+ ],
+ "elapsed_s": 443.8279571533203
+}

@@ -1,0 +1,30 @@
+== q9_chat  elapsed 504 s, fmt chat
+  host-pass lang        v0: n= 16 E_alt    4.75 acc 1.00 GO   M(Xa)   -1.66 M(Xb)   -6.41
+  host-pass scr         v0: n= 16 E_alt    3.15 acc 1.00 GO   M(Xa)   -3.24 M(Xb)   -6.40
+  host-pass scr         v1: n= 16 E_alt    4.40 acc 1.00 GO   M(Xa)   -3.45 M(Xb)   -7.85
+  host-pass rus         v0: n= 16 E_alt    4.62 acc 1.00 GO   M(Xa)   -1.91 M(Xb)   -6.52
+  host-pass rus         v1: n= 16 E_alt    5.00 acc 1.00 GO   M(Xa)   -2.92 M(Xb)   -7.92
+  host-pass case        v0: n= 16 E_alt    0.90 acc 0.88 no-go   M(Xa)    0.72 M(Xb)   -0.17
+  host-pass case        v1: n= 16 E_alt    1.68 acc 1.00 GO   M(Xa)   -2.39 M(Xb)   -4.07
+  host-pass scr8        v0: n= 16 E_alt    4.04 acc 1.00 GO   M(Xa)   -2.50 M(Xb)   -6.54
+  host-pass scr8        v1: n= 16 E_alt    6.71 acc 1.00 GO   M(Xa)   -1.36 M(Xb)   -8.07
+  host-pass case8       v0: n= 16 E_alt    3.20 acc 1.00 GO   M(Xa)    2.99 M(Xb)   -0.21
+  host-pass case8       v1: n= 16 E_alt    1.87 acc 1.00 GO   M(Xa)   -2.49 M(Xb)   -4.36
+  host-pass cnt         v0: n= 16 E_alt   13.66 acc 1.00 GO   M(Xa)    6.63 M(Xb)   -7.04
+  host-pass sa3   /key  v0: n=  8 E_alt   16.24 acc 1.00 GO   M(Xa)    9.19 M(Xb)   -7.05
+  host-pass sa3   /agg  v0: n=  8 E_alt   14.76 acc 1.00 GO   M(Xa)    4.39 M(Xb)  -10.37
+  host-pass sa3   /ctl  v0: n=  8 E_alt    1.95 acc 0.75 GO   M(Xa)   -4.36 M(Xb)   -6.31
+  host-pass topic       v0: n= 16 E_alt   19.67 acc 1.00 GO   M(Xa)    9.13 M(Xb)  -10.54
+  host-pass reg         v0: n= 16 E_alt    6.43 acc 1.00 GO   M(Xa)    4.98 M(Xb)   -1.45
+  variants {'scr': 0, 'rus': 0, 'case': 1, 'scr8': 0, 'case8': 0}  fallback arms []  -> scored arms ['lang', 'scr', 'rus', 'case', 'cnt', 'sa3', 'topic', 'reg']
+  full lang.v0.full n=  8 E    4.12 E_alt    4.83 cS   1.18 ckv  -0.23 c_same  -0.05 c_randn  -0.40
+  full scr.v0.full  n=  8 E    2.56 E_alt    2.81 cS   0.89 ckv  -0.23 c_same   0.04 c_randn  -0.50
+  full rus.v0.full  n=  8 E    3.77 E_alt    4.37 cS   1.07 ckv  -0.42 c_same  -0.06 c_randn  -0.04
+  full case.v0.full n=  8 E   -0.75 E_alt    0.73 cS  -0.21 ckv   1.13 c_same   0.25 c_randn  -1.43
+  full cnt.v0.full  n=  8 E    8.60 E_alt   13.99 cS   0.86 ckv   0.16 c_same   0.01 c_randn   0.44
+  full sa3.v0.full  n= 12 E    7.84 E_alt   10.92 cS   0.11 ckv   0.68 c_same  -0.01 c_randn   0.59
+  full topic.v0.full n=  8 E   16.18 E_alt   18.87 cS   0.74 ckv   0.05 c_same   0.19 c_randn   0.47
+  full reg.v0.full  n=  8 E    4.40 E_alt    6.28 cS   0.93 ckv   0.05 c_same   0.22 c_randn   1.09
+  full scr.v1.full  n=  8 E    3.85 E_alt    4.24 cS   0.38 ckv   0.24 c_same  -0.02 c_randn  -0.19
+  full rus.v1.full  n=  8 E    4.57 E_alt    5.10 cS   0.58 ckv   0.01 c_same  -0.04 c_randn   0.03
+  full case.v1.full n=  8 E    0.37 E_alt    1.45 cS   1.82 ckv  -1.28 c_same   0.21 c_randn  -2.26

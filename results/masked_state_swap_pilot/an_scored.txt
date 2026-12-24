@@ -1,0 +1,25 @@
+=== draw A: 32 items; facts verdict GRADUAL; gate_pure True; language verdict NOT-TESTABLE; principle: PARTLY (gradual eviction of the fact; language arm not testable)
+  g13   softmax 0: C_hid +9.39 [8.572748184204102, 10.19101619720459]  R_hid 1.00   | C_vis +9.39 | E_hid +9.85 Erand_hid +0.45 | P_ctx vis 0.67 hid 0.67 dist 0.00 | dial_hid +4.62 dial_vis +4.62
+  h241  softmax 1: C_hid +5.69 [5.061479091644287, 6.369132041931152]  R_hid 0.61 [0.5487996935844421, 0.6669394373893738] RETAINED | C_vis +8.86 | E_hid +6.36 Erand_hid +0.67 | P_ctx vis 0.89 hid 0.14 dist 0.00 | dial_hid +3.40 dial_vis +1.86
+  h121  softmax 2: C_hid +3.67 [3.158803701400757, 4.145775318145752]  R_hid 0.39 [0.3376304507255554, 0.44279229640960693] PARTIAL | C_vis +8.23 | E_hid +3.91 Erand_hid +0.24 | P_ctx vis 0.86 hid 0.02 dist 0.00 | dial_hid +4.18 dial_vis +1.55
+  h61   softmax 4: C_hid +1.80 [1.5237764120101929, 2.086184024810791]  R_hid 0.19 [0.16388988494873047, 0.22262661159038544] EVICTED | C_vis +2.90 | E_hid +1.83 Erand_hid +0.03 | P_ctx vis 0.96 hid 0.00 dist 0.00 | dial_hid +2.01 dial_vis +0.84
+  h31   softmax 8: C_hid +1.12 [0.9212566614151001, 1.3176263570785522]  R_hid 0.12 [0.10112948715686798, 0.13791152834892273] EVICTED | C_vis +1.73 | E_hid +1.08 Erand_hid -0.04 | P_ctx vis 0.74 hid 0.00 dist 0.00 | dial_hid +1.11 dial_vis +0.92
+  tf13 hide cost {'mean': 13.789125442504883, 'ci': [12.45354175567627, 15.19306755065918], 'ok_ge_2': True, 'pctx_vis': 0.84375, 'pctx_hid': 0.0}
+  lang g13  : own-passage 0.56 testable False | L_hid +0.03 [-0.25, 0.3125] R_L 1.00 | donor-lang hid_sw 0.38 hid_id 0.34 hid_dist 0.56 | L_vis +0.03
+  lang h241 : own-passage 0.53 testable False | L_hid +0.31 [0.1875, 0.40703124999999574] R_L 10.00 | donor-lang hid_sw 0.31 hid_id 0.00 hid_dist 0.47 | L_vis +0.44
+  lang h121 : own-passage 0.72 testable True | L_hid -0.34 [-0.4375, -0.21875] R_L -11.00 | donor-lang hid_sw 0.12 hid_id 0.47 hid_dist 0.50 | L_vis +0.19
+  lang h61  : own-passage 0.72 testable True | L_hid +0.41 [0.3125, 0.5] R_L 13.00 | donor-lang hid_sw 0.41 hid_id 0.00 hid_dist 0.12 | L_vis +0.47
+  lang h31  : own-passage 0.72 testable True | L_hid +0.22 [0.09375, 0.375] R_L 7.00 | donor-lang hid_sw 0.22 hid_id 0.00 hid_dist 0.50 | L_vis +0.22
+=== draw B: 32 items; facts verdict GRADUAL; gate_pure True; language verdict FALLS; principle: NOT-SUPPORTED as a content-type split (language falls with the fact: capacity share)
+  g13   softmax 0: C_hid +9.52 [8.505498886108398, 10.617308616638184]  R_hid 1.00   | C_vis +9.52 | E_hid +9.91 Erand_hid +0.39 | P_ctx vis 0.85 hid 0.85 dist 0.03 | dial_hid +3.83 dial_vis +3.83
+  h241  softmax 1: C_hid +6.17 [5.367358684539795, 7.075752258300781]  R_hid 0.65 [0.590968668460846, 0.7127206325531006] RETAINED | C_vis +8.51 | E_hid +6.97 Erand_hid +0.79 | P_ctx vis 0.88 hid 0.35 dist 0.00 | dial_hid +3.54 dial_vis +2.30
+  h121  softmax 2: C_hid +3.73 [3.1859302520751953, 4.342382907867432]  R_hid 0.39 [0.3443085551261902, 0.4485132098197937] PARTIAL | C_vis +8.11 | E_hid +4.07 Erand_hid +0.35 | P_ctx vis 0.97 hid 0.04 dist 0.00 | dial_hid +4.27 dial_vis +1.37
+  h61   softmax 4: C_hid +1.83 [1.5352473258972168, 2.1332931518554688]  R_hid 0.19 [0.16264811158180237, 0.22266645729541779] EVICTED | C_vis +2.58 | E_hid +1.95 Erand_hid +0.12 | P_ctx vis 0.95 hid 0.00 dist 0.00 | dial_hid +2.15 dial_vis +0.84
+  h31   softmax 8: C_hid +0.99 [0.7621820569038391, 1.2174252271652222]  R_hid 0.10 [0.08150792121887207, 0.1271272599697113] EVICTED | C_vis +1.57 | E_hid +1.02 Erand_hid +0.04 | P_ctx vis 0.79 hid 0.00 dist 0.00 | dial_hid +1.13 dial_vis +0.98
+  tf13 hide cost {'mean': 13.697717666625977, 'ci': [12.43808650970459, 15.078192710876465], 'ok_ge_2': True, 'pctx_vis': 0.9166666666666666, 'pctx_hid': 0.0}
+  lang g13  : own-passage 0.66 testable True | L_hid +0.38 [0.15625, 0.59375] R_L 1.00 | donor-lang hid_sw 0.66 hid_id 0.28 hid_dist 0.66 | L_vis +0.38
+  lang h241 : own-passage 0.53 testable False | L_hid +0.31 [0.1875, 0.4375] R_L 0.83 | donor-lang hid_sw 0.31 hid_id 0.00 hid_dist 0.44 | L_vis +0.38
+  lang h121 : own-passage 0.75 testable True | L_hid -0.06 [-0.1875, 0.03203124999999574] R_L -0.17 | donor-lang hid_sw 0.41 hid_id 0.47 hid_dist 0.53 | L_vis +0.22
+  lang h61  : own-passage 0.78 testable True | L_hid +0.28 [0.15625, 0.40625] R_L 0.75 | donor-lang hid_sw 0.28 hid_id 0.00 hid_dist 0.06 | L_vis +0.44
+  lang h31  : own-passage 0.72 testable True | L_hid +0.31 [0.15625, 0.46875] R_L 0.83 | donor-lang hid_sw 0.31 hid_id 0.00 hid_dist 0.50 | L_vis +0.19
+=== both draws: facts GRADUAL; language DRAW-DEPENDENT (NOT-TESTABLE / FALLS); principle: DRAW-DEPENDENT (A: PARTLY (gradual eviction of the fact; language arm not testable); B: NOT-SUPPORTED as a content-type split (language falls with the fact: capacity share))

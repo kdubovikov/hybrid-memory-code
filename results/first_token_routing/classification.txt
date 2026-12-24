@@ -1,0 +1,12 @@
+fact_L    registered ('copy', 'local')          computed copy/local  copy_share 1.00 noncopy_share 0.00 line_share [0.167, 0.167] leaks [' Athens', ' Austin', ' Baku', ' Berlin', ' Bern', ' Bogota'] overlap None OK
+format_L  registered ('copy', 'local')          computed copy/local  copy_share 1.00 noncopy_share 0.00 line_share [0.200, 0.200] leaks [' -', ' 1', '-', '1'] overlap None OK
+name_S    registered ('copy', 'spread')         computed copy/spread  copy_share 1.00 noncopy_share 0.00 line_share [1.000, 1.000] leaks [' Abernathy', ' Ashworth', ' Bellamy', ' Blackwood', ' Brannigan', ' Cavendish'] overlap None OK
+format_S  registered ('copy', 'spread')         computed copy/spread  copy_share 1.00 noncopy_share 0.00 line_share [0.800, 0.800] leaks [' -', ' 1', '-', '1'] overlap None OK
+sent_L    registered ('noncopy', 'local')       computed noncopy/local  copy_share 0.00 noncopy_share 1.00 line_share [0.125, 0.125] leaks [] overlap None OK
+lang_L    registered ('noncopy', 'local')       computed noncopy/local  copy_share 0.00 noncopy_share 1.00 line_share [0.125, 0.125] leaks [] overlap 0.011086782751586725 OK
+lang_S    registered ('noncopy', 'spread')      computed noncopy/spread  copy_share 0.00 noncopy_share 1.00 line_share [1.000, 1.000] leaks [] overlap 0.07211331029380498 OK
+topic_S   registered ('noncopy', 'spread')      computed noncopy/spread  copy_share 0.00 noncopy_share 1.00 line_share [1.000, 1.000] leaks [] overlap None OK
+sent_old  registered edge                       computed neither/spread  copy_share 0.00 noncopy_share 0.21 line_share [1.000, 1.000] leaks [' awful', ' disappointed', ' excellent', ' great', ' happy', ' terrible'] overlap None OK
+sent_new  registered edge                       computed noncopy/spread  copy_share 0.00 noncopy_share 1.00 line_share [1.000, 1.000] leaks [] overlap None OK
+instr     registered edge                       computed neither/spread  copy_share 0.00 noncopy_share 0.00 line_share [1.000, 1.000] leaks ['english', 'french', 'german'] overlap 0.0 OK
+violations: 

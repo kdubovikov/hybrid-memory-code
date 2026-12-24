@@ -1,0 +1,235 @@
+
+=== dn FACTS draw A: n_items 32  gate True  verdict GRADUAL  R {1: 0.6468, 2: 0.1904, 4: 0.0979, 8: 0.1109}
+  d13: C_hid 10.75 [9.7755, 11.7491]  C_hid_rsw 10.77  C_vis 10.75  hide 0.00  Pctx vis 0.74 hid 0.74
+  d241: C_hid 6.95 [6.0964, 7.7617]  C_hid_rsw 7.00  C_vis 8.57  hide 3.37  Pctx vis 0.72 hid 0.30  R_hid 0.647 [0.5839, 0.7104] RETAINED  R_vis 0.797  R_hid_rsw 0.650
+  d121: C_hid 2.05 [1.6777, 2.4353]  C_hid_rsw 2.21  C_vis 3.38  hide 9.32  Pctx vis 0.68 hid 0.00  R_hid 0.190 [0.1617, 0.2184] EVICTED  R_vis 0.314  R_hid_rsw 0.205
+  d61: C_hid 1.05 [0.8241, 1.2906]  C_hid_rsw 1.11  C_vis 2.07  hide 12.62  Pctx vis 0.86 hid 0.00  R_hid 0.098 [0.0793, 0.1166] EVICTED  R_vis 0.193  R_hid_rsw 0.103
+  d31: C_hid 1.19 [0.9736, 1.4166]  C_hid_rsw 1.21  C_vis 1.17  hide 15.46  Pctx vis 0.99 hid 0.00  R_hid 0.111 [0.0909, 0.1326] EVICTED  R_vis 0.109  R_hid_rsw 0.112
+  placement d121: label PLACEMENT-SENSITIVE  C_all_blind 2.047  C_B {'hb_e': 2.269, 'hb_l': 3.964}  hide_cost {'hb_e': 8.688, 'hb_l': 2.073}  pairs {'hb_e-hb_l': {'diff': -1.695, 'ci': [-2.0762, -1.3174], 'rel': -0.544}}
+  placement d61: label PLACEMENT-SENSITIVE  C_all_blind 1.053  C_B {'hb_a': 2.196, 'hb_b': 2.589, 'hb_e': 1.232, 'hb_l': 3.253}  hide_cost {'hb_a': 8.515, 'hb_b': 5.227, 'hb_e': 11.803, 'hb_l': 3.608}  pairs {'hb_e-hb_l': {'diff': -2.021, 'ci': [-2.5479, -1.4827], 'rel': -0.901}, 'hb_a-hb_b': {'diff': -0.393, 'ci': [-0.6001, -0.1905], 'rel': -0.164}}
+  placement d31: label PLACEMENT-SENSITIVE  C_all_blind 1.192  C_B {'hb_a': 1.466, 'hb_b': 2.027, 'hb_e': 1.347, 'hb_l': 3.096}  hide_cost {'hb_a': 14.088, 'hb_b': 2.782, 'hb_e': 13.083, 'hb_l': 8.047}  pairs {'hb_e-hb_l': {'diff': -1.748, 'ci': [-2.2244, -1.2635], 'rel': -0.787}, 'hb_a-hb_b': {'diff': -0.561, 'ci': [-0.9899, -0.1551], 'rel': -0.321}}
+  [gap 0, descriptive, Addendum A1] gate True verdict GRADUAL R {1: 0.7457, 2: 0.2549, 4: 0.0788, 8: 0.0721}  C_hid {'d13': 15.4, 'd241': 11.48, 'd121': 3.92, 'd61': 1.21, 'd31': 1.11}
+  [topic gap 0, Addendum A1 (deciding if primary is NOT-TESTABLE)] gate True  verdict STAYS  testable rungs [1, 2, 4, 8]  {'d241': 1.0725, 'd121': 0.9559, 'd61': 1.1349, 'd31': 0.8537}
+  matched gap 0: R_T - R_F {'d241': {'R_T0_minus_R_F0': 0.3269, 'ci': [0.251, 0.4008]}, 'd121': {'R_T0_minus_R_F0': 0.701, 'ci': [0.6413, 0.7591]}, 'd61': {'R_T0_minus_R_F0': 1.0561, 'ci': [0.9764, 1.1344]}, 'd31': {'R_T0_minus_R_F0': 0.7816, 'ci': [0.7219, 0.8449]}}
+
+=== dn TOPIC draw A: n_pairs 16  gate True (key C_T_gap0)  verdict STAYS (FALLBACK-GAP0)  testable rungs [1, 2, 4, 8]
+  d13: acc_vis 0.40  C_T 3.17 [2.5727, 3.7534]  C_T_rsw 2.99  C_T_gap0 15.53  donor-top hid_sw 0.41 hid_dist 0.40 hid_id 0.07
+  d241: acc_vis 0.66  C_T 4.12 [3.4363, 4.8164]  C_T_rsw 4.00  C_T_gap0 16.65  donor-top hid_sw 0.67 hid_dist 0.66 hid_id 0.06  R_T 1.073 [1.012, 1.1313] testable True
+  d121: acc_vis 0.65  C_T 3.35 [2.7852, 3.8753]  C_T_rsw 3.26  C_T_gap0 14.84  donor-top hid_sw 0.64 hid_dist 0.64 hid_id 0.04  R_T 0.956 [0.9139, 1.0042] testable True
+  d61: acc_vis 0.36  C_T 2.54 [2.1266, 3.0028]  C_T_rsw 2.41  C_T_gap0 17.62  donor-top hid_sw 0.34 hid_dist 0.33 hid_id 0.09  R_T 1.135 [1.0573, 1.2097] testable True
+  d31: acc_vis 0.71  C_T 3.48 [2.9887, 3.9583]  C_T_rsw 3.43  C_T_gap0 13.25  donor-top hid_sw 0.62 hid_dist 0.61 hid_id 0.07  R_T 0.854 [0.7942, 0.9187] testable True
+  R_T - R_F {'d241': 0.4257, 'd121': 0.7655, 'd61': 1.037, 'd31': 0.7428}
+
+=== dn FACTS draw B: n_items 32  gate True  verdict GRADUAL  R {1: 0.7028, 2: 0.1477, 4: 0.0976, 8: 0.116}
+  d13: C_hid 10.98 [9.9709, 11.9866]  C_hid_rsw 10.98  C_vis 10.98  hide 0.00  Pctx vis 0.70 hid 0.70
+  d241: C_hid 7.71 [6.8926, 8.4729]  C_hid_rsw 7.72  C_vis 8.87  hide 3.41  Pctx vis 0.76 hid 0.36  R_hid 0.703 [0.6325, 0.775] RETAINED  R_vis 0.808  R_hid_rsw 0.703
+  d121: C_hid 1.62 [1.3151, 1.9261]  C_hid_rsw 1.77  C_vis 3.71  hide 10.54  Pctx vis 0.69 hid 0.00  R_hid 0.148 [0.1232, 0.1736] EVICTED  R_vis 0.338  R_hid_rsw 0.162
+  d61: C_hid 1.07 [0.9012, 1.251]  C_hid_rsw 1.12  C_vis 2.02  hide 13.69  Pctx vis 0.94 hid 0.00  R_hid 0.098 [0.0828, 0.1125] EVICTED  R_vis 0.184  R_hid_rsw 0.102
+  d31: C_hid 1.27 [1.0387, 1.5228]  C_hid_rsw 1.31  C_vis 1.02  hide 16.73  Pctx vis 1.00 hid 0.00  R_hid 0.116 [0.0969, 0.1352] EVICTED  R_vis 0.093  R_hid_rsw 0.119
+  placement d121: label PLACEMENT-SENSITIVE  C_all_blind 1.621  C_B {'hb_e': 1.809, 'hb_l': 4.175}  hide_cost {'hb_e': 10.044, 'hb_l': 2.03}  pairs {'hb_e-hb_l': {'diff': -2.366, 'ci': [-2.9688, -1.7591], 'rel': -0.791}}
+  placement d61: label PLACEMENT-SENSITIVE  C_all_blind 1.072  C_B {'hb_a': 2.116, 'hb_b': 2.981, 'hb_e': 1.227, 'hb_l': 3.457}  hide_cost {'hb_a': 9.79, 'hb_b': 6.244, 'hb_e': 13.052, 'hb_l': 3.663}  pairs {'hb_e-hb_l': {'diff': -2.23, 'ci': [-2.7655, -1.7081], 'rel': -0.952}, 'hb_a-hb_b': {'diff': -0.865, 'ci': [-1.1078, -0.6134], 'rel': -0.339}}
+  placement d31: label PLACEMENT-SENSITIVE  C_all_blind 1.274  C_B {'hb_a': 1.609, 'hb_b': 1.793, 'hb_e': 1.435, 'hb_l': 3.308}  hide_cost {'hb_a': 15.42, 'hb_b': 2.469, 'hb_e': 14.039, 'hb_l': 7.966}  pairs {'hb_e-hb_l': {'diff': -1.874, 'ci': [-2.3329, -1.388], 'rel': -0.79}, 'hb_a-hb_b': {'diff': -0.184, 'ci': [-0.5428, 0.192], 'rel': -0.108}}
+  [gap 0, descriptive, Addendum A1] gate True verdict GRADUAL R {1: 0.7119, 2: 0.1918, 4: 0.0831, 8: 0.0665}  C_hid {'d13': 16.82, 'd241': 11.98, 'd121': 3.23, 'd61': 1.4, 'd31': 1.12}
+  [topic gap 0, Addendum A1 (deciding if primary is NOT-TESTABLE)] gate True  verdict STAYS  testable rungs [1, 2, 4, 8]  {'d241': 1.0831, 'd121': 0.985, 'd61': 1.1591, 'd31': 0.8538}
+  matched gap 0: R_T - R_F {'d241': {'R_T0_minus_R_F0': 0.3711, 'ci': [0.299, 0.4459]}, 'd121': {'R_T0_minus_R_F0': 0.7932, 'ci': [0.747, 0.8401]}, 'd61': {'R_T0_minus_R_F0': 1.0761, 'ci': [1.0194, 1.137]}, 'd31': {'R_T0_minus_R_F0': 0.7873, 'ci': [0.7252, 0.8515]}}
+
+=== dn TOPIC draw B: n_pairs 16  gate True (key C_T_gap0)  verdict STAYS (FALLBACK-GAP0)  testable rungs [1, 2, 4, 8]
+  d13: acc_vis 0.35  C_T 3.51 [3.0182, 4.014]  C_T_rsw 3.52  C_T_gap0 15.48  donor-top hid_sw 0.35 hid_dist 0.35 hid_id 0.04
+  d241: acc_vis 0.57  C_T 4.14 [3.5413, 4.7471]  C_T_rsw 4.11  C_T_gap0 16.76  donor-top hid_sw 0.54 hid_dist 0.56 hid_id 0.06  R_T 1.083 [1.0388, 1.1283] testable True
+  d121: acc_vis 0.59  C_T 3.59 [3.1108, 4.0967]  C_T_rsw 3.48  C_T_gap0 15.25  donor-top hid_sw 0.60 hid_dist 0.57 hid_id 0.02  R_T 0.985 [0.9542, 1.016] testable True
+  d61: acc_vis 0.41  C_T 2.82 [2.4482, 3.2412]  C_T_rsw 2.80  C_T_gap0 17.94  donor-top hid_sw 0.27 hid_dist 0.30 hid_id 0.06  R_T 1.159 [1.1046, 1.2172] testable True
+  d31: acc_vis 0.64  C_T 3.17 [2.7801, 3.5876]  C_T_rsw 3.09  C_T_gap0 13.22  donor-top hid_sw 0.54 hid_dist 0.55 hid_id 0.04  R_T 0.854 [0.7904, 0.9168] testable True
+  R_T - R_F {'d241': 0.3803, 'd121': 0.8373, 'd61': 1.0615, 'd31': 0.7378}
+
+=== gdn FACTS draw A: n_items 32  gate True  verdict GRADUAL  R {1: 0.6114, 2: 0.4104, 4: 0.2042, 8: 0.1117}
+  g13: C_hid 10.51 [9.557, 11.5464]  C_hid_rsw 10.47  C_vis 10.51  hide 0.00  Pctx vis 0.76 hid 0.76
+  h241: C_hid 6.43 [5.609, 7.2405]  C_hid_rsw 6.37  C_vis 9.18  hide 4.11  Pctx vis 0.86 hid 0.25  R_hid 0.611 [0.5633, 0.6595] RETAINED  R_vis 0.874  R_hid_rsw 0.608
+  h121: C_hid 4.32 [3.6923, 4.954]  C_hid_rsw 4.26  C_vis 8.66  hide 7.78  Pctx vis 0.83 hid 0.02  R_hid 0.410 [0.3608, 0.4609] PARTIAL  R_vis 0.824  R_hid_rsw 0.407
+  h61: C_hid 2.15 [1.8233, 2.4759]  C_hid_rsw 2.08  C_vis 3.06  hide 10.96  Pctx vis 0.96 hid 0.00  R_hid 0.204 [0.1808, 0.2271] EVICTED  R_vis 0.291  R_hid_rsw 0.199
+  h31: C_hid 1.17 [0.9515, 1.4364]  C_hid_rsw 1.10  C_vis 1.55  hide 12.95  Pctx vis 0.77 hid 0.00  R_hid 0.112 [0.0926, 0.1309] EVICTED  R_vis 0.147  R_hid_rsw 0.105
+  placement h121: label PLACEMENT-SENSITIVE  C_all_blind 4.315  C_B {'hb_e': 5.619, 'hb_l': 7.611}  hide_cost {'hb_e': 5.894, 'hb_l': 2.601}  pairs {'hb_e-hb_l': {'diff': -1.992, 'ci': [-2.6264, -1.3919], 'rel': -0.301}}
+  placement h61: label POSITION-INSENSITIVE  C_all_blind 2.147  C_B {'hb_a': 3.379, 'hb_b': 2.968, 'hb_e': 2.969, 'hb_l': 3.378}  hide_cost {'hb_a': 6.983, 'hb_b': 9.14, 'hb_e': 9.042, 'hb_l': 7.38}  pairs {'hb_e-hb_l': {'diff': -0.409, 'ci': [-0.8094, 0.0122], 'rel': -0.129}, 'hb_a-hb_b': {'diff': 0.411, 'ci': [0.0154, 0.7742], 'rel': 0.129}}
+  placement h31: label PLACEMENT-SENSITIVE  C_all_blind 1.174  C_B {'hb_a': 2.446, 'hb_b': 1.748, 'hb_e': 2.06, 'hb_l': 2.634}  hide_cost {'hb_a': 4.741, 'hb_b': 11.597, 'hb_e': 10.064, 'hb_l': 9.933}  pairs {'hb_e-hb_l': {'diff': -0.574, 'ci': [-0.9179, -0.2331], 'rel': -0.245}, 'hb_a-hb_b': {'diff': 0.698, 'ci': [0.4212, 0.9667], 'rel': 0.333}}
+  [gap 0, descriptive, Addendum A1] gate True verdict GRADUAL R {1: 0.7299, 2: 0.6068, 4: 0.4098, 8: 0.1476}  C_hid {'g13': 13.71, 'h241': 10.01, 'h121': 8.32, 'h61': 5.62, 'h31': 2.02}
+  [topic gap 0, Addendum A1 (deciding if primary is NOT-TESTABLE)] gate True  verdict STAYS  testable rungs [1, 2, 4, 8]  {'h241': 0.971, 'h121': 0.9126, 'h61': 0.8107, 'h31': 0.9183}
+  matched gap 0: R_T - R_F {'h241': {'R_T0_minus_R_F0': 0.2411, 'ci': [0.172, 0.3116]}, 'h121': {'R_T0_minus_R_F0': 0.3059, 'ci': [0.2375, 0.3763]}, 'h61': {'R_T0_minus_R_F0': 0.4009, 'ci': [0.3371, 0.4638]}, 'h31': {'R_T0_minus_R_F0': 0.7708, 'ci': [0.7172, 0.8276]}}
+
+=== gdn TOPIC draw A: n_pairs 16  gate True (key C_T)  verdict MIXED  testable rungs [1, 2, 4, 8]
+  g13: acc_vis 0.66  C_T 5.65 [4.9842, 6.2877]  C_T_rsw 5.59  C_T_gap0 17.67  donor-top hid_sw 0.66 hid_dist 0.66 hid_id 0.05
+  h241: acc_vis 0.92  C_T 5.42 [4.7504, 6.0327]  C_T_rsw 5.34  C_T_gap0 17.16  donor-top hid_sw 0.92 hid_dist 0.91 hid_id 0.02  R_T 0.959 [0.887, 1.0342] testable True
+  h121: acc_vis 0.64  C_T 4.01 [3.4187, 4.6111]  C_T_rsw 3.98  C_T_gap0 16.13  donor-top hid_sw 0.65 hid_dist 0.61 hid_id 0.04  R_T 0.711 [0.6395, 0.7919] testable True
+  h61: acc_vis 0.82  C_T 4.17 [3.6365, 4.7036]  C_T_rsw 4.08  C_T_gap0 14.33  donor-top hid_sw 0.81 hid_dist 0.78 hid_id 0.06  R_T 0.738 [0.6638, 0.8117] testable True
+  h31: acc_vis 0.65  C_T 3.51 [2.915, 4.2139]  C_T_rsw 3.46  C_T_gap0 16.23  donor-top hid_sw 0.56 hid_dist 0.55 hid_id 0.08  R_T 0.622 [0.5406, 0.7216] testable True
+  R_T - R_F {'h241': 0.3477, 'h121': 0.3001, 'h61': 0.5335, 'h31': 0.5101}
+
+=== gdn FACTS draw B: n_items 32  gate True  verdict GRADUAL  R {1: 0.7066, 2: 0.357, 4: 0.2075, 8: 0.1119}
+  g13: C_hid 10.77 [9.7651, 11.7254]  C_hid_rsw 10.70  C_vis 10.77  hide 0.00  Pctx vis 0.76 hid 0.76
+  h241: C_hid 7.61 [6.783, 8.4257]  C_hid_rsw 7.59  C_vis 10.37  hide 4.46  Pctx vis 0.88 hid 0.31  R_hid 0.707 [0.655, 0.7589] RETAINED  R_vis 0.962  R_hid_rsw 0.709
+  h121: C_hid 3.85 [3.342, 4.3164]  C_hid_rsw 3.80  C_vis 9.08  hide 9.27  Pctx vis 0.90 hid 0.01  R_hid 0.357 [0.3152, 0.4008] PARTIAL  R_vis 0.843  R_hid_rsw 0.355
+  h61: C_hid 2.24 [1.8133, 2.6413]  C_hid_rsw 2.12  C_vis 3.75  hide 12.32  Pctx vis 0.97 hid 0.00  R_hid 0.207 [0.1714, 0.2427] EVICTED  R_vis 0.348  R_hid_rsw 0.199
+  h31: C_hid 1.21 [1.0498, 1.3709]  C_hid_rsw 1.12  C_vis 2.12  hide 13.97  Pctx vis 0.78 hid 0.00  R_hid 0.112 [0.0985, 0.1265] EVICTED  R_vis 0.197  R_hid_rsw 0.105
+  placement h121: label PLACEMENT-SENSITIVE  C_all_blind 3.846  C_B {'hb_e': 5.811, 'hb_l': 7.757}  hide_cost {'hb_e': 6.67, 'hb_l': 3.332}  pairs {'hb_e-hb_l': {'diff': -1.947, 'ci': [-2.7764, -1.1333], 'rel': -0.287}}
+  placement h61: label MIXED  C_all_blind 2.235  C_B {'hb_a': 3.777, 'hb_b': 3.13, 'hb_e': 3.141, 'hb_l': 3.761}  hide_cost {'hb_a': 7.695, 'hb_b': 10.41, 'hb_e': 10.369, 'hb_l': 8.04}  pairs {'hb_e-hb_l': {'diff': -0.62, 'ci': [-0.9701, -0.2631], 'rel': -0.18}, 'hb_a-hb_b': {'diff': 0.647, 'ci': [0.2667, 1.0158], 'rel': 0.187}}
+  placement h31: label PLACEMENT-SENSITIVE  C_all_blind 1.205  C_B {'hb_a': 2.947, 'hb_b': 1.972, 'hb_e': 2.259, 'hb_l': 2.869}  hide_cost {'hb_a': 5.016, 'hb_b': 12.463, 'hb_e': 11.024, 'hb_l': 10.813}  pairs {'hb_e-hb_l': {'diff': -0.61, 'ci': [-1.0028, -0.2006], 'rel': -0.238}, 'hb_a-hb_b': {'diff': 0.975, 'ci': [0.7238, 1.2263], 'rel': 0.396}}
+  [gap 0, descriptive, Addendum A1] gate True verdict GRADUAL R {1: 0.7056, 2: 0.5007, 4: 0.3187, 8: 0.1577}  C_hid {'g13': 14.08, 'h241': 9.93, 'h121': 7.05, 'h61': 4.49, 'h31': 2.22}
+  [topic gap 0, Addendum A1 (deciding if primary is NOT-TESTABLE)] gate True  verdict STAYS  testable rungs [1, 2, 4, 8]  {'h241': 0.9334, 'h121': 0.895, 'h61': 0.8177, 'h31': 0.9679}
+  matched gap 0: R_T - R_F {'h241': {'R_T0_minus_R_F0': 0.2278, 'ci': [0.1679, 0.294]}, 'h121': {'R_T0_minus_R_F0': 0.3944, 'ci': [0.3304, 0.4594]}, 'h61': {'R_T0_minus_R_F0': 0.499, 'ci': [0.4416, 0.5525]}, 'h31': {'R_T0_minus_R_F0': 0.8102, 'ci': [0.7567, 0.8653]}}
+
+=== gdn TOPIC draw B: n_pairs 16  gate True (key C_T_gap0)  verdict STAYS (FALLBACK-GAP0)  testable rungs [1, 2, 4, 8]
+  g13: acc_vis 0.57  C_T 5.77 [5.132, 6.4313]  C_T_rsw 5.74  C_T_gap0 17.49  donor-top hid_sw 0.57 hid_dist 0.57 hid_id 0.02
+  h241: acc_vis 0.82  C_T 4.97 [4.3058, 5.6208]  C_T_rsw 4.88  C_T_gap0 16.32  donor-top hid_sw 0.79 hid_dist 0.76 hid_id 0.01  R_T 0.933 [0.9061, 0.9656] testable True
+  h121: acc_vis 0.59  C_T 4.09 [3.6816, 4.4958]  C_T_rsw 4.07  C_T_gap0 15.65  donor-top hid_sw 0.56 hid_dist 0.58 hid_id 0.02  R_T 0.895 [0.8542, 0.9376] testable True
+  h61: acc_vis 0.78  C_T 4.52 [3.8307, 5.2104]  C_T_rsw 4.45  C_T_gap0 14.30  donor-top hid_sw 0.74 hid_dist 0.75 hid_id 0.04  R_T 0.818 [0.7879, 0.8497] testable True
+  h31: acc_vis 0.52  C_T 3.46 [2.8577, 4.1203]  C_T_rsw 3.43  C_T_gap0 16.93  donor-top hid_sw 0.39 hid_dist 0.38 hid_id 0.06  R_T 0.968 [0.9182, 1.0227] testable True
+  R_T - R_F {'h241': 0.2268, 'h121': 0.538, 'h61': 0.6102, 'h31': 0.856}
+
+=== VERDICTS
+{
+ "dn": {
+  "facts": "GRADUAL",
+  "facts_by_draw": [
+   "GRADUAL",
+   "GRADUAL"
+  ],
+  "topic": "STAYS (FALLBACK-GAP0)",
+  "topic_by_draw": [
+   "STAYS (FALLBACK-GAP0)",
+   "STAYS (FALLBACK-GAP0)"
+  ],
+  "R_pooled": {
+   "1": 0.6751,
+   "2": 0.1688,
+   "4": 0.0978,
+   "8": 0.1135
+  },
+  "R_pooled_ci": {
+   "1": [
+    0.6265,
+    0.7281
+   ],
+   "2": [
+    0.1495,
+    0.1891
+   ],
+   "4": [
+    0.0859,
+    0.1096
+   ],
+   "8": [
+    0.0996,
+    0.1282
+   ]
+  },
+  "monotone": false,
+  "placement_models": {
+   "d121": "PLACEMENT-SENSITIVE",
+   "d61": "PLACEMENT-SENSITIVE",
+   "d31": "PLACEMENT-SENSITIVE"
+  },
+  "placement_family": "SENSITIVE",
+  "Q3": "KEYLESS STAYS",
+  "topic_gap0": "STAYS",
+  "topic_gap0_by_draw": [
+   "STAYS",
+   "STAYS"
+  ],
+  "Q3_gap0_addendum": "KEYLESS STAYS",
+  "facts_gap0_descriptive": "GRADUAL",
+  "facts_gap0_by_draw": [
+   "GRADUAL",
+   "GRADUAL"
+  ],
+  "Q3_decided_by": "registered (primary gaps)"
+ },
+ "gdn": {
+  "facts": "GRADUAL",
+  "facts_by_draw": [
+   "GRADUAL",
+   "GRADUAL"
+  ],
+  "topic": "DRAW-DEPENDENT",
+  "topic_by_draw": [
+   "MIXED",
+   "STAYS (FALLBACK-GAP0)"
+  ],
+  "R_pooled": {
+   "1": 0.6596,
+   "2": 0.3834,
+   "4": 0.2058,
+   "8": 0.1118
+  },
+  "R_pooled_ci": {
+   "1": [
+    0.6217,
+    0.698
+   ],
+   "2": [
+    0.3512,
+    0.4193
+   ],
+   "4": [
+    0.1843,
+    0.2271
+   ],
+   "8": [
+    0.0997,
+    0.1234
+   ]
+  },
+  "monotone": true,
+  "placement_models": {
+   "h121": "PLACEMENT-SENSITIVE",
+   "h61": "DRAW-DEPENDENT",
+   "h31": "PLACEMENT-SENSITIVE"
+  },
+  "placement_family": "SENSITIVE",
+  "Q3": "INCONCLUSIVE",
+  "topic_gap0": "STAYS",
+  "topic_gap0_by_draw": [
+   "STAYS",
+   "STAYS"
+  ],
+  "Q3_gap0_addendum": "KEYLESS STAYS",
+  "facts_gap0_descriptive": "GRADUAL",
+  "facts_gap0_by_draw": [
+   "GRADUAL",
+   "GRADUAL"
+  ],
+  "Q3_decided_by": "registered (primary gaps)",
+  "reproduces_ZJ3": true
+ },
+ "family_compare": {
+  "dR": {
+   "1": {
+    "dR": 0.0155,
+    "ci": [
+     -0.0459,
+     0.0762
+    ]
+   },
+   "2": {
+    "dR": -0.2146,
+    "ci": [
+     -0.2552,
+     -0.1748
+    ]
+   },
+   "4": {
+    "dR": -0.108,
+    "ci": [
+     -0.1326,
+     -0.0825
+    ]
+   },
+   "8": {
+    "dR": 0.0017,
+    "ci": [
+     -0.0162,
+     0.02
+    ]
+   }
+  },
+  "SAME_CURVE": false
+ },
+ "Q1": "MIXED / DRAW-DEPENDENT / INCOMPLETE (GRADUAL)"
+}

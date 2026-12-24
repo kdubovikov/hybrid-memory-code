@@ -1,0 +1,136 @@
+ZO1 registered analysis.  Models ['olmo_base', 'olmo_sft', 'q4_base', 'q4_chat', 'q9_chat'].  VERDICT (registered, main seed 42198): MIXED
+robustness: verdict string under 30 other bootstrap seeds {'MIXED': 1.0}; under unit resampling with the point version of the rules {'BOTH_FACTORS': 0.0025, 'MIXED': 0.5415, 'UNDERPOWERED': 0.456}
+
+MODEL olmo_base: all four quadrants testable in both draws: True  copy False spread False both True model_determined False
+   d1: delta_copy 0.87 CI [0.76, 1.06]  delta_spread -0.52 CI [-0.64, -0.32]  quadrant y {'copy/local': 0.541209208452311, 'copy/spread': 0.19017101390498506, 'noncopy/local': -0.16598232929223666, 'noncopy/spread': -0.8462522303103162}  flags copy False spread False both True
+        resampling: P(all4) 0.86 P(dcopy>=0.5) 1.00 P(|dspread|<=0.2) 0.00 P(dspread<=-0.5) 0.78
+   d2: delta_copy 0.87 CI [0.75, 1.06]  delta_spread -0.52 CI [-0.64, -0.32]  quadrant y {'copy/local': 0.5307172508997136, 'copy/spread': 0.20105798670494376, 'noncopy/local': -0.14481431446750942, 'noncopy/spread': -0.8538746506617823}  flags copy False spread False both True
+        resampling: P(all4) 0.99 P(dcopy>=0.5) 1.00 P(|dspread|<=0.2) 0.01 P(dspread<=-0.5) 0.66
+MODEL olmo_sft: all four quadrants testable in both draws: True  copy False spread False both False model_determined False
+   d1: delta_copy 1.04 CI [0.93, 1.13]  delta_spread -0.30 CI [-0.41, -0.23]  quadrant y {'copy/local': 0.5775800298554234, 'copy/spread': 0.3185353221414688, 'noncopy/local': -0.42182527106322093, 'noncopy/spread': -0.7676475074236307}  flags copy False spread False both False
+        resampling: P(all4) 0.70 P(dcopy>=0.5) 1.00 P(|dspread|<=0.2) 0.00 P(dspread<=-0.5) 0.00
+   d2: delta_copy 1.03 CI [0.93, 1.10]  delta_spread -0.28 CI [-0.37, -0.22]  quadrant y {'copy/local': 0.5456922004562363, 'copy/spread': 0.32084774813396577, 'noncopy/local': -0.42318554966901367, 'noncopy/spread': -0.763693608363563}  flags copy False spread False both False
+        resampling: P(all4) 0.83 P(dcopy>=0.5) 1.00 P(|dspread|<=0.2) 0.00 P(dspread<=-0.5) 0.00
+MODEL q4_base: all four quadrants testable in both draws: False  copy False spread False both False model_determined True
+   d1: delta_copy nan CI [nan, nan]  delta_spread nan CI [nan, nan]  quadrant y {'copy/local': 0.8436116867511038, 'copy/spread': 0.793268259386968, 'noncopy/local': None, 'noncopy/spread': None}  flags copy False spread False both False
+        resampling: P(all4) 0.18 P(dcopy>=0.5) 1.00 P(|dspread|<=0.2) 0.00 P(dspread<=-0.5) 0.53
+   d2: delta_copy nan CI [nan, nan]  delta_spread nan CI [nan, nan]  quadrant y {'copy/local': 0.842045116092554, 'copy/spread': 0.7603528947787146, 'noncopy/local': None, 'noncopy/spread': None}  flags copy False spread False both False
+        resampling: P(all4) 0.27 P(dcopy>=0.5) 1.00 P(|dspread|<=0.2) 0.00 P(dspread<=-0.5) 0.70
+MODEL q4_chat: all four quadrants testable in both draws: True  copy False spread False both True model_determined False
+   d1: delta_copy 1.04 CI [0.98, 1.09]  delta_spread -0.68 CI [-0.71, -0.64]  quadrant y {'copy/local': 0.8425683723282815, 'copy/spread': 0.7722927087414019, 'noncopy/local': 0.41370514226963045, 'noncopy/spread': -0.8720588977777114}  flags copy False spread False both True
+        resampling: P(all4) 1.00 P(dcopy>=0.5) 1.00 P(|dspread|<=0.2) 0.00 P(dspread<=-0.5) 1.00
+   d2: delta_copy 1.03 CI [0.98, 1.08]  delta_spread -0.68 CI [-0.70, -0.65]  quadrant y {'copy/local': 0.8362290119507769, 'copy/spread': 0.7471053139299285, 'noncopy/local': 0.3920841923152276, 'noncopy/spread': -0.8703197964881597}  flags copy False spread False both True
+        resampling: P(all4) 1.00 P(dcopy>=0.5) 1.00 P(|dspread|<=0.2) 0.00 P(dspread<=-0.5) 1.00
+MODEL q9_chat: all four quadrants testable in both draws: True  copy False spread False both True model_determined False
+   d1: delta_copy 0.97 CI [0.91, 1.01]  delta_spread -0.64 CI [-0.68, -0.61]  quadrant y {'copy/local': 0.8200478254913315, 'copy/spread': 0.7564203588201688, 'noncopy/local': 0.4338429665011999, 'noncopy/spread': -0.788873506170408}  flags copy False spread False both True
+        resampling: P(all4) 1.00 P(dcopy>=0.5) 1.00 P(|dspread|<=0.2) 0.00 P(dspread<=-0.5) 1.00
+   d2: delta_copy 0.94 CI [0.87, 0.99]  delta_spread -0.64 CI [-0.68, -0.61]  quadrant y {'copy/local': 0.7975578001755993, 'copy/spread': 0.7392155499828981, 'noncopy/local': 0.4481322295853254, 'noncopy/spread': -0.7816240573442638}  flags copy False spread False both True
+        resampling: P(all4) 1.00 P(dcopy>=0.5) 1.00 P(|dspread|<=0.2) 0.00 P(dspread<=-0.5) 1.00
+
+CELLS (pooled over nothing: per draw)  type | model | draw | quadrant | E | label rate | acc | testable | c_S | c_kv | y | c_same | c_rand | c_randn | ins_S | ins_kv
+fact_L    olmo_base   d1 copy/local       E  16.44 lr 0.82 acc 1.00 testable True  c_S  0.21 c_kv  0.66 y  0.44 same  0.04 rand  0.00 randn  0.00 ins_S  0.14 ins_kv  0.40
+format_L  olmo_base   d1 copy/local       E   5.59 lr 1.00 acc 1.00 testable True  c_S  0.14 c_kv  0.78 y  0.64 same  0.00 rand  0.00 randn  0.00 ins_S  0.17 ins_kv  0.43
+name_S    olmo_base   d1 copy/spread      E  22.88 lr 0.95 acc 1.00 testable True  c_S  0.48 c_kv  0.19 y -0.29 same -0.00 rand  0.00 randn  0.00 ins_S  0.39 ins_kv  0.16
+format_S  olmo_base   d1 copy/spread      E   6.20 lr 1.00 acc 1.00 testable True  c_S  0.14 c_kv  0.81 y  0.67 same  0.00 rand  0.00 randn  0.00 ins_S  0.16 ins_kv  0.38
+sent_L    olmo_base   d1 noncopy/local    E   7.49 lr 0.85 acc 1.00 testable True  c_S  0.45 c_kv  0.28 y -0.17 same  0.07 rand  0.00 randn  0.00 ins_S  0.40 ins_kv  0.22
+lang_L    olmo_base   d1 noncopy/local    E   1.34 lr 0.00 acc 0.50 testable False c_S  1.14 c_kv -0.46 y -1.60 same -0.01 rand  0.03 randn  0.03 ins_S  0.83 ins_kv  0.22
+lang_S    olmo_base   d1 noncopy/spread   E   5.42 lr 0.92 acc 1.00 testable True  c_S  0.88 c_kv  0.01 y -0.87 same -0.00 rand  0.04 randn  0.03 ins_S  0.80 ins_kv  0.07
+topic_S   olmo_base   d1 noncopy/spread   E   4.83 lr 0.78 acc 0.96 testable True  c_S  0.94 c_kv  0.12 y -0.82 same  0.03 rand  0.06 randn  0.05 ins_S  0.82 ins_kv  0.11
+sent_old  olmo_base   d1 edge             E   5.69 lr 0.76 acc 0.99 testable True  c_S  0.62 c_kv  0.11 y -0.51 same  0.11 rand  0.02 randn  0.02 ins_S  0.71 ins_kv  0.10
+sent_new  olmo_base   d1 edge             E   9.91 lr 0.92 acc 1.00 testable True  c_S  0.42 c_kv  0.04 y -0.38 same  0.06 rand  0.01 randn  0.00 ins_S  0.75 ins_kv  0.14
+fact_L    olmo_base   d2 copy/local       E  16.33 lr 0.82 acc 1.00 testable True  c_S  0.22 c_kv  0.64 y  0.42 same  0.03 rand  0.00 randn  0.00 ins_S  0.14 ins_kv  0.40
+format_L  olmo_base   d2 copy/local       E   5.50 lr 1.00 acc 1.00 testable True  c_S  0.14 c_kv  0.78 y  0.64 same  0.01 rand  0.00 randn  0.00 ins_S  0.17 ins_kv  0.42
+name_S    olmo_base   d2 copy/spread      E  24.46 lr 0.92 acc 1.00 testable True  c_S  0.46 c_kv  0.20 y -0.27 same  0.00 rand  0.00 randn  0.00 ins_S  0.39 ins_kv  0.14
+format_S  olmo_base   d2 copy/spread      E   6.12 lr 1.00 acc 1.00 testable True  c_S  0.14 c_kv  0.81 y  0.67 same  0.00 rand -0.00 randn -0.00 ins_S  0.16 ins_kv  0.39
+sent_L    olmo_base   d2 noncopy/local    E   7.35 lr 0.93 acc 1.00 testable True  c_S  0.47 c_kv  0.32 y -0.14 same  0.05 rand  0.01 randn  0.00 ins_S  0.36 ins_kv  0.24
+lang_L    olmo_base   d2 noncopy/local    E   1.22 lr 0.00 acc 0.50 testable False c_S  1.09 c_kv -0.42 y -1.50 same -0.04 rand  0.03 randn  0.03 ins_S  0.78 ins_kv  0.21
+lang_S    olmo_base   d2 noncopy/spread   E   5.57 lr 0.96 acc 1.00 testable True  c_S  0.87 c_kv  0.01 y -0.86 same -0.00 rand  0.03 randn  0.03 ins_S  0.81 ins_kv  0.06
+topic_S   olmo_base   d2 noncopy/spread   E   5.47 lr 0.83 acc 0.98 testable True  c_S  0.95 c_kv  0.10 y -0.85 same  0.04 rand  0.06 randn  0.05 ins_S  0.86 ins_kv  0.10
+sent_old  olmo_base   d2 edge             E   5.75 lr 0.84 acc 0.98 testable True  c_S  0.63 c_kv  0.09 y -0.53 same  0.09 rand  0.03 randn  0.03 ins_S  0.72 ins_kv  0.09
+sent_new  olmo_base   d2 edge             E  10.04 lr 0.93 acc 1.00 testable True  c_S  0.44 c_kv  0.03 y -0.41 same  0.05 rand  0.00 randn  0.00 ins_S  0.78 ins_kv  0.14
+fact_L    olmo_sft    d1 copy/local       E  19.42 lr 1.00 acc 1.00 testable True  c_S  0.20 c_kv  0.59 y  0.39 same  0.02 rand  0.00 randn  0.00 ins_S  0.13 ins_kv  0.38
+format_L  olmo_sft    d1 copy/local       E   4.53 lr 1.00 acc 1.00 testable True  c_S  0.14 c_kv  0.90 y  0.76 same -0.03 rand -0.01 randn -0.01 ins_S  0.07 ins_kv  0.60
+name_S    olmo_sft    d1 copy/spread      E  22.67 lr 1.00 acc 1.00 testable True  c_S  0.42 c_kv  0.28 y -0.15 same -0.00 rand  0.00 randn  0.00 ins_S  0.34 ins_kv  0.22
+format_S  olmo_sft    d1 copy/spread      E   8.05 lr 1.00 acc 1.00 testable True  c_S  0.09 c_kv  0.88 y  0.78 same  0.00 rand  0.01 randn  0.01 ins_S  0.06 ins_kv  0.45
+sent_L    olmo_sft    d1 noncopy/local    E   7.59 lr 0.86 acc 1.00 testable True  c_S  0.63 c_kv  0.21 y -0.42 same  0.02 rand  0.00 randn  0.00 ins_S  0.57 ins_kv  0.15
+lang_L    olmo_sft    d1 noncopy/local    E   0.93 lr 0.00 acc 0.50 testable False c_S  0.99 c_kv  0.48 y -0.52 same  0.07 rand  0.05 randn  0.05 ins_S  0.52 ins_kv  0.04
+lang_S    olmo_sft    d1 noncopy/spread   E   4.37 lr 0.75 acc 0.69 testable True  c_S  0.98 c_kv  0.21 y -0.77 same -0.00 rand  0.03 randn  0.02 ins_S  0.73 ins_kv -0.01
+topic_S   olmo_sft    d1 noncopy/spread   E  12.74 lr 0.08 acc 0.95 testable False c_S  0.87 c_kv  0.04 y -0.82 same -0.01 rand  0.02 randn  0.02 ins_S  0.78 ins_kv  0.05
+sent_old  olmo_sft    d1 edge             E   5.54 lr 0.25 acc 1.00 testable False c_S  0.82 c_kv  0.10 y -0.73 same  0.04 rand  0.01 randn  0.01 ins_S  0.80 ins_kv  0.11
+sent_new  olmo_sft    d1 edge             E   9.88 lr 1.00 acc 1.00 testable True  c_S  0.87 c_kv  0.05 y -0.82 same  0.02 rand -0.01 randn -0.01 ins_S  0.84 ins_kv  0.04
+instr     olmo_sft    d1 edge             E  11.33 lr 0.75 acc 0.97 testable True  c_S  0.75 c_kv  0.28 y -0.47 same -0.00 rand  0.01 randn  0.01 ins_S  0.68 ins_kv -0.01
+fact_L    olmo_sft    d2 copy/local       E  18.74 lr 1.00 acc 1.00 testable True  c_S  0.23 c_kv  0.57 y  0.33 same  0.02 rand  0.01 randn  0.00 ins_S  0.15 ins_kv  0.39
+format_L  olmo_sft    d2 copy/local       E   4.59 lr 1.00 acc 1.00 testable True  c_S  0.14 c_kv  0.89 y  0.76 same -0.03 rand -0.02 randn -0.01 ins_S  0.07 ins_kv  0.59
+name_S    olmo_sft    d2 copy/spread      E  24.17 lr 1.00 acc 1.00 testable True  c_S  0.42 c_kv  0.28 y -0.14 same -0.00 rand -0.00 randn -0.00 ins_S  0.32 ins_kv  0.20
+format_S  olmo_sft    d2 copy/spread      E   7.81 lr 1.00 acc 1.00 testable True  c_S  0.09 c_kv  0.87 y  0.79 same -0.00 rand  0.00 randn -0.00 ins_S  0.07 ins_kv  0.46
+sent_L    olmo_sft    d2 noncopy/local    E   7.62 lr 0.85 acc 1.00 testable True  c_S  0.64 c_kv  0.21 y -0.42 same  0.02 rand  0.00 randn  0.00 ins_S  0.58 ins_kv  0.14
+lang_L    olmo_sft    d2 noncopy/local    E   1.17 lr 0.00 acc 0.50 testable False c_S  0.99 c_kv  0.55 y -0.44 same -0.00 rand  0.03 randn  0.03 ins_S  0.43 ins_kv  0.06
+lang_S    olmo_sft    d2 noncopy/spread   E   4.44 lr 0.78 acc 0.77 testable True  c_S  0.97 c_kv  0.21 y -0.76 same  0.01 rand  0.05 randn  0.04 ins_S  0.74 ins_kv -0.02
+topic_S   olmo_sft    d2 noncopy/spread   E  13.74 lr 0.06 acc 1.00 testable False c_S  0.86 c_kv  0.03 y -0.83 same -0.05 rand  0.02 randn  0.02 ins_S  0.84 ins_kv  0.03
+sent_old  olmo_sft    d2 edge             E   5.60 lr 0.26 acc 1.00 testable False c_S  0.83 c_kv  0.10 y -0.72 same  0.04 rand  0.02 randn  0.01 ins_S  0.80 ins_kv  0.12
+sent_new  olmo_sft    d2 edge             E   9.81 lr 1.00 acc 1.00 testable True  c_S  0.87 c_kv  0.05 y -0.82 same  0.02 rand -0.01 randn -0.01 ins_S  0.86 ins_kv  0.04
+instr     olmo_sft    d2 edge             E  11.67 lr 0.77 acc 0.98 testable True  c_S  0.76 c_kv  0.28 y -0.47 same -0.01 rand  0.00 randn  0.00 ins_S  0.68 ins_kv -0.01
+fact_L    q4_base     d1 copy/local       E  12.69 lr 1.00 acc 1.00 testable True  c_S  0.08 c_kv  0.89 y  0.81 same  0.01 rand -0.07 randn -0.03 ins_S  0.04 ins_kv  0.46
+format_L  q4_base     d1 copy/local       E   7.64 lr 1.00 acc 1.00 testable True  c_S  0.03 c_kv  0.92 y  0.88 same  0.01 rand  0.12 randn -0.01 ins_S  0.04 ins_kv  0.33
+name_S    q4_base     d1 copy/spread      E  15.14 lr 1.00 acc 1.00 testable True  c_S  0.11 c_kv  0.78 y  0.67 same -0.00 rand  0.46 randn  0.08 ins_S  0.05 ins_kv  0.44
+format_S  q4_base     d1 copy/spread      E   6.81 lr 1.00 acc 1.00 testable True  c_S  0.02 c_kv  0.93 y  0.91 same  0.00 rand  0.68 randn  0.02 ins_S  0.06 ins_kv  0.35
+sent_L    q4_base     d1 noncopy/local    E   3.87 lr 0.60 acc 0.98 testable False c_S  0.25 c_kv  0.52 y  0.27 same -0.00 rand  0.05 randn  0.00 ins_S  0.26 ins_kv  0.31
+lang_L    q4_base     d1 noncopy/local    E   1.65 lr 0.01 acc 0.50 testable False c_S  0.87 c_kv  0.01 y -0.86 same -0.06 rand -0.25 randn -0.08 ins_S  0.89 ins_kv -0.05
+lang_S    q4_base     d1 noncopy/spread   E   4.81 lr 0.65 acc 0.96 testable False c_S  0.89 c_kv -0.04 y -0.93 same  0.00 rand  0.23 randn  0.18 ins_S  0.90 ins_kv -0.01
+topic_S   q4_base     d1 noncopy/spread   E   5.54 lr 0.67 acc 0.93 testable False c_S  0.76 c_kv  0.31 y -0.46 same  0.04 rand  0.49 randn  0.41 ins_S  0.50 ins_kv  0.22
+sent_old  q4_base     d1 edge             E   3.03 lr 0.45 acc 0.88 testable False c_S  0.41 c_kv  0.45 y  0.04 same  0.06 rand  0.30 randn -0.09 ins_S  0.40 ins_kv  0.20
+sent_new  q4_base     d1 edge             E   5.22 lr 0.99 acc 1.00 testable True  c_S  0.36 c_kv  0.36 y -0.00 same  0.04 rand  0.42 randn  0.08 ins_S  0.33 ins_kv  0.16
+fact_L    q4_base     d2 copy/local       E  11.89 lr 1.00 acc 1.00 testable True  c_S  0.09 c_kv  0.90 y  0.80 same  0.02 rand -0.06 randn -0.04 ins_S  0.04 ins_kv  0.48
+format_L  q4_base     d2 copy/local       E   7.59 lr 1.00 acc 1.00 testable True  c_S  0.03 c_kv  0.91 y  0.88 same  0.01 rand  0.11 randn  0.01 ins_S  0.03 ins_kv  0.34
+name_S    q4_base     d2 copy/spread      E  16.77 lr 1.00 acc 1.00 testable True  c_S  0.11 c_kv  0.72 y  0.61 same  0.00 rand  0.38 randn  0.06 ins_S  0.07 ins_kv  0.42
+format_S  q4_base     d2 copy/spread      E   6.76 lr 1.00 acc 1.00 testable True  c_S  0.02 c_kv  0.93 y  0.91 same  0.00 rand  0.68 randn  0.02 ins_S  0.06 ins_kv  0.35
+sent_L    q4_base     d2 noncopy/local    E   3.75 lr 0.60 acc 0.99 testable False c_S  0.27 c_kv  0.55 y  0.28 same -0.01 rand  0.08 randn -0.00 ins_S  0.25 ins_kv  0.32
+lang_L    q4_base     d2 noncopy/local    E   1.58 lr 0.02 acc 0.50 testable False c_S  0.87 c_kv  0.06 y -0.81 same  0.01 rand -0.26 randn -0.15 ins_S  0.85 ins_kv -0.04
+lang_S    q4_base     d2 noncopy/spread   E   5.01 lr 0.68 acc 0.95 testable False c_S  0.88 c_kv -0.03 y -0.91 same  0.01 rand  0.24 randn  0.19 ins_S  0.89 ins_kv -0.01
+topic_S   q4_base     d2 noncopy/spread   E   6.25 lr 0.70 acc 1.00 testable False c_S  0.75 c_kv  0.27 y -0.47 same  0.02 rand  0.51 randn  0.46 ins_S  0.53 ins_kv  0.22
+sent_old  q4_base     d2 edge             E   3.18 lr 0.44 acc 0.88 testable False c_S  0.42 c_kv  0.44 y  0.01 same  0.07 rand  0.31 randn -0.06 ins_S  0.41 ins_kv  0.19
+sent_new  q4_base     d2 edge             E   5.10 lr 1.00 acc 1.00 testable True  c_S  0.38 c_kv  0.34 y -0.03 same  0.04 rand  0.43 randn  0.07 ins_S  0.36 ins_kv  0.16
+fact_L    q4_chat     d1 copy/local       E  14.67 lr 1.00 acc 1.00 testable True  c_S  0.05 c_kv  0.84 y  0.79 same  0.01 rand  0.03 randn  0.00 ins_S  0.02 ins_kv  0.45
+format_L  q4_chat     d1 copy/local       E   9.76 lr 1.00 acc 1.00 testable True  c_S  0.03 c_kv  0.93 y  0.90 same -0.00 rand  0.14 randn -0.08 ins_S  0.02 ins_kv  0.36
+name_S    q4_chat     d1 copy/spread      E  17.77 lr 1.00 acc 1.00 testable True  c_S  0.06 c_kv  0.70 y  0.64 same -0.00 rand  0.35 randn  0.12 ins_S  0.03 ins_kv  0.41
+format_S  q4_chat     d1 copy/spread      E   7.69 lr 1.00 acc 1.00 testable True  c_S  0.04 c_kv  0.95 y  0.91 same  0.01 rand  0.57 randn  0.01 ins_S  0.02 ins_kv  0.47
+sent_L    q4_chat     d1 noncopy/local    E   6.31 lr 0.99 acc 1.00 testable True  c_S  0.11 c_kv  0.53 y  0.41 same  0.01 rand  0.02 randn -0.01 ins_S  0.15 ins_kv  0.24
+lang_L    q4_chat     d1 noncopy/local    E   0.93 lr 0.00 acc 0.50 testable False c_S  0.15 c_kv  0.82 y  0.67 same  0.01 rand -3.95 randn -1.58 ins_S  0.45 ins_kv -3.25
+lang_S    q4_chat     d1 noncopy/spread   E   9.22 lr 0.99 acc 0.99 testable True  c_S  0.91 c_kv  0.04 y -0.87 same  0.00 rand  0.25 randn  0.25 ins_S  0.86 ins_kv -0.03
+topic_S   q4_chat     d1 noncopy/spread   E   9.65 lr 0.33 acc 0.97 testable False c_S  0.71 c_kv  0.18 y -0.53 same -0.01 rand  0.47 randn  0.46 ins_S  0.48 ins_kv  0.15
+sent_old  q4_chat     d1 edge             E   4.26 lr 0.00 acc 0.99 testable False c_S  0.22 c_kv  0.05 y -0.18 same  0.01 rand  0.62 randn -0.22 ins_S  0.53 ins_kv  0.06
+sent_new  q4_chat     d1 edge             E   8.70 lr 1.00 acc 1.00 testable True  c_S  0.09 c_kv  0.07 y -0.02 same  0.01 rand  0.33 randn  0.08 ins_S  0.29 ins_kv -0.01
+instr     q4_chat     d1 edge             E  16.77 lr 0.73 acc 1.00 testable True  c_S  0.79 c_kv  0.39 y -0.41 same -0.00 rand  0.38 randn -0.01 ins_S  0.72 ins_kv -0.01
+fact_L    q4_chat     d2 copy/local       E  14.43 lr 1.00 acc 1.00 testable True  c_S  0.07 c_kv  0.84 y  0.77 same  0.01 rand  0.04 randn  0.01 ins_S  0.03 ins_kv  0.47
+format_L  q4_chat     d2 copy/local       E   9.80 lr 1.00 acc 1.00 testable True  c_S  0.03 c_kv  0.94 y  0.90 same -0.00 rand  0.15 randn -0.08 ins_S  0.02 ins_kv  0.36
+name_S    q4_chat     d2 copy/spread      E  19.24 lr 1.00 acc 1.00 testable True  c_S  0.06 c_kv  0.65 y  0.59 same -0.00 rand  0.34 randn  0.12 ins_S  0.04 ins_kv  0.39
+format_S  q4_chat     d2 copy/spread      E   7.73 lr 1.00 acc 1.00 testable True  c_S  0.04 c_kv  0.94 y  0.91 same  0.00 rand  0.58 randn -0.01 ins_S  0.02 ins_kv  0.47
+sent_L    q4_chat     d2 noncopy/local    E   6.15 lr 1.00 acc 1.00 testable True  c_S  0.12 c_kv  0.51 y  0.39 same  0.01 rand  0.02 randn -0.01 ins_S  0.14 ins_kv  0.26
+lang_L    q4_chat     d2 noncopy/local    E   1.16 lr 0.00 acc 0.50 testable False c_S  0.21 c_kv  0.88 y  0.67 same  0.05 rand -3.34 randn -1.66 ins_S  0.39 ins_kv -2.29
+lang_S    q4_chat     d2 noncopy/spread   E   9.12 lr 0.95 acc 0.95 testable True  c_S  0.91 c_kv  0.04 y -0.87 same  0.00 rand  0.22 randn  0.22 ins_S  0.86 ins_kv -0.02
+topic_S   q4_chat     d2 noncopy/spread   E  11.16 lr 0.26 acc 1.00 testable False c_S  0.62 c_kv  0.17 y -0.45 same -0.04 rand  0.51 randn  0.50 ins_S  0.51 ins_kv  0.11
+sent_old  q4_chat     d2 edge             E   4.18 lr 0.00 acc 1.00 testable False c_S  0.24 c_kv  0.02 y -0.21 same  0.01 rand  0.73 randn -0.19 ins_S  0.56 ins_kv  0.06
+sent_new  q4_chat     d2 edge             E   8.70 lr 1.00 acc 1.00 testable True  c_S  0.09 c_kv  0.06 y -0.03 same  0.01 rand  0.33 randn  0.09 ins_S  0.34 ins_kv -0.01
+instr     q4_chat     d2 edge             E  16.36 lr 0.78 acc 1.00 testable True  c_S  0.81 c_kv  0.40 y -0.41 same -0.01 rand  0.34 randn -0.02 ins_S  0.69 ins_kv -0.02
+fact_L    q9_chat     d1 copy/local       E  11.58 lr 1.00 acc 1.00 testable True  c_S  0.08 c_kv  0.82 y  0.74 same  0.02 rand -0.07 randn -0.04 ins_S  0.04 ins_kv  0.48
+format_L  q9_chat     d1 copy/local       E   9.65 lr 1.00 acc 1.00 testable True  c_S  0.05 c_kv  0.95 y  0.90 same -0.01 rand  0.69 randn  0.45 ins_S  0.00 ins_kv  0.44
+name_S    q9_chat     d1 copy/spread      E  15.13 lr 1.00 acc 1.00 testable True  c_S  0.11 c_kv  0.72 y  0.61 same -0.00 rand  0.70 randn  0.61 ins_S  0.06 ins_kv  0.41
+format_S  q9_chat     d1 copy/spread      E   7.02 lr 1.00 acc 1.00 testable True  c_S  0.06 c_kv  0.96 y  0.91 same  0.01 rand  1.08 randn  0.87 ins_S  0.01 ins_kv  0.55
+sent_L    q9_chat     d1 noncopy/local    E   5.90 lr 1.00 acc 1.00 testable True  c_S  0.14 c_kv  0.57 y  0.43 same  0.01 rand  0.09 randn  0.00 ins_S  0.20 ins_kv  0.27
+lang_L    q9_chat     d1 noncopy/local    E   1.83 lr 0.00 acc 0.50 testable False c_S  0.45 c_kv  0.69 y  0.24 same  0.11 rand -2.63 randn -2.44 ins_S  0.45 ins_kv -0.75
+lang_S    q9_chat     d1 noncopy/spread   E   8.30 lr 0.98 acc 0.98 testable True  c_S  0.83 c_kv  0.04 y -0.79 same -0.00 rand  0.32 randn  0.33 ins_S  0.92 ins_kv -0.04
+topic_S   q9_chat     d1 noncopy/spread   E  10.30 lr 0.44 acc 0.94 testable False c_S  0.73 c_kv  0.14 y -0.59 same -0.02 rand  0.40 randn  0.40 ins_S  0.56 ins_kv  0.11
+sent_old  q9_chat     d1 edge             E   4.06 lr 0.00 acc 1.00 testable False c_S  0.34 c_kv  0.02 y -0.33 same  0.00 rand  1.13 randn  0.56 ins_S  0.56 ins_kv  0.11
+sent_new  q9_chat     d1 edge             E   5.23 lr 1.00 acc 1.00 testable True  c_S  0.12 c_kv  0.12 y -0.00 same  0.01 rand  0.85 randn  0.21 ins_S  0.18 ins_kv  0.07
+instr     q9_chat     d1 edge             E  16.63 lr 0.64 acc 1.00 testable False c_S  0.54 c_kv  0.29 y -0.26 same -0.00 rand  0.34 randn  0.22 ins_S  0.56 ins_kv -0.04
+fact_L    q9_chat     d2 copy/local       E  12.20 lr 0.97 acc 1.00 testable True  c_S  0.10 c_kv  0.80 y  0.70 same  0.02 rand -0.09 randn -0.04 ins_S  0.05 ins_kv  0.46
+format_L  q9_chat     d2 copy/local       E   9.67 lr 1.00 acc 1.00 testable True  c_S  0.05 c_kv  0.95 y  0.90 same -0.00 rand  0.70 randn  0.46 ins_S  0.00 ins_kv  0.45
+name_S    q9_chat     d2 copy/spread      E  16.09 lr 1.00 acc 1.00 testable True  c_S  0.12 c_kv  0.68 y  0.57 same -0.00 rand  0.68 randn  0.51 ins_S  0.08 ins_kv  0.40
+format_S  q9_chat     d2 copy/spread      E   7.04 lr 1.00 acc 1.00 testable True  c_S  0.06 c_kv  0.97 y  0.91 same  0.00 rand  1.06 randn  0.88 ins_S  0.02 ins_kv  0.55
+sent_L    q9_chat     d2 noncopy/local    E   5.90 lr 1.00 acc 1.00 testable True  c_S  0.13 c_kv  0.58 y  0.45 same  0.01 rand  0.10 randn  0.01 ins_S  0.18 ins_kv  0.26
+lang_L    q9_chat     d2 noncopy/local    E   2.04 lr 0.00 acc 0.50 testable False c_S  0.53 c_kv  0.68 y  0.15 same  0.08 rand -2.40 randn -2.27 ins_S  0.42 ins_kv -0.65
+lang_S    q9_chat     d2 noncopy/spread   E   8.17 lr 0.99 acc 1.00 testable True  c_S  0.82 c_kv  0.04 y -0.78 same -0.00 rand  0.31 randn  0.31 ins_S  0.92 ins_kv -0.04
+topic_S   q9_chat     d2 noncopy/spread   E  11.78 lr 0.47 acc 0.99 testable False c_S  0.70 c_kv  0.11 y -0.58 same -0.03 rand  0.49 randn  0.49 ins_S  0.60 ins_kv  0.12
+sent_old  q9_chat     d2 edge             E   3.92 lr 0.00 acc 1.00 testable False c_S  0.36 c_kv  0.02 y -0.34 same -0.00 rand  1.08 randn  0.59 ins_S  0.56 ins_kv  0.12
+sent_new  q9_chat     d2 edge             E   5.13 lr 1.00 acc 1.00 testable True  c_S  0.12 c_kv  0.13 y  0.00 same  0.01 rand  0.93 randn  0.28 ins_S  0.20 ins_kv  0.07
+instr     q9_chat     d2 edge             E  16.80 lr 0.57 acc 1.00 testable False c_S  0.54 c_kv  0.31 y -0.23 same -0.01 rand  0.34 randn  0.21 ins_S  0.53 ins_kv -0.05

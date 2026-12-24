@@ -1,0 +1,1046 @@
+{
+ "tag": "d241",
+ "model": "m-a-p/1.3B-100B-DeltaNet-hybrid-24-1",
+ "family": "dn",
+ "softmax_layers": [
+  23
+ ],
+ "n_linear": 23,
+ "conv_backend": "triton",
+ "stage": "screen",
+ "checks": {
+  "fact_items": [
+   {
+    "lam1": 1.430511474609375e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 2.026780128479004,
+    "plain_vs_seg": 1.33514404296875e-05,
+    "subset_all_vs_all": 0.0,
+    "empty_subset_vs_visible": 0.0,
+    "hide_changes_logits": 2.026780128479004
+   },
+   {
+    "lam1": 1.430511474609375e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 1.8661198616027832,
+    "plain_vs_seg": 1.049041748046875e-05
+   },
+   {
+    "lam1": 1.2874603271484375e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 2.409855842590332,
+    "plain_vs_seg": 5.7220458984375e-06
+   },
+   {
+    "lam1": 1.239776611328125e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 5.099978923797607,
+    "plain_vs_seg": 1.049041748046875e-05
+   },
+   {
+    "lam1": 1.4781951904296875e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 2.57405948638916
+   },
+   {
+    "lam1": 1.430511474609375e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 4.8456878662109375
+   },
+   {
+    "lam1": 1.9073486328125e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 3.615859031677246
+   },
+   {
+    "lam1": 1.811981201171875e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 3.2675371170043945
+   }
+  ],
+  "topic_items": [
+   {
+    "lam1": 3.337860107421875e-06,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 0.6030195951461792,
+    "plain_vs_seg": 6.67572021484375e-06
+   },
+   {
+    "lam1": 2.86102294921875e-06,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 0.3557860851287842,
+    "plain_vs_seg": 8.106231689453125e-06
+   },
+   {
+    "lam1": 4.76837158203125e-06,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 0.572554349899292
+   },
+   {
+    "lam1": 3.337860107421875e-06,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 0.3557860851287842
+   },
+   {
+    "lam1": 3.814697265625e-06,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 0.4130830764770508
+   },
+   {
+    "lam1": 3.337860107421875e-06,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 0.9813933372497559
+   },
+   {
+    "lam1": 3.337860107421875e-06,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 0.4130830764770508
+   },
+   {
+    "lam1": 2.86102294921875e-06,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 0.6177973747253418
+   },
+   {
+    "lam1": 2.86102294921875e-06,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 0.7754855155944824
+   },
+   {
+    "lam1": 3.814697265625e-06,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 0.8989236354827881
+   },
+   {
+    "lam1": 3.814697265625e-06,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 0.3557860851287842
+   },
+   {
+    "lam1": 3.337860107421875e-06,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 0.7558326721191406
+   },
+   {
+    "lam1": 3.337860107421875e-06,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 0.7754855155944824
+   },
+   {
+    "lam1": 4.291534423828125e-06,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 0.9813933372497559
+   },
+   {
+    "lam1": 2.86102294921875e-06,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 0.6177973747253418
+   },
+   {
+    "lam1": 3.814697265625e-06,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 0.8989236354827881
+   }
+  ]
+ },
+ "known": [
+  [
+   "cap",
+   "France"
+  ],
+  [
+   "cap",
+   "Italy"
+  ],
+  [
+   "cap",
+   "Spain"
+  ],
+  [
+   "cap",
+   "Germany"
+  ],
+  [
+   "cap",
+   "Japan"
+  ],
+  [
+   "cap",
+   "Egypt"
+  ],
+  [
+   "cap",
+   "Russia"
+  ],
+  [
+   "cap",
+   "China"
+  ],
+  [
+   "cap",
+   "Canada"
+  ],
+  [
+   "cap",
+   "Greece"
+  ],
+  [
+   "cap",
+   "Norway"
+  ],
+  [
+   "cap",
+   "Sweden"
+  ],
+  [
+   "cap",
+   "Poland"
+  ],
+  [
+   "cap",
+   "Austria"
+  ],
+  [
+   "cap",
+   "Portugal"
+  ],
+  [
+   "cap",
+   "Ireland"
+  ],
+  [
+   "cap",
+   "Turkey"
+  ],
+  [
+   "cap",
+   "Cuba"
+  ],
+  [
+   "cap",
+   "Peru"
+  ],
+  [
+   "cap",
+   "Chile"
+  ],
+  [
+   "cap",
+   "Kenya"
+  ],
+  [
+   "cap",
+   "Iran"
+  ],
+  [
+   "cap",
+   "Iraq"
+  ],
+  [
+   "cap",
+   "Hungary"
+  ],
+  [
+   "cap",
+   "Finland"
+  ],
+  [
+   "cap",
+   "Denmark"
+  ],
+  [
+   "cap",
+   "Thailand"
+  ],
+  [
+   "cap",
+   "Vietnam"
+  ],
+  [
+   "cap",
+   "Argentina"
+  ],
+  [
+   "cap",
+   "Belgium"
+  ],
+  [
+   "cap",
+   "Switzerland"
+  ],
+  [
+   "cap",
+   "Morocco"
+  ],
+  [
+   "cap",
+   "Nepal"
+  ],
+  [
+   "cap",
+   "Jordan"
+  ],
+  [
+   "cap",
+   "Syria"
+  ],
+  [
+   "cap",
+   "Latvia"
+  ],
+  [
+   "cap",
+   "Estonia"
+  ],
+  [
+   "cap",
+   "Serbia"
+  ],
+  [
+   "cap",
+   "Croatia"
+  ],
+  [
+   "cap",
+   "Romania"
+  ],
+  [
+   "cap",
+   "Bulgaria"
+  ],
+  [
+   "cap",
+   "Cyprus"
+  ],
+  [
+   "cap",
+   "Iceland"
+  ],
+  [
+   "cap",
+   "Qatar"
+  ],
+  [
+   "cap",
+   "Libya"
+  ],
+  [
+   "cap",
+   "Pakistan"
+  ],
+  [
+   "cap",
+   "Bangladesh"
+  ],
+  [
+   "cap",
+   "Indonesia"
+  ],
+  [
+   "cap",
+   "Philippines"
+  ],
+  [
+   "cap",
+   "Colombia"
+  ],
+  [
+   "cap",
+   "Venezuela"
+  ],
+  [
+   "cap",
+   "Ecuador"
+  ],
+  [
+   "cap",
+   "Uruguay"
+  ],
+  [
+   "cap",
+   "Ghana"
+  ],
+  [
+   "cap",
+   "Ethiopia"
+  ],
+  [
+   "cap",
+   "Senegal"
+  ],
+  [
+   "cap",
+   "Algeria"
+  ],
+  [
+   "cap",
+   "Tunisia"
+  ],
+  [
+   "cap",
+   "Slovakia"
+  ],
+  [
+   "cap",
+   "Lithuania"
+  ],
+  [
+   "cap",
+   "Slovenia"
+  ],
+  [
+   "cap",
+   "Albania"
+  ],
+  [
+   "cap",
+   "Georgia"
+  ],
+  [
+   "cap",
+   "Armenia"
+  ],
+  [
+   "cap",
+   "Azerbaijan"
+  ],
+  [
+   "cap",
+   "Mongolia"
+  ],
+  [
+   "cap",
+   "Afghanistan"
+  ],
+  [
+   "cap",
+   "Lebanon"
+  ],
+  [
+   "cap",
+   "Bolivia"
+  ],
+  [
+   "cap",
+   "Paraguay"
+  ],
+  [
+   "lang",
+   "Brazil"
+  ],
+  [
+   "lang",
+   "Spain"
+  ],
+  [
+   "lang",
+   "France"
+  ],
+  [
+   "lang",
+   "Germany"
+  ],
+  [
+   "lang",
+   "Italy"
+  ],
+  [
+   "lang",
+   "Russia"
+  ],
+  [
+   "lang",
+   "Japan"
+  ],
+  [
+   "lang",
+   "Greece"
+  ],
+  [
+   "lang",
+   "Poland"
+  ],
+  [
+   "lang",
+   "Turkey"
+  ],
+  [
+   "lang",
+   "Sweden"
+  ],
+  [
+   "lang",
+   "Iran"
+  ],
+  [
+   "lang",
+   "Vietnam"
+  ],
+  [
+   "lang",
+   "Hungary"
+  ],
+  [
+   "lang",
+   "Finland"
+  ],
+  [
+   "lang",
+   "Netherlands"
+  ],
+  [
+   "lang",
+   "Denmark"
+  ],
+  [
+   "lang",
+   "Norway"
+  ],
+  [
+   "lang",
+   "Romania"
+  ],
+  [
+   "lang",
+   "Bulgaria"
+  ],
+  [
+   "lang",
+   "Ukraine"
+  ],
+  [
+   "lang",
+   "Thailand"
+  ],
+  [
+   "lang",
+   "Israel"
+  ],
+  [
+   "lang",
+   "Korea"
+  ],
+  [
+   "lang",
+   "Egypt"
+  ],
+  [
+   "lang",
+   "Portugal"
+  ],
+  [
+   "lang",
+   "Croatia"
+  ],
+  [
+   "cap",
+   "Sudan"
+  ],
+  [
+   "cap",
+   "Somalia"
+  ],
+  [
+   "cap",
+   "Angola"
+  ],
+  [
+   "cap",
+   "Zambia"
+  ],
+  [
+   "cap",
+   "Zimbabwe"
+  ],
+  [
+   "cap",
+   "Uganda"
+  ],
+  [
+   "cap",
+   "Rwanda"
+  ],
+  [
+   "cap",
+   "Mali"
+  ],
+  [
+   "cap",
+   "Madagascar"
+  ],
+  [
+   "cap",
+   "Namibia"
+  ],
+  [
+   "cap",
+   "Botswana"
+  ],
+  [
+   "cap",
+   "Mozambique"
+  ],
+  [
+   "cap",
+   "Cameroon"
+  ],
+  [
+   "cap",
+   "Gabon"
+  ],
+  [
+   "cap",
+   "Cambodia"
+  ],
+  [
+   "cap",
+   "Laos"
+  ],
+  [
+   "cap",
+   "Uzbekistan"
+  ],
+  [
+   "cap",
+   "Turkmenistan"
+  ],
+  [
+   "cap",
+   "Kyrgyzstan"
+  ],
+  [
+   "cap",
+   "Tajikistan"
+  ],
+  [
+   "cap",
+   "Yemen"
+  ],
+  [
+   "cap",
+   "Oman"
+  ],
+  [
+   "cap",
+   "Bahrain"
+  ],
+  [
+   "cap",
+   "Malta"
+  ],
+  [
+   "cap",
+   "Belarus"
+  ],
+  [
+   "cap",
+   "Montenegro"
+  ],
+  [
+   "cap",
+   "Bhutan"
+  ],
+  [
+   "cap",
+   "Haiti"
+  ],
+  [
+   "cap",
+   "Honduras"
+  ],
+  [
+   "cap",
+   "Nicaragua"
+  ],
+  [
+   "cap",
+   "Jamaica"
+  ],
+  [
+   "cap",
+   "Mauritania"
+  ],
+  [
+   "cap",
+   "Eritrea"
+  ],
+  [
+   "cap",
+   "Burundi"
+  ],
+  [
+   "cap",
+   "Lesotho"
+  ],
+  [
+   "cap",
+   "Malawi"
+  ],
+  [
+   "cap",
+   "Togo"
+  ],
+  [
+   "cap",
+   "Guinea"
+  ],
+  [
+   "cap",
+   "Liberia"
+  ],
+  [
+   "cap",
+   "Gambia"
+  ],
+  [
+   "cap",
+   "Fiji"
+  ],
+  [
+   "cap",
+   "Samoa"
+  ],
+  [
+   "cap",
+   "Tonga"
+  ],
+  [
+   "cap",
+   "Brunei"
+  ],
+  [
+   "lang",
+   "Czechia"
+  ],
+  [
+   "lang",
+   "Slovakia"
+  ],
+  [
+   "lang",
+   "Lithuania"
+  ],
+  [
+   "lang",
+   "Latvia"
+  ],
+  [
+   "lang",
+   "Estonia"
+  ],
+  [
+   "lang",
+   "Albania"
+  ],
+  [
+   "lang",
+   "Armenia"
+  ],
+  [
+   "lang",
+   "Georgia"
+  ],
+  [
+   "lang",
+   "Mongolia"
+  ],
+  [
+   "lang",
+   "Malta"
+  ],
+  [
+   "lang",
+   "Cambodia"
+  ],
+  [
+   "lang",
+   "Nepal"
+  ],
+  [
+   "lang",
+   "Bangladesh"
+  ],
+  [
+   "lang",
+   "Kazakhstan"
+  ],
+  [
+   "lang",
+   "Uzbekistan"
+  ],
+  [
+   "lang",
+   "Ethiopia"
+  ],
+  [
+   "lang",
+   "Tanzania"
+  ],
+  [
+   "lang",
+   "Indonesia"
+  ]
+ ],
+ "fact_conds": [
+  "vis_id",
+  "vis_sw",
+  "vis_rsw",
+  "vis_rswm",
+  "hid_id",
+  "hid_sw",
+  "hid_rsw",
+  "hid_rswm"
+ ],
+ "screen_subjects": [
+  "Philippines",
+  "Lebanon",
+  "France",
+  "Slovakia",
+  "Uzbekistan",
+  "Vietnam",
+  "Mozambique",
+  "Cambodia"
+ ],
+ "topic_conds": [
+  "vis_id",
+  "vis_sw",
+  "vis_rsw",
+  "vis_rswm",
+  "vis_dist",
+  "hid_id",
+  "hid_sw",
+  "hid_rsw",
+  "hid_rswm",
+  "hid_dist"
+ ],
+ "topic_rows": [
+  {
+   "row": "tS00a",
+   "pair": "tS00",
+   "host": "astronomy",
+   "donor": "music",
+   "host_para": 4,
+   "donor_para": 4,
+   "host_idx": 2,
+   "donor_idx": 5
+  },
+  {
+   "row": "tS00b",
+   "pair": "tS00",
+   "host": "music",
+   "donor": "astronomy",
+   "host_para": 4,
+   "donor_para": 4,
+   "host_idx": 5,
+   "donor_idx": 2
+  },
+  {
+   "row": "tS01a",
+   "pair": "tS01",
+   "host": "sailing",
+   "donor": "music",
+   "host_para": 4,
+   "donor_para": 4,
+   "host_idx": 4,
+   "donor_idx": 5
+  },
+  {
+   "row": "tS01b",
+   "pair": "tS01",
+   "host": "music",
+   "donor": "sailing",
+   "host_para": 4,
+   "donor_para": 4,
+   "host_idx": 5,
+   "donor_idx": 4
+  },
+  {
+   "row": "tS02a",
+   "pair": "tS02",
+   "host": "cooking",
+   "donor": "chess",
+   "host_para": 4,
+   "donor_para": 4,
+   "host_idx": 0,
+   "donor_idx": 9
+  },
+  {
+   "row": "tS02b",
+   "pair": "tS02",
+   "host": "chess",
+   "donor": "cooking",
+   "host_para": 4,
+   "donor_para": 4,
+   "host_idx": 9,
+   "donor_idx": 0
+  },
+  {
+   "row": "tS03a",
+   "pair": "tS03",
+   "host": "cooking",
+   "donor": "medicine",
+   "host_para": 4,
+   "donor_para": 4,
+   "host_idx": 0,
+   "donor_idx": 3
+  },
+  {
+   "row": "tS03b",
+   "pair": "tS03",
+   "host": "medicine",
+   "donor": "cooking",
+   "host_para": 4,
+   "donor_para": 4,
+   "host_idx": 3,
+   "donor_idx": 0
+  },
+  {
+   "row": "tS04a",
+   "pair": "tS04",
+   "host": "banking",
+   "donor": "gardening",
+   "host_para": 4,
+   "donor_para": 4,
+   "host_idx": 6,
+   "donor_idx": 7
+  },
+  {
+   "row": "tS04b",
+   "pair": "tS04",
+   "host": "gardening",
+   "donor": "banking",
+   "host_para": 4,
+   "donor_para": 4,
+   "host_idx": 7,
+   "donor_idx": 6
+  },
+  {
+   "row": "tS05a",
+   "pair": "tS05",
+   "host": "music",
+   "donor": "aviation",
+   "host_para": 4,
+   "donor_para": 4,
+   "host_idx": 5,
+   "donor_idx": 8
+  },
+  {
+   "row": "tS05b",
+   "pair": "tS05",
+   "host": "aviation",
+   "donor": "music",
+   "host_para": 4,
+   "donor_para": 4,
+   "host_idx": 8,
+   "donor_idx": 5
+  },
+  {
+   "row": "tS06a",
+   "pair": "tS06",
+   "host": "banking",
+   "donor": "chess",
+   "host_para": 4,
+   "donor_para": 4,
+   "host_idx": 6,
+   "donor_idx": 9
+  },
+  {
+   "row": "tS06b",
+   "pair": "tS06",
+   "host": "chess",
+   "donor": "banking",
+   "host_para": 4,
+   "donor_para": 4,
+   "host_idx": 9,
+   "donor_idx": 6
+  },
+  {
+   "row": "tS07a",
+   "pair": "tS07",
+   "host": "medicine",
+   "donor": "gardening",
+   "host_para": 4,
+   "donor_para": 4,
+   "host_idx": 3,
+   "donor_idx": 7
+  },
+  {
+   "row": "tS07b",
+   "pair": "tS07",
+   "host": "gardening",
+   "donor": "medicine",
+   "host_para": 4,
+   "donor_para": 4,
+   "host_idx": 7,
+   "donor_idx": 3
+  }
+ ],
+ "topic_gaps": [
+  0,
+  128
+ ],
+ "class_ids": {
+  "cooking": [
+   2887,
+   4014,
+   13198,
+   21116,
+   22411
+  ],
+  "football": [
+   6569,
+   8198,
+   8657,
+   22642
+  ],
+  "astronomy": [
+   2764,
+   7448,
+   15311,
+   28312
+  ],
+  "medicine": [
+   2528,
+   5714,
+   12502,
+   13500
+  ],
+  "sailing": [
+   1359,
+   11296,
+   12432,
+   19706
+  ],
+  "music": [
+   3427,
+   9184,
+   14493,
+   17937
+  ],
+  "banking": [
+   2445,
+   5206,
+   15978,
+   22265
+  ],
+  "gardening": [
+   8759,
+   9923,
+   11888,
+   13837
+  ],
+  "aviation": [
+   1182,
+   9314,
+   11470,
+   11475,
+   20387
+  ],
+  "chess": [
+   997,
+   2039,
+   3897
+  ]
+ },
+ "elapsed_s": 250.30583953857422
+}

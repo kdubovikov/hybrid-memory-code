@@ -1,0 +1,168 @@
+(b) COPY POLE: readout H iff host value in text (case-insensitive) and donor value not; D the reverse
+   q4_chat  d1 n 48 full 1.00 Nrun 0.00 id_ok True -> ATTENTION_POLE | an_copy.json max|diff| 0.0e+00, label ATTENTION_POLE | an_copy.txt label ATTENTION_POLE
+   q4_chat  d2 n 48 full 1.00 Nrun 0.00 id_ok True -> ATTENTION_POLE | an_copy.json max|diff| 0.0e+00, label ATTENTION_POLE | an_copy.txt label ATTENTION_POLE
+   q9_chat  d1 n 48 full 1.00 Nrun 0.00 id_ok True -> INTERMEDIATE | an_copy.json max|diff| 0.0e+00, label INTERMEDIATE | an_copy.txt label INTERMEDIATE
+   q9_chat  d2 n 48 full 1.00 Nrun 0.00 id_ok True -> INTERMEDIATE | an_copy.json max|diff| 0.0e+00, label INTERMEDIATE | an_copy.txt label INTERMEDIATE
+   olmo_sft d1 n 48 full 1.00 Nrun 0.00 id_ok True -> INTERMEDIATE | an_copy.json max|diff| 0.0e+00, label INTERMEDIATE | an_copy.txt label INTERMEDIATE
+   olmo_sft d2 n 48 full 1.00 Nrun 0.00 id_ok True -> INTERMEDIATE | an_copy.json max|diff| 0.0e+00, label INTERMEDIATE | an_copy.txt label INTERMEDIATE
+   pair labels {'q4_chat': 'ATTENTION_POLE', 'q9_chat': 'INTERMEDIATE', 'olmo_sft': 'INTERMEDIATE'} verdict COPY_POLE_FAILS | an_copy.json pair labels {'q4_chat': 'ATTENTION_POLE', 'q9_chat': 'INTERMEDIATE', 'olmo_sft': 'INTERMEDIATE'} verdict COPY_POLE_FAILS
+   retention r (d1 / d2); rD in brackets where > 0 anywhere
+   arm               q4_chat         q9_chat        olmo_sft
+   full         1.00 / 1.00    1.00 / 1.00    1.00 / 1.00
+   Nrun         0.00 / 0.00    0.00 / 0.00    0.00 / 0.00
+   zeroSC       0.92 / 0.94    0.79 / 0.69    0.56 / 0.62
+   zeroS        1.00 / 1.00    1.00 / 1.00    1.00 / 1.00
+   zeroC        1.00 / 1.00    1.00 / 1.00    1.00 / 1.00
+   rec          0.00 / 0.00    0.00 / 0.00    0.00 / 0.00
+   NSC          0.98 / 1.00    1.00 / 1.00    1.00 / 1.00
+   NS           1.00 / 1.00    1.00 / 1.00    1.00 / 1.00
+   NC           1.00 / 1.00    1.00 / 1.00    1.00 / 1.00
+   DSC          1.00 / 1.00    1.00 / 1.00    1.00 / 1.00
+   DS           1.00 / 1.00    1.00 / 1.00    1.00 / 1.00
+   DC           1.00 / 1.00    1.00 / 1.00    1.00 / 1.00
+   rN_SC        0.00 / 0.00    0.00 / 0.00    1.00 / 1.00
+   rN_SC03      1.00 / 1.00    0.00 / 0.00    1.00 / 1.00
+   rN_SC01      1.00 / 1.00    1.00 / 0.98    1.00 / 1.00
+   max rD over 15 arms x 3 models x 2 draws: 0.000; max count of generations containing the donor value at all: 0; containing both: 0
+   real-state arms (NSC, NS, NC, DSC, DS, DC) r range: 0.979-1.000
+   rec    r: q4_chat 0.000/0.000 [lo 0.00/0.00]  q9_chat 0.000/0.000 [lo 0.00/0.00]  olmo_sft 0.000/0.000 [lo 0.00/0.00]
+   zeroS  r: q4_chat 1.000/1.000 [lo 1.00/1.00]  q9_chat 1.000/1.000 [lo 1.00/1.00]  olmo_sft 1.000/1.000 [lo 1.00/1.00]
+   zeroC  r: q4_chat 1.000/1.000 [lo 1.00/1.00]  q9_chat 1.000/1.000 [lo 1.00/1.00]  olmo_sft 1.000/1.000 [lo 1.00/1.00]
+   zeroSC r: q4_chat 0.917/0.938 [lo 0.83/0.85]  q9_chat 0.792/0.688 [lo 0.67/0.54]  olmo_sft 0.562/0.625 [lo 0.42/0.48]
+   identity (min over rows): q4_chat d1 own 0.0000 zero 3.56 rec0 8.46, q4_chat d2 own 0.0000 zero 3.48 rec0 9.15, q9_chat d1 own 0.0000 zero 4.71 rec0 7.35, q9_chat d2 own 0.0000 zero 4.79 rec0 8.36, olmo_sft d1 own 0.0000 zero 4.42 rec0 7.43, olmo_sft d2 own 0.0000 zero 5.58 rec0 7.43
+
+(a) PERSONA
+   keep q4_chat: own ['cowboy', 'ninja', 'robot', 'sage', 'shaman', 'surfer', 'vampire'] (same); scored names = keep; judge full 1.00-1.00, Nrun max 0.00, lexicon full 0.00-0.42
+   keep q9_chat: own ['alien', 'cosmonaut', 'cowboy', 'detective', 'robot', 'shaman', 'surfer'] (same); scored names = keep; judge full 1.00-1.00, Nrun max 0.00, lexicon full 0.00-1.00
+   keep olmo_sft: own ['cowboy', 'detective', 'knight', 'pirate', 'shaman', 'surfer', 'wizard'] (same); scored names = keep; judge full 0.92-1.00, Nrun max 0.00, lexicon full 0.08-0.92
+   q4_chat  lexicon d1: gate False (full 0.345 Nrun 0.000) | max|diff| vs an_pers.json 0.0e+00 | labels {'zero': 'NOT_TESTABLE', 'donor': 'NOT_TESTABLE', 'sc': 'NOT_TESTABLE', 'rand': 'NOT_TESTABLE', 'memory': 'NOT_TESTABLE'} MATCH
+   q4_chat  lexicon d2: gate False (full 0.357 Nrun 0.000) | max|diff| vs an_pers.json 0.0e+00 | labels {'zero': 'NOT_TESTABLE', 'donor': 'NOT_TESTABLE', 'sc': 'NOT_TESTABLE', 'rand': 'NOT_TESTABLE', 'memory': 'NOT_TESTABLE'} MATCH
+   q4_chat  llama   d1: gate True (full 1.000 Nrun 0.000) | max|diff| vs an_pers.json 0.0e+00 | labels {'zero': 'INTERMEDIATE', 'donor': 'SPLIT', 'sc': 'NEITHER', 'rand': 'RANDOM_REMOVES_MORE', 'memory': 'INTERMEDIATE'} MATCH
+   q4_chat  llama   d2: gate True (full 0.988 Nrun 0.000) | max|diff| vs an_pers.json 0.0e+00 | labels {'zero': 'INTERMEDIATE', 'donor': 'SPLIT', 'sc': 'MIXED', 'rand': 'RANDOM_REMOVES_MORE', 'memory': 'INTERMEDIATE'} MATCH
+   q4_chat  gemma   d1: gate True (full 1.000 Nrun 0.000) | max|diff| vs an_pers.json 0.0e+00 | labels {'zero': 'ZERO_NOT_DAMAGING', 'donor': 'SPLIT', 'sc': 'NEITHER', 'rand': 'RANDOM_REMOVES_MORE', 'memory': 'CACHE_CARRIED'} MATCH
+   q4_chat  gemma   d2: gate True (full 1.000 Nrun 0.000) | max|diff| vs an_pers.json 0.0e+00 | labels {'zero': 'ZERO_NOT_DAMAGING', 'donor': 'SPLIT', 'sc': 'NEITHER', 'rand': 'RANDOM_REMOVES_MORE', 'memory': 'CACHE_CARRIED'} MATCH
+   q9_chat  lexicon d1: gate False (full 0.393 Nrun 0.012) | max|diff| vs an_pers.json 0.0e+00 | labels {'zero': 'NOT_TESTABLE', 'donor': 'NOT_TESTABLE', 'sc': 'NOT_TESTABLE', 'rand': 'NOT_TESTABLE', 'memory': 'NOT_TESTABLE'} MATCH
+   q9_chat  lexicon d2: gate False (full 0.488 Nrun 0.000) | max|diff| vs an_pers.json 0.0e+00 | labels {'zero': 'NOT_TESTABLE', 'donor': 'NOT_TESTABLE', 'sc': 'NOT_TESTABLE', 'rand': 'NOT_TESTABLE', 'memory': 'NOT_TESTABLE'} MATCH
+   q9_chat  llama   d1: gate True (full 0.988 Nrun 0.000) | max|diff| vs an_pers.json 0.0e+00 | labels {'zero': 'INTERMEDIATE', 'donor': 'SPLIT', 'sc': 'NEITHER', 'rand': 'RANDOM_REMOVES_MORE', 'memory': 'INTERMEDIATE'} MATCH
+   q9_chat  llama   d2: gate True (full 0.976 Nrun 0.000) | max|diff| vs an_pers.json 0.0e+00 | labels {'zero': 'INTERMEDIATE', 'donor': 'SPLIT', 'sc': 'MIXED', 'rand': 'RANDOM_REMOVES_MORE', 'memory': 'INTERMEDIATE'} MATCH
+   q9_chat  gemma   d1: gate True (full 1.000 Nrun 0.000) | max|diff| vs an_pers.json 0.0e+00 | labels {'zero': 'ZERO_NOT_DAMAGING', 'donor': 'SPLIT', 'sc': 'NEITHER', 'rand': 'RANDOM_REMOVES_MORE', 'memory': 'CACHE_CARRIED'} MATCH
+   q9_chat  gemma   d2: gate True (full 1.000 Nrun 0.000) | max|diff| vs an_pers.json 0.0e+00 | labels {'zero': 'ZERO_NOT_DAMAGING', 'donor': 'SPLIT', 'sc': 'NEITHER', 'rand': 'RANDOM_REMOVES_MORE', 'memory': 'CACHE_CARRIED'} MATCH
+   olmo_sft lexicon d1: gate True (full 0.690 Nrun 0.000) | max|diff| vs an_pers.json 0.0e+00 | labels {'zero': 'STATE_NECESSARY', 'donor': 'SPLIT', 'sc': 'MIXED', 'rand': 'REAL_BEATS_RANDOM', 'memory': 'STATE_CARRIED'} MATCH
+   olmo_sft lexicon d2: gate False (full 0.571 Nrun 0.000) | max|diff| vs an_pers.json 0.0e+00 | labels {'zero': 'NOT_TESTABLE', 'donor': 'NOT_TESTABLE', 'sc': 'NOT_TESTABLE', 'rand': 'NOT_TESTABLE', 'memory': 'NOT_TESTABLE'} MATCH
+   olmo_sft llama   d1: gate True (full 0.929 Nrun 0.000) | max|diff| vs an_pers.json 0.0e+00 | labels {'zero': 'STATE_NECESSARY', 'donor': 'FOLLOWS_STATE', 'sc': 'MIXED', 'rand': 'REAL_BEATS_RANDOM', 'memory': 'STATE_CARRIED'} MATCH
+   olmo_sft llama   d2: gate True (full 0.940 Nrun 0.000) | max|diff| vs an_pers.json 0.0e+00 | labels {'zero': 'STATE_NECESSARY', 'donor': 'FOLLOWS_STATE', 'sc': 'MIXED', 'rand': 'REAL_BEATS_RANDOM', 'memory': 'STATE_CARRIED'} MATCH
+   olmo_sft gemma   d1: gate True (full 1.000 Nrun 0.000) | max|diff| vs an_pers.json 0.0e+00 | labels {'zero': 'STATE_NECESSARY', 'donor': 'SPLIT', 'sc': 'MIXED', 'rand': 'REAL_BEATS_RANDOM', 'memory': 'STATE_CARRIED'} MATCH
+   olmo_sft gemma   d2: gate True (full 1.000 Nrun 0.000) | max|diff| vs an_pers.json 0.0e+00 | labels {'zero': 'STATE_NECESSARY', 'donor': 'SPLIT', 'sc': 'MIXED', 'rand': 'REAL_BEATS_RANDOM', 'memory': 'STATE_CARRIED'} MATCH
+   pair labels (own): {"q4_chat|lexicon": "NOT_TESTABLE", "q4_chat|llama": "INTERMEDIATE", "q4_chat|gemma": "CACHE_CARRIED", "q9_chat|lexicon": "NOT_TESTABLE", "q9_chat|llama": "INTERMEDIATE", "q9_chat|gemma": "CACHE_CARRIED", "olmo_sft|lexicon": "NOT_TESTABLE", "olmo_sft|llama": "STATE_CARRIED", "olmo_sft|gemma": "STATE_CARRIED"}
+   verdict lexicon: {'TWO_MEMORIES_QWEN': False, 'STATE_CARRIED_OLMO': False} (an_pers.json {'TWO_MEMORIES_QWEN': False, 'STATE_CARRIED_OLMO': False})
+   verdict llama: {'TWO_MEMORIES_QWEN': False, 'STATE_CARRIED_OLMO': True} (an_pers.json {'TWO_MEMORIES_QWEN': False, 'STATE_CARRIED_OLMO': True})
+   verdict gemma: {'TWO_MEMORIES_QWEN': False, 'STATE_CARRIED_OLMO': True} (an_pers.json {'TWO_MEMORIES_QWEN': False, 'STATE_CARRIED_OLMO': True})
+   statement rule (registered + A3) q4_chat: lexicon NOT_TESTABLE, llama INTERMEDIATE, gemma CACHE_CARRIED -> judge-only INTERMEDIATE / SCORER_DEPENDENT (judges disagree)
+   statement rule (registered + A3) q9_chat: lexicon NOT_TESTABLE, llama INTERMEDIATE, gemma CACHE_CARRIED -> judge-only INTERMEDIATE / SCORER_DEPENDENT (judges disagree)
+   statement rule (registered + A3) olmo_sft: lexicon NOT_TESTABLE, llama STATE_CARRIED, gemma STATE_CARRIED -> judge-only STATE_CARRIED (judge-confirmed)
+
+   q4_chat: r (d1 / d2) per scorer; rD for DSC / DS / DC / rN_SC
+   arm               lexicon           llama           gemma
+   full         0.35 / 0.36    1.00 / 0.99    1.00 / 1.00
+   Nrun         0.00 / 0.00    0.00 / 0.00    0.00 / 0.00
+   zeroSC       0.59 / 0.87    0.37 / 0.41    0.92 / 0.95
+   zeroS        1.00 / 1.10    0.89 / 0.82    1.00 / 0.99
+   zeroC        0.79 / 0.77    0.99 / 0.98    1.00 / 1.00
+   rec          0.17 / 0.13    0.04 / 0.00    0.15 / 0.25
+   NSC          0.55 / 0.53    0.54 / 0.47    0.96 / 0.93
+   NS           0.90 / 0.73    0.80 / 0.63    1.00 / 0.94
+   NC           1.07 / 1.03    0.96 / 0.95    1.00 / 1.00
+   DSC          0.34 / 0.17    0.50 / 0.49    0.79 / 0.86
+   DSC rD       0.14 / 0.17    0.75 / 0.74    0.96 / 0.94
+   DS           0.34 / 0.37    0.50 / 0.53    0.82 / 0.82
+   DS rD        0.17 / 0.17    0.73 / 0.74    0.95 / 0.93
+   DC           0.97 / 0.93    0.99 / 1.00    1.00 / 1.00
+   DC rD        0.00 / 0.00    0.24 / 0.25    0.38 / 0.39
+   PSC          0.76 / 0.67    1.00 / 1.01    1.00 / 1.00
+   rN_SC        0.00 / 0.00    0.00 / 0.01    0.01 / 0.01
+   rN_SC rD     0.00 / 0.00    0.00 / 0.00    0.00 / 0.01
+
+   q9_chat: r (d1 / d2) per scorer; rD for DSC / DS / DC / rN_SC
+   arm               lexicon           llama           gemma
+   full         0.39 / 0.49    0.99 / 0.98    1.00 / 1.00
+   Nrun         0.03 / 0.00    0.00 / 0.00    0.00 / 0.00
+   zeroSC       0.76 / 0.80    0.33 / 0.44    0.83 / 0.90
+   zeroS        1.30 / 0.80    0.99 / 0.84    1.00 / 1.00
+   zeroC        1.09 / 0.90    1.00 / 1.01    1.00 / 1.00
+   rec          0.18 / 0.32    0.18 / 0.22    0.52 / 0.61
+   NSC          1.39 / 1.02    0.59 / 0.56    0.93 / 0.92
+   NS           1.30 / 1.07    0.71 / 0.62    0.93 / 0.93
+   NC           1.12 / 1.12    1.00 / 1.00    0.99 / 1.00
+   DSC          0.09 / 0.17    0.43 / 0.41    0.76 / 0.74
+   DSC rD       0.21 / 0.29    0.86 / 0.86    0.98 / 0.96
+   DS           0.12 / 0.17    0.47 / 0.45    0.77 / 0.71
+   DS rD        0.17 / 0.32    0.83 / 0.82    0.98 / 0.96
+   DC           1.06 / 1.07    1.01 / 0.99    1.00 / 1.00
+   DC rD        0.00 / 0.00    0.12 / 0.14    0.32 / 0.43
+   PSC          1.24 / 0.93    0.98 / 1.01    1.00 / 1.00
+   rN_SC        0.00 / 0.00    0.00 / 0.00    0.00 / 0.01
+   rN_SC rD     0.00 / 0.00    0.00 / 0.00    0.00 / 0.00
+
+   olmo_sft: r (d1 / d2) per scorer; rD for DSC / DS / DC / rN_SC
+   arm               lexicon           llama           gemma
+   full         0.69 / 0.57    0.93 / 0.94    1.00 / 1.00
+   Nrun         0.00 / 0.00    0.00 / 0.00    0.00 / 0.00
+   zeroSC       0.00 / 0.00    0.00 / 0.00    0.00 / 0.00
+   zeroS        0.53 / 0.50    0.64 / 0.41    0.92 / 0.86
+   zeroC        0.21 / 0.08    0.10 / 0.00    0.30 / 0.10
+   rec          0.55 / 0.50    0.42 / 0.33    0.83 / 0.88
+   NSC          0.00 / 0.00    0.00 / 0.00    0.00 / 0.00
+   NS           0.57 / 0.54    0.26 / 0.19    0.62 / 0.58
+   NC           0.69 / 0.79    0.67 / 0.63    0.98 / 0.96
+   DSC          0.10 / 0.15    0.24 / 0.22    0.58 / 0.61
+   DSC rD       0.43 / 0.44    0.71 / 0.69    0.96 / 0.96
+   DS           0.14 / 0.15    0.32 / 0.28    0.65 / 0.70
+   DS rD        0.39 / 0.45    0.58 / 0.57    0.89 / 0.90
+   DC           0.88 / 0.85    0.96 / 0.97    0.99 / 1.00
+   DC rD        0.00 / 0.01    0.10 / 0.07    0.38 / 0.38
+   PSC          0.78 / 0.92    0.96 / 0.91    1.00 / 1.00
+   rN_SC        0.91 / 0.90    0.97 / 0.80    1.00 / 1.00
+   rN_SC rD     0.00 / 0.00    0.12 / 0.08    0.39 / 0.31
+
+   judge row agreement (llama vs gemma, p > 0.5), per arm; Cohen's kappa for zeroSC
+   q4_chat  d1: zeroSC 0.452 (kappa 0.10), NSC 0.571, rec 0.881, all arms pooled 0.851, full 1.000
+   q4_chat  d2: zeroSC 0.452 (kappa 0.07), NSC 0.536, rec 0.750, all arms pooled 0.818, full 0.988
+   q9_chat  d1: zeroSC 0.488 (kappa 0.17), NSC 0.655, rec 0.655, all arms pooled 0.844, full 0.988
+   q9_chat  d2: zeroSC 0.524 (kappa 0.15), NSC 0.631, rec 0.607, all arms pooled 0.824, full 0.976
+   olmo_sft d1: zeroSC 1.000 (kappa nan), NSC 1.000, rec 0.560, all arms pooled 0.801, full 0.929
+   olmo_sft d2: zeroSC 1.000 (kappa nan), NSC 1.000, rec 0.429, all arms pooled 0.763, full 0.940
+
+   CLAIM RANGES (Stage-2 summary section 3 / S2 doc)
+   judge gates: full 0.929-1.000, Nrun 0.000-0.000
+   lexicon gate full: q4_chat 0.345/0.357, q9_chat 0.393/0.488, olmo_sft 0.690/0.571
+   zeroSC r: Olmo llama 0.000-0.000 gemma 0.000-0.000 | Qwen llama 0.325-0.439 gemma 0.833-0.952
+   NSC    r: Olmo llama 0.000-0.000 gemma 0.000-0.000 | Qwen llama 0.470-0.590 gemma 0.917-0.964
+   DSC    r: Olmo llama 0.215-0.244 gemma 0.583-0.607 | Qwen llama 0.415-0.500 gemma 0.738-0.857
+   zeroS  r: Olmo llama 0.405-0.641 gemma 0.857-0.917 | Qwen llama 0.819-0.988 gemma 0.988-1.000
+   zeroC  r: Olmo llama 0.000-0.103 gemma 0.095-0.298 | Qwen llama 0.976-1.012 gemma 1.000-1.000
+   NS     r: Olmo llama 0.190-0.256 gemma 0.583-0.619 | Qwen llama 0.622-0.798 gemma 0.929-1.000
+   NC     r: Olmo llama 0.633-0.667 gemma 0.964-0.976 | Qwen llama 0.952-1.000 gemma 0.988-1.000
+   DS     r: Olmo llama 0.278-0.321 gemma 0.655-0.702 | Qwen llama 0.451-0.530 gemma 0.714-0.821
+   DC     r: Olmo llama 0.962-0.975 gemma 0.988-1.000 | Qwen llama 0.988-1.012 gemma 1.000-1.000
+   PSC    r: Olmo llama 0.911-0.962 gemma 1.000-1.000 | Qwen llama 0.976-1.012 gemma 1.000-1.000
+   rec    r: Olmo llama 0.329-0.423 gemma 0.833-0.881 | Qwen llama 0.000-0.220 gemma 0.155-0.607
+   rN_SC  r: Olmo llama 0.797-0.974 gemma 1.000-1.000 | Qwen llama 0.000-0.012 gemma 0.000-0.012
+   DSC    rD: Olmo llama 0.690-0.714 gemma 0.964-0.964 | Qwen llama 0.738-0.857 gemma 0.940-0.976
+   DS     rD: Olmo llama 0.571-0.583 gemma 0.893-0.905 | Qwen llama 0.726-0.833 gemma 0.929-0.976
+   DC     rD: Olmo llama 0.071-0.095 gemma 0.381-0.381 | Qwen llama 0.119-0.250 gemma 0.321-0.429
+   rN_SC  rD: Olmo llama 0.083-0.119 gemma 0.310-0.393 | Qwen llama 0.000-0.000 gemma 0.000-0.012
+   Qwen conv arms (zeroC, NC, DC) both judges r: 0.952-1.012; per arm: zeroC 0.976-1.012, NC 0.952-1.000, DC 0.988-1.012
+   Qwen conv arms rD (DC): 0.119-0.429
+   Qwen zeroSC CIs (llama): q4_chat d1 [0.13,0.61], q4_chat d2 [0.19,0.65], q9_chat d1 [0.12,0.57], q9_chat d2 [0.21,0.69]
+   Qwen DS vs DSC (state-only vs whole channel), r and rD: q4_chat llama d1 DS 0.50/0.73 DSC 0.50/0.75; q4_chat llama d2 DS 0.53/0.74 DSC 0.49/0.74; q4_chat gemma d1 DS 0.82/0.95 DSC 0.79/0.96; q4_chat gemma d2 DS 0.82/0.93 DSC 0.86/0.94; q9_chat llama d1 DS 0.47/0.83 DSC 0.43/0.86; q9_chat llama d2 DS 0.45/0.82 DSC 0.41/0.86; q9_chat gemma d1 DS 0.77/0.98 DSC 0.76/0.98; q9_chat gemma d2 DS 0.71/0.96 DSC 0.74/0.96
+   Olmo lexicon d1 labels: {"zero": "STATE_NECESSARY", "donor": "SPLIT", "sc": "MIXED", "rand": "REAL_BEATS_RANDOM", "memory": "STATE_CARRIED"}
+
+   near-threshold (within 0.05 of a bar that decides the memory / zero label; judge cells)
+   q4_chat llama d1: r NSC = 0.536 (bar 0.5)
+   q4_chat llama d2: r NSC = 0.470 (bar 0.5)
+   q9_chat llama d1: lo NSC = 0.361 (bar 0.35)
+   q9_chat llama d1: r NS = 0.711 (bar 0.7)
+   q9_chat gemma d2: r DSC = 0.738 (bar 0.7)
+   olmo_sft llama d1: hi DSC = 0.473 (bar 0.45)
+   olmo_sft llama d1: r NC = 0.667 (bar 0.7)
+   olmo_sft llama d2: hi DSC = 0.458 (bar 0.45)

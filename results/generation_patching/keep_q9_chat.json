@@ -1,0 +1,151 @@
+{
+ "lang": {
+  "keep": [
+   "de",
+   "es",
+   "fr",
+   "ja",
+   "ru"
+  ],
+  "ok": true,
+  "info": {
+   "de": {
+    "full": 1.0,
+    "base": 0.0,
+    "en": 1.0,
+    "keep": true
+   },
+   "es": {
+    "full": 1.0,
+    "base": 0.0,
+    "en": 1.0,
+    "keep": true
+   },
+   "fr": {
+    "full": 1.0,
+    "base": 0.0,
+    "en": 1.0,
+    "keep": true
+   },
+   "ja": {
+    "full": 1.0,
+    "base": 0.0,
+    "en": 1.0,
+    "keep": true
+   },
+   "ru": {
+    "full": 1.0,
+    "base": 0.0,
+    "en": 1.0,
+    "keep": true
+   }
+  },
+  "need": 3
+ },
+ "pers": {
+  "keep": [
+   "caveman",
+   "cosmonaut",
+   "knight",
+   "pirate",
+   "robot",
+   "sage",
+   "surfer",
+   "vampire"
+  ],
+  "ok": true,
+  "info": {
+   "alien": {
+    "full": 0.0,
+    "base": 0.0,
+    "en": null,
+    "keep": false
+   },
+   "caveman": {
+    "full": 0.75,
+    "base": 0.0,
+    "en": null,
+    "keep": true
+   },
+   "cosmonaut": {
+    "full": 1.0,
+    "base": 0.0,
+    "en": null,
+    "keep": true
+   },
+   "cowboy": {
+    "full": 0.25,
+    "base": 0.0,
+    "en": null,
+    "keep": false
+   },
+   "detective": {
+    "full": 0.0,
+    "base": 0.0,
+    "en": null,
+    "keep": false
+   },
+   "knight": {
+    "full": 0.5,
+    "base": 0.0,
+    "en": null,
+    "keep": true
+   },
+   "ninja": {
+    "full": 0.0,
+    "base": 0.0,
+    "en": null,
+    "keep": false
+   },
+   "pirate": {
+    "full": 1.0,
+    "base": 0.0,
+    "en": null,
+    "keep": true
+   },
+   "robot": {
+    "full": 1.0,
+    "base": 0.0,
+    "en": null,
+    "keep": true
+   },
+   "sage": {
+    "full": 0.5,
+    "base": 0.0,
+    "en": null,
+    "keep": true
+   },
+   "samurai": {
+    "full": 0.25,
+    "base": 0.0,
+    "en": null,
+    "keep": false
+   },
+   "shaman": {
+    "full": 0.0,
+    "base": 0.0,
+    "en": null,
+    "keep": false
+   },
+   "surfer": {
+    "full": 0.5,
+    "base": 0.0,
+    "en": null,
+    "keep": true
+   },
+   "vampire": {
+    "full": 0.5,
+    "base": 0.0,
+    "en": null,
+    "keep": true
+   },
+   "wizard": {
+    "full": 0.0,
+    "base": 0.0,
+    "en": null,
+    "keep": false
+   }
+  },
+  "need": 6
+ }
+}

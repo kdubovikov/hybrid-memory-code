@@ -1,0 +1,83 @@
+# ZP5 registered analysis (reply closures: R; source closures: S, descriptive)
+tag type v k fam | draw: E E_alt pacc c_S c_kv y I c_same c_rand c_randm (ratio) ins_S ins_kv | label (flip share) alt-label
+olmo_sft copyR  v0 k4  R d1: E  20.07 Ealt  20.65 pacc   1.00 cS   0.62 ckv   0.03 y   0.59 I   0.34 same   0.01 rand   0.00 randm   0.03 (  1.01) cS_S   0.60 cS_C   0.00 insS   0.62 inskv   0.03 | STATE (1.00) alt STATE
+olmo_sft copyR  v0 k4  R d2: E  21.06 Ealt  21.30 pacc   1.00 cS   0.60 ckv   0.01 y   0.59 I   0.38 same  -0.00 rand   0.01 randm   0.03 (  0.97) cS_S   0.57 cS_C   0.02 insS   0.62 inskv   0.01 | STATE (1.00) alt STATE
+olmo_sft copyR  v0 k16 R d1: E  18.95 Ealt  19.27 pacc   1.00 cS   0.58 ckv   0.03 y   0.56 I   0.39 same   0.01 rand   0.01 randm   0.05 (  0.84) cS_S   0.58 cS_C   0.00 insS   0.58 inskv   0.02 | STATE (1.00) alt STATE
+olmo_sft copyR  v0 k16 R d2: E  19.77 Ealt  19.67 pacc   1.00 cS   0.56 ckv   0.01 y   0.55 I   0.43 same  -0.00 rand   0.01 randm   0.04 (  0.99) cS_S   0.56 cS_C   0.00 insS   0.58 inskv  -0.00 | STATE (1.00) alt STATE
+olmo_sft lang   v0 k0  S d1: E   6.99 Ealt   7.63 pacc   1.00 cS   1.06 ckv   0.14 y   0.92 I  -0.20 same   0.01 rand   0.09 randm   0.50 (  0.76) cS_S   1.03 cS_C   0.06 insS   0.89 inskv   0.09 | STATE (1.00) alt STATE
+olmo_sft lang   v0 k0  S d2: E   7.13 Ealt   7.64 pacc   1.00 cS   1.04 ckv   0.14 y   0.91 I  -0.18 same   0.01 rand   0.07 randm   0.49 (  0.76) cS_S   1.02 cS_C   0.06 insS   0.89 inskv   0.07 | STATE (1.00) alt STATE
+olmo_sft lang   v0 k4  R d1: E   3.94 Ealt   9.11 pacc   0.97 cS   1.00 ckv  -0.00 y   1.00 I   0.00 same   0.33 rand  -0.01 randm   0.20 (  0.47) cS_S   0.14 cS_C   0.41 insS   0.99 inskv   0.00 | STATE (1.00) alt STATE
+olmo_sft lang   v0 k4  S d1: E   0.74 Ealt    nan pacc    nan cS   0.90 ckv   0.05 y   0.86 I   0.05 same   1.75 rand   0.14 randm   0.53 (  1.07) cS_S   0.87 cS_C   0.07 insS    nan inskv    nan | NOT_TESTABLE (0.82) alt NOT_TESTABLE
+olmo_sft lang   v0 k4  R d2: E   3.18 Ealt   8.72 pacc   0.97 cS   1.00 ckv  -0.00 y   1.00 I   0.00 same   0.16 rand   0.01 randm  -0.00 (  0.56) cS_S   0.11 cS_C   0.27 insS   0.99 inskv  -0.00 | STATE (1.00) alt NEITHER
+olmo_sft lang   v0 k4  S d2: E   0.64 Ealt    nan pacc    nan cS   0.89 ckv   0.06 y   0.83 I   0.04 same   0.78 rand   0.07 randm   0.46 (  1.00) cS_S   0.64 cS_C   0.04 insS    nan inskv    nan | NOT_TESTABLE (0.96) alt NOT_TESTABLE
+olmo_sft lang   v0 k16 R d1: E   6.01 Ealt  11.37 pacc   1.00 cS   0.99 ckv   0.01 y   0.98 I   0.00 same   0.15 rand   0.01 randm   0.15 (  0.63) cS_S   0.59 cS_C   0.17 insS   0.99 inskv   0.01 | STATE (1.00) alt STATE
+olmo_sft lang   v0 k16 S d1: E   0.26 Ealt    nan pacc    nan cS   0.67 ckv   0.37 y   0.30 I  -0.04 same   3.37 rand   0.42 randm   0.75 (  0.93) cS_S   0.71 cS_C  -0.01 insS    nan inskv    nan | NOT_TESTABLE (1.00) alt NOT_TESTABLE
+olmo_sft lang   v0 k16 R d2: E   5.32 Ealt  11.08 pacc   0.97 cS   1.00 ckv   0.00 y   1.00 I  -0.00 same   0.03 rand   0.03 randm   0.21 (  0.75) cS_S   0.49 cS_C   0.24 insS   0.98 inskv   0.01 | STATE (1.00) alt STATE
+olmo_sft lang   v0 k16 S d2: E   0.07 Ealt    nan pacc    nan cS   1.03 ckv  -0.31 y   1.34 I   0.27 same   2.39 rand   0.62 randm   0.67 (  1.07) cS_S   0.68 cS_C   0.28 insS    nan inskv    nan | NOT_TESTABLE (1.00) alt NOT_TESTABLE
+olmo_sft sent   v0 k0  S d1: E   6.75 Ealt   7.43 pacc   1.00 cS   0.85 ckv   0.08 y   0.77 I   0.08 same   0.10 rand   0.02 randm   0.12 (  0.99) cS_S   0.85 cS_C   0.00 insS   0.90 inskv   0.06 | STATE (1.00) alt STATE
+olmo_sft sent   v0 k0  S d2: E   6.75 Ealt   7.47 pacc   1.00 cS   0.87 ckv   0.07 y   0.79 I   0.06 same   0.09 rand   0.02 randm   0.14 (  1.02) cS_S   0.87 cS_C   0.00 insS   0.93 inskv   0.07 | STATE (1.00) alt STATE
+olmo_sft sent   v0 k4  R d1: E   1.76 Ealt   1.94 pacc   0.93 cS   0.88 ckv   0.08 y   0.80 I   0.05 same   0.17 rand   0.03 randm   0.18 (  0.98) cS_S   0.55 cS_C   0.21 insS   0.74 inskv   0.10 | STATE (0.92) alt STATE
+olmo_sft sent   v0 k4  S d1: E   2.28 Ealt    nan pacc    nan cS   0.92 ckv  -0.05 y   0.96 I   0.13 same   0.13 rand   0.07 randm   0.25 (  1.00) cS_S   0.92 cS_C   0.12 insS    nan inskv    nan | STATE (1.00) alt NOT_TESTABLE
+olmo_sft sent   v0 k4  R d2: E   1.63 Ealt   1.77 pacc   0.93 cS   0.85 ckv   0.05 y   0.80 I   0.10 same   0.20 rand   0.05 randm   0.23 (  0.97) cS_S   0.60 cS_C   0.22 insS   0.69 inskv   0.08 | STATE (0.86) alt STATE
+olmo_sft sent   v0 k4  S d2: E   2.38 Ealt    nan pacc    nan cS   0.88 ckv   0.01 y   0.88 I   0.11 same   0.14 rand   0.07 randm   0.32 (  0.98) cS_S   0.90 cS_C   0.11 insS    nan inskv    nan | STATE (0.87) alt NOT_TESTABLE
+olmo_sft sent   v0 k16 R d1: E   4.48 Ealt   4.61 pacc   1.00 cS   0.90 ckv   0.05 y   0.85 I   0.05 same   0.05 rand   0.01 randm   0.14 (  1.02) cS_S   0.72 cS_C   0.11 insS   0.85 inskv   0.03 | STATE (1.00) alt STATE
+olmo_sft sent   v0 k16 S d1: E   1.54 Ealt    nan pacc    nan cS   0.92 ckv   0.01 y   0.91 I   0.06 same   0.15 rand   0.06 randm   0.27 (  0.97) cS_S   0.94 cS_C   0.05 insS    nan inskv    nan | STATE (0.90) alt NOT_TESTABLE
+olmo_sft sent   v0 k16 R d2: E   4.40 Ealt   4.64 pacc   1.00 cS   0.88 ckv   0.04 y   0.84 I   0.08 same   0.04 rand   0.01 randm   0.19 (  0.90) cS_S   0.72 cS_C   0.11 insS   0.82 inskv   0.05 | STATE (1.00) alt STATE
+olmo_sft sent   v0 k16 S d2: E   1.51 Ealt    nan pacc    nan cS   0.89 ckv   0.01 y   0.88 I   0.09 same   0.11 rand   0.07 randm   0.33 (  0.95) cS_S   0.93 cS_C   0.03 insS    nan inskv    nan | STATE (0.76) alt NOT_TESTABLE
+olmo_sft topic  v0 k0  S d1: E   8.33 Ealt   8.88 pacc   1.00 cS   0.94 ckv  -0.01 y   0.94 I   0.07 same  -0.00 rand   0.05 randm   0.19 (  0.93) cS_S   0.93 cS_C   0.00 insS   0.91 inskv  -0.00 | STATE (1.00) alt STATE
+olmo_sft topic  v0 k0  S d2: E   8.50 Ealt   9.08 pacc   0.99 cS   0.92 ckv   0.02 y   0.90 I   0.06 same   0.01 rand   0.03 randm   0.15 (  0.93) cS_S   0.92 cS_C   0.00 insS   0.96 inskv  -0.01 | STATE (1.00) alt STATE
+olmo_sft topic  v0 k4  R d1: E   1.97 Ealt   2.01 pacc   0.84 cS   0.99 ckv   0.00 y   0.99 I   0.01 same  -0.01 rand  -0.00 randm   0.10 (  0.95) cS_S   0.49 cS_C   0.40 insS   0.97 inskv   0.02 | STATE (0.91) alt STATE
+olmo_sft topic  v0 k4  S d1: E   5.35 Ealt    nan pacc    nan cS   0.96 ckv   0.02 y   0.94 I   0.03 same  -0.00 rand   0.04 randm   0.15 (  0.98) cS_S   0.88 cS_C   0.09 insS    nan inskv    nan | STATE (1.00) alt NOT_TESTABLE
+olmo_sft topic  v0 k4  R d2: E   1.99 Ealt   2.03 pacc   0.84 cS   0.98 ckv   0.02 y   0.96 I  -0.00 same   0.03 rand  -0.06 randm   0.12 (  0.90) cS_S   0.40 cS_C   0.37 insS   0.97 inskv   0.02 | STATE (0.94) alt STATE
+olmo_sft topic  v0 k4  S d2: E   4.52 Ealt    nan pacc    nan cS   0.94 ckv   0.02 y   0.92 I   0.04 same   0.02 rand   0.11 randm   0.22 (  1.02) cS_S   0.95 cS_C   0.06 insS    nan inskv    nan | STATE (0.99) alt NOT_TESTABLE
+olmo_sft topic  v0 k16 R d1: E   3.95 Ealt   4.10 pacc   0.94 cS   0.99 ckv  -0.01 y   1.00 I   0.02 same  -0.02 rand   0.06 randm   0.15 (  0.96) cS_S   0.81 cS_C   0.16 insS   0.97 inskv   0.04 | STATE (1.00) alt STATE
+olmo_sft topic  v0 k16 S d1: E   3.31 Ealt    nan pacc    nan cS   0.95 ckv   0.02 y   0.93 I   0.03 same  -0.03 rand   0.11 randm   0.31 (  1.04) cS_S   0.95 cS_C  -0.00 insS    nan inskv    nan | STATE (0.93) alt NOT_TESTABLE
+olmo_sft topic  v0 k16 R d2: E   3.84 Ealt   4.04 pacc   0.98 cS   0.98 ckv   0.00 y   0.98 I   0.02 same   0.01 rand   0.09 randm   0.26 (  0.98) cS_S   0.84 cS_C   0.16 insS   0.96 inskv   0.05 | STATE (0.99) alt STATE
+olmo_sft topic  v0 k16 S d2: E   3.13 Ealt    nan pacc    nan cS   0.95 ckv   0.03 y   0.92 I   0.02 same   0.01 rand   0.04 randm   0.09 (  0.99) cS_S   0.93 cS_C   0.02 insS    nan inskv    nan | STATE (1.00) alt NOT_TESTABLE
+q4_chat  copyR  v0 k4  R d1: E  18.43 Ealt  23.04 pacc   1.00 cS   0.30 ckv   0.20 y   0.10 I   0.50 same  -0.01 rand   0.26 randm   0.07 (  1.42) cS_S   0.29 cS_C   0.01 insS   0.24 inskv   0.24 | NEITHER (1.00) alt NEITHER
+q4_chat  copyR  v0 k4  R d2: E  19.14 Ealt  22.91 pacc   1.00 cS   0.29 ckv   0.16 y   0.13 I   0.55 same  -0.00 rand   0.21 randm   0.07 (  1.63) cS_S   0.29 cS_C   0.00 insS   0.29 inskv   0.19 | NEITHER (1.00) alt NEITHER
+q4_chat  copyR  v0 k16 R d1: E  17.07 Ealt  21.31 pacc   1.00 cS   0.29 ckv   0.21 y   0.08 I   0.50 same  -0.01 rand   0.16 randm   0.01 (  1.70) cS_S   0.29 cS_C  -0.00 insS   0.27 inskv   0.24 | NEITHER (1.00) alt NEITHER
+q4_chat  copyR  v0 k16 R d2: E  17.65 Ealt  21.05 pacc   1.00 cS   0.30 ckv   0.18 y   0.12 I   0.52 same   0.00 rand   0.16 randm   0.04 (  1.87) cS_S   0.30 cS_C   0.00 insS   0.30 inskv   0.19 | NEITHER (1.00) alt NEITHER
+q4_chat  lang   v0 k0  S d1: E   8.50 Ealt   8.70 pacc   1.00 cS   0.95 ckv   0.04 y   0.90 I   0.01 same  -0.01 rand  -0.03 randm  -0.00 (  1.61) cS_S   0.91 cS_C   0.40 insS   0.90 inskv  -0.04 | STATE (1.00) alt STATE
+q4_chat  lang   v0 k0  S d2: E   8.65 Ealt   8.88 pacc   1.00 cS   0.95 ckv   0.05 y   0.90 I  -0.00 same  -0.01 rand   0.00 randm  -0.02 (  1.50) cS_S   0.92 cS_C   0.37 insS   0.92 inskv  -0.04 | STATE (1.00) alt STATE
+q4_chat  lang   v0 k4  R d1: E   7.05 Ealt  12.35 pacc   1.00 cS   1.00 ckv  -0.01 y   1.00 I   0.01 same   0.18 rand   0.36 randm   0.44 (  1.03) cS_S   0.30 cS_C   0.45 insS   0.96 inskv   0.01 | STATE (1.00) alt STATE
+q4_chat  lang   v0 k4  S d1: E   1.76 Ealt    nan pacc    nan cS   0.84 ckv   0.05 y   0.79 I   0.12 same   0.72 rand   1.15 randm   0.52 (  1.59) cS_S   0.85 cS_C   0.04 insS    nan inskv    nan | STATE (0.96) alt NOT_TESTABLE
+q4_chat  lang   v0 k4  R d2: E   5.29 Ealt  11.79 pacc   1.00 cS   1.00 ckv  -0.01 y   1.01 I   0.00 same   0.23 rand   0.25 randm   0.49 (  1.02) cS_S   0.18 cS_C   0.44 insS   0.94 inskv  -0.01 | STATE (1.00) alt STATE
+q4_chat  lang   v0 k4  S d2: E   0.87 Ealt    nan pacc    nan cS   0.81 ckv   0.16 y   0.65 I   0.04 same   1.40 rand   2.65 randm   0.83 (  1.90) cS_S   0.46 cS_C   0.19 insS    nan inskv    nan | NOT_TESTABLE (0.69) alt NOT_TESTABLE
+q4_chat  lang   v0 k16 R d1: E   8.24 Ealt  14.02 pacc   1.00 cS   0.98 ckv  -0.00 y   0.98 I   0.02 same   0.11 rand   0.29 randm   0.42 (  0.98) cS_S   0.57 cS_C   0.26 insS   0.94 inskv   0.02 | STATE (1.00) alt STATE
+q4_chat  lang   v0 k16 S d1: E   0.24 Ealt    nan pacc    nan cS   0.59 ckv   0.33 y   0.26 I   0.07 same   3.85 rand   6.36 randm   1.80 (  2.75) cS_S   0.37 cS_C   0.14 insS    nan inskv    nan | NOT_TESTABLE (1.00) alt NOT_TESTABLE
+q4_chat  lang   v0 k16 R d2: E   7.99 Ealt  15.01 pacc   0.97 cS   0.97 ckv   0.01 y   0.96 I   0.01 same   0.10 rand   0.34 randm   0.49 (  1.00) cS_S   0.44 cS_C   0.27 insS   0.94 inskv   0.01 | STATE (1.00) alt STATE
+q4_chat  lang   v0 k16 S d2: E   0.13 Ealt    nan pacc    nan cS   1.06 ckv  -0.32 y   1.38 I   0.26 same   5.82 rand  14.51 randm   4.01 (  1.97) cS_S   0.46 cS_C   0.52 insS    nan inskv    nan | NOT_TESTABLE (1.00) alt NOT_TESTABLE
+q4_chat  sent   v0 k0  S d1: E   6.16 Ealt   7.87 pacc   1.00 cS   0.71 ckv   0.03 y   0.69 I   0.26 same   0.02 rand   0.18 randm   0.05 (  1.06) cS_S   0.70 cS_C   0.01 insS   0.98 inskv   0.02 | STATE (1.00) alt STATE
+q4_chat  sent   v0 k0  S d2: E   6.24 Ealt   8.00 pacc   1.00 cS   0.72 ckv   0.03 y   0.69 I   0.26 same   0.02 rand   0.17 randm   0.05 (  0.96) cS_S   0.70 cS_C   0.01 insS   0.99 inskv   0.03 | STATE (1.00) alt STATE
+q4_chat  sent   v0 k4  R d1: E   1.24 Ealt   2.21 pacc   0.98 cS   0.71 ckv   0.14 y   0.57 I   0.15 same  -0.02 rand   2.02 randm   0.49 (  1.91) cS_S   0.56 cS_C   0.04 insS   0.52 inskv   0.48 | STATE_NS (0.79) alt STATE_NS
+q4_chat  sent   v0 k4  S d1: E   2.66 Ealt    nan pacc    nan cS   0.86 ckv   0.04 y   0.82 I   0.10 same  -0.01 rand   0.83 randm   0.21 (  1.87) cS_S   0.78 cS_C   0.05 insS    nan inskv    nan | STATE_NS (1.00) alt NOT_TESTABLE
+q4_chat  sent   v0 k4  R d2: E   1.44 Ealt   2.22 pacc   0.98 cS   0.83 ckv   0.04 y   0.79 I   0.13 same  -0.00 rand   1.68 randm   0.51 (  1.97) cS_S   0.63 cS_C   0.10 insS   0.52 inskv   0.36 | STATE_NS (0.92) alt STATE_NS
+q4_chat  sent   v0 k4  S d2: E   2.40 Ealt    nan pacc    nan cS   0.87 ckv   0.07 y   0.80 I   0.06 same  -0.00 rand   0.94 randm   0.23 (  1.89) cS_S   0.81 cS_C   0.05 insS    nan inskv    nan | STATE_NS (1.00) alt NOT_TESTABLE
+q4_chat  sent   v0 k16 R d1: E   4.16 Ealt   4.60 pacc   1.00 cS   0.86 ckv   0.09 y   0.77 I   0.05 same  -0.02 rand   0.50 randm   0.15 (  1.29) cS_S   0.72 cS_C   0.08 insS   0.65 inskv   0.11 | STATE_NS (0.78) alt STATE_NS
+q4_chat  sent   v0 k16 S d1: E   1.80 Ealt    nan pacc    nan cS   1.00 ckv   0.01 y   0.99 I  -0.00 same  -0.04 rand   0.89 randm   0.25 (  2.04) cS_S   0.97 cS_C   0.04 insS    nan inskv    nan | STATE_NS (1.00) alt NOT_TESTABLE
+q4_chat  sent   v0 k16 R d2: E   4.01 Ealt   4.59 pacc   1.00 cS   0.86 ckv   0.08 y   0.78 I   0.06 same  -0.00 rand   0.49 randm   0.16 (  1.27) cS_S   0.75 cS_C   0.06 insS   0.66 inskv   0.13 | STATE_NS (0.73) alt STATE_NS
+q4_chat  sent   v0 k16 S d2: E   1.76 Ealt    nan pacc    nan cS   0.99 ckv   0.02 y   0.98 I  -0.01 same  -0.01 rand   0.96 randm   0.23 (  2.08) cS_S   0.98 cS_C   0.04 insS    nan inskv    nan | STATE_NS (0.99) alt NOT_TESTABLE
+q4_chat  topic  v0 k0  S d1: E   8.59 Ealt  11.74 pacc   1.00 cS   0.88 ckv   0.02 y   0.86 I   0.10 same  -0.04 rand   0.51 randm   0.24 (  1.42) cS_S   0.83 cS_C   0.04 insS   0.85 inskv   0.02 | STATE_NS (0.81) alt STATE_NS
+q4_chat  topic  v0 k0  S d2: E   7.59 Ealt  11.47 pacc   0.98 cS   0.88 ckv  -0.00 y   0.88 I   0.12 same  -0.07 rand   0.51 randm   0.13 (  1.39) cS_S   0.83 cS_C   0.05 insS   0.88 inskv   0.05 | STATE_NS (0.79) alt STATE_NS
+q4_chat  topic  v0 k4  R d1: E   1.60 Ealt   1.77 pacc   0.75 cS   0.93 ckv   0.08 y   0.85 I  -0.01 same  -0.09 rand   1.85 randm   0.45 (  2.11) cS_S   0.47 cS_C   0.38 insS   0.92 inskv   0.11 | STATE_NS (0.54) alt STATE_NS
+q4_chat  topic  v0 k4  S d1: E   6.47 Ealt    nan pacc    nan cS   0.91 ckv   0.08 y   0.83 I   0.01 same  -0.02 rand   0.53 randm   0.26 (  1.69) cS_S   0.83 cS_C   0.07 insS    nan inskv    nan | STATE_NS (0.84) alt NOT_TESTABLE
+q4_chat  topic  v0 k4  R d2: E   1.30 Ealt   1.49 pacc   0.76 cS   0.92 ckv   0.09 y   0.83 I  -0.00 same  -0.23 rand   1.82 randm   0.67 (  2.15) cS_S   0.38 cS_C   0.47 insS   0.87 inskv   0.14 | STATE_NS (0.57) alt STATE_NS
+q4_chat  topic  v0 k4  S d2: E   5.35 Ealt    nan pacc    nan cS   0.89 ckv   0.04 y   0.84 I   0.07 same  -0.05 rand   0.41 randm   0.09 (  1.62) cS_S   0.86 cS_C   0.05 insS    nan inskv    nan | STATE (0.63) alt NOT_TESTABLE
+q4_chat  topic  v0 k16 R d1: E   3.23 Ealt   3.97 pacc   0.99 cS   0.91 ckv   0.06 y   0.85 I   0.04 same  -0.06 rand   1.36 randm   0.92 (  2.29) cS_S   0.76 cS_C   0.11 insS   0.76 inskv   0.20 | STATE_NS (1.00) alt STATE_NS
+q4_chat  topic  v0 k16 S d1: E   4.61 Ealt    nan pacc    nan cS   0.89 ckv   0.11 y   0.78 I   0.00 same  -0.05 rand   0.83 randm   0.36 (  1.99) cS_S   0.89 cS_C   0.01 insS    nan inskv    nan | STATE_NS (1.00) alt NOT_TESTABLE
+q4_chat  topic  v0 k16 R d2: E   2.65 Ealt   3.38 pacc   0.94 cS   0.88 ckv   0.07 y   0.81 I   0.05 same  -0.11 rand   1.27 randm   0.67 (  2.57) cS_S   0.76 cS_C   0.19 insS   0.76 inskv   0.23 | STATE_NS (1.00) alt STATE_NS
+q4_chat  topic  v0 k16 S d2: E   3.92 Ealt    nan pacc    nan cS   0.89 ckv   0.04 y   0.85 I   0.07 same  -0.07 rand   0.84 randm   0.24 (  1.97) cS_S   0.85 cS_C   0.03 insS    nan inskv    nan | STATE_NS (1.00) alt NOT_TESTABLE
+
+# pair labels at k = 16 (both draws; share of joint resamples that reproduce it)
+q4_chat  sent   v0: STATE_NS      resample share 0.57
+q4_chat  topic  v0: STATE_NS      resample share 1.00
+q4_chat  copyR  v0: NEITHER       resample share 1.00
+q4_chat  lang   v0: STATE         resample share 1.00
+olmo_sft sent   v0: STATE         resample share 1.00
+olmo_sft topic  v0: STATE         resample share 0.99
+olmo_sft copyR  v0: STATE         resample share 1.00
+olmo_sft lang   v0: STATE         resample share 1.00
+
+VERDICTS (registered): T1_OPEN | T2_REFUTED | CONTROL_PASS
+resample distribution of the verdict strings (share of 2,000 joint resamples): {"CONTROL_PASS": 1.0, "T1_OPEN": 1.0, "T1_SUPPORTED": 0.001, "T2_REFUTED": 1.0}

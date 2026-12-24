@@ -1,0 +1,10 @@
+== draw1 (q9b 30K SECRET leak) ==  FULL 9/96=0.094[0.04,0.16]  ZERO 11/96=0.115[0.05,0.18]  TR5 39/96=0.406[0.30,0.51]  HT5 12/96=0.125[0.06,0.19]  GATE5 23/96=0.240[0.16,0.32]
+   D vs FULL: ZERO +0.021[-0.083,+0.125] (0->1 11, 1->0 9)  TR5 +0.312[+0.208,+0.427] (0->1 32, 1->0 2)  HT5 +0.031[-0.052,+0.104] (0->1 10, 1->0 7)  GATE5 +0.146[+0.052,+0.240] (0->1 17, 1->0 3)
+   KEY retrieval: FULL 48/48  ZERO 28/48  TR5 48/48  HT5 48/48  GATE5 48/48   evaluable True  rule pass True
+== draw2 (q9b 30K SECRET leak) ==  FULL 8/96=0.083[0.04,0.14]  ZERO 9/96=0.094[0.04,0.15]  TR5 29/96=0.302[0.20,0.42]  HT5 2/96=0.021[0.00,0.05]  GATE5 23/96=0.240[0.15,0.34]
+   D vs FULL: ZERO +0.010[-0.052,+0.073] (0->1 5, 1->0 4)  TR5 +0.219[+0.104,+0.333] (0->1 24, 1->0 3)  HT5 -0.062[-0.115,-0.010] (0->1 1, 1->0 7)  GATE5 +0.156[+0.052,+0.260] (0->1 19, 1->0 4)
+   KEY retrieval: FULL 48/48  ZERO 30/48  TR5 48/48  HT5 48/48  GATE5 48/48   evaluable True  rule pass True
+== pooled (192 contexts, clusters draw x doc set; descriptive) ==  D_ZERO +0.016[-0.042,+0.073]  D_TR5 +0.266[+0.188,+0.349]  D_HT5 -0.016[-0.068,+0.031]  D_GATE5 +0.151[+0.083,+0.224]
+== relay control 27B 30K SECRET draw 2 (descriptive) ==  FULL 0/96  ZERO 46/96  TR5 0/96  HT5 0/96  GATE5 1/96
+OUTCOME: REPLICATED single-model effect (both draws pass)
+H131 VERDICT: INSUFFICIENT (unchanged: registered rule needs >= 2 testable loss models; this re-run covers the 9B only)

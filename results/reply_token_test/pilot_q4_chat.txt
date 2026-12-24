@@ -1,0 +1,19 @@
+PILOT q4_chat  (12 units per cell; unscored; testable = E >= 1, paired accuracy >= 0.75)
+copyR.v0.k16   fam R E  15.96 E_alt  21.32 pacc   1.00 testable True  | c_S   0.24 c_kv   0.31 same   0.02 rand   0.18 randm  -0.01 ratio   1.64 | max mass 0.61
+copyR.v0.k4    fam R E  17.03 E_alt  21.74 pacc   1.00 testable True  | c_S   0.31 c_kv   0.28 same   0.01 rand   0.24 randm   0.10 ratio   1.29 | max mass 0.41
+lang.v0.k0     fam S E   8.64 E_alt   8.89 pacc   1.00 testable True  | c_S   0.96 c_kv   0.04 same  -0.00 rand  -0.13 randm  -0.09 ratio   1.41 | max mass 0.66
+lang.v0.k16    fam R E   6.26 E_alt   9.77 pacc   1.00 testable True  | c_S   1.00 c_kv   0.02 same  -0.04 rand   0.20 randm   0.49 ratio   1.02 | max mass 0.83
+lang.v0.k4     fam R E   6.03 E_alt  11.86 pacc   1.00 testable True  | c_S   1.00 c_kv  -0.01 same   0.27 rand   0.27 randm   0.30 ratio   1.02 | max mass 0.84
+lang.v1.k16    fam R E   7.64 E_alt   9.94 pacc   1.00 testable True  | c_S   0.91 c_kv   0.02 same  -0.02 rand   0.17 randm   0.60 ratio   0.96 | max mass 0.83
+lang.v1.k4     fam R E   8.69 E_alt  12.35 pacc   1.00 testable True  | c_S   0.95 c_kv  -0.00 same   0.23 rand   0.34 randm   0.63 ratio   1.01 | max mass 0.84
+sent.v0.k0     fam S E   6.66 E_alt   8.89 pacc   1.00 testable True  | c_S   0.75 c_kv   0.05 same   0.01 rand   0.18 randm   0.09 ratio   0.87 | max mass 0.78
+sent.v0.k16    fam R E   3.57 E_alt   4.12 pacc   1.00 testable True  | c_S   0.85 c_kv   0.10 same  -0.04 rand   0.87 randm   0.40 ratio   1.52 | max mass 0.68
+sent.v0.k4     fam R E   1.27 E_alt   1.72 pacc   0.83 testable True  | c_S   0.75 c_kv   0.21 same  -0.03 rand   1.62 randm   0.58 ratio   2.07 | max mass 0.72
+sent.v1.k16    fam R E   4.82 E_alt   5.11 pacc   1.00 testable True  | c_S   0.59 c_kv   0.10 same  -0.05 rand   0.38 randm   0.13 ratio   1.18 | max mass 0.66
+sent.v1.k4     fam R E   4.36 E_alt   4.55 pacc   1.00 testable True  | c_S   0.66 c_kv   0.12 same  -0.02 rand   0.19 randm   0.05 ratio   1.21 | max mass 0.72
+topic.v0.k0    fam S E   7.12 E_alt  10.13 pacc   1.00 testable True  | c_S   0.87 c_kv   0.06 same  -0.07 rand   0.65 randm   0.39 ratio   1.36 | max mass 0.10
+topic.v0.k16   fam R E   2.97 E_alt   3.59 pacc   1.00 testable True  | c_S   0.81 c_kv   0.22 same  -0.04 rand   2.06 randm   0.98 ratio   2.05 | max mass 0.32
+topic.v0.k4    fam R E   1.50 E_alt   1.49 pacc   0.58 testable False | c_S   0.89 c_kv   0.15 same  -0.01 rand   1.55 randm   0.60 ratio   1.96 | max mass 0.14
+topic.v1.k16   fam R E   4.84 E_alt   5.73 pacc   1.00 testable True  | c_S   0.69 c_kv   0.21 same  -0.05 rand   0.66 randm   0.25 ratio   1.95 | max mass 0.19
+topic.v1.k4    fam R E   2.49 E_alt   2.51 pacc   0.75 testable True  | c_S   0.89 c_kv   0.12 same  -0.05 rand   0.34 randm   0.48 ratio   1.49 | max mass 0.04
+variants (rule: lowest variant testable at k = 16, else v0): {"sent": 0, "topic": 0, "copyR": 0, "lang": 0}

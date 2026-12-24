@@ -1,0 +1,1034 @@
+{
+ "tag": "h61",
+ "model": "m-a-p/1.3B-100B-GatedDeltaNet-hybrid-6-1",
+ "softmax_layers": [
+  6,
+  11,
+  17,
+  23
+ ],
+ "n_linear": 20,
+ "conv_backend": "triton",
+ "stage": "screen",
+ "draw": "A",
+ "checks": {
+  "items": [
+   {
+    "lam1": 1.9550323486328125e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 5.980263710021973,
+    "plain_vs_seg": 7.62939453125e-06
+   },
+   {
+    "lam1": 1.430511474609375e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 6.5637288093566895,
+    "plain_vs_seg": 2.574920654296875e-05
+   },
+   {
+    "lam1": 1.811981201171875e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 8.412110328674316,
+    "plain_vs_seg": 3.814697265625e-06
+   },
+   {
+    "lam1": 1.6689300537109375e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 6.504087448120117,
+    "plain_vs_seg": 2.86102294921875e-06
+   },
+   {
+    "lam1": 1.811981201171875e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 9.854926109313965
+   },
+   {
+    "lam1": 1.52587890625e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 10.092616081237793
+   },
+   {
+    "lam1": 1.430511474609375e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 11.952228546142578
+   },
+   {
+    "lam1": 1.430511474609375e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 12.333945274353027
+   }
+  ]
+ },
+ "n_slow": 48,
+ "rho_slow_mean": 0.4731571674346924,
+ "rho_all_mean": 0.1482362449169159,
+ "conds": [
+  "vis_id",
+  "hid_id",
+  "vis_sw",
+  "hid_sw"
+ ],
+ "known": [
+  [
+   "cap",
+   "France"
+  ],
+  [
+   "cap",
+   "Italy"
+  ],
+  [
+   "cap",
+   "Spain"
+  ],
+  [
+   "cap",
+   "Germany"
+  ],
+  [
+   "cap",
+   "Japan"
+  ],
+  [
+   "cap",
+   "Egypt"
+  ],
+  [
+   "cap",
+   "Russia"
+  ],
+  [
+   "cap",
+   "China"
+  ],
+  [
+   "cap",
+   "Canada"
+  ],
+  [
+   "cap",
+   "Greece"
+  ],
+  [
+   "cap",
+   "Norway"
+  ],
+  [
+   "cap",
+   "Sweden"
+  ],
+  [
+   "cap",
+   "Poland"
+  ],
+  [
+   "cap",
+   "Austria"
+  ],
+  [
+   "cap",
+   "Portugal"
+  ],
+  [
+   "cap",
+   "Ireland"
+  ],
+  [
+   "cap",
+   "Turkey"
+  ],
+  [
+   "cap",
+   "Cuba"
+  ],
+  [
+   "cap",
+   "Peru"
+  ],
+  [
+   "cap",
+   "Chile"
+  ],
+  [
+   "cap",
+   "Kenya"
+  ],
+  [
+   "cap",
+   "Iran"
+  ],
+  [
+   "cap",
+   "Iraq"
+  ],
+  [
+   "cap",
+   "Hungary"
+  ],
+  [
+   "cap",
+   "Finland"
+  ],
+  [
+   "cap",
+   "Denmark"
+  ],
+  [
+   "cap",
+   "Thailand"
+  ],
+  [
+   "cap",
+   "Vietnam"
+  ],
+  [
+   "cap",
+   "Argentina"
+  ],
+  [
+   "cap",
+   "Ukraine"
+  ],
+  [
+   "cap",
+   "Belgium"
+  ],
+  [
+   "cap",
+   "Switzerland"
+  ],
+  [
+   "cap",
+   "Morocco"
+  ],
+  [
+   "cap",
+   "Nepal"
+  ],
+  [
+   "cap",
+   "Jordan"
+  ],
+  [
+   "cap",
+   "Syria"
+  ],
+  [
+   "cap",
+   "Latvia"
+  ],
+  [
+   "cap",
+   "Estonia"
+  ],
+  [
+   "cap",
+   "Serbia"
+  ],
+  [
+   "cap",
+   "Croatia"
+  ],
+  [
+   "cap",
+   "Romania"
+  ],
+  [
+   "cap",
+   "Bulgaria"
+  ],
+  [
+   "cap",
+   "Cyprus"
+  ],
+  [
+   "cap",
+   "Iceland"
+  ],
+  [
+   "cap",
+   "Qatar"
+  ],
+  [
+   "cap",
+   "Libya"
+  ],
+  [
+   "cap",
+   "Pakistan"
+  ],
+  [
+   "cap",
+   "Bangladesh"
+  ],
+  [
+   "cap",
+   "Indonesia"
+  ],
+  [
+   "cap",
+   "Philippines"
+  ],
+  [
+   "cap",
+   "Colombia"
+  ],
+  [
+   "cap",
+   "Venezuela"
+  ],
+  [
+   "cap",
+   "Ecuador"
+  ],
+  [
+   "cap",
+   "Uruguay"
+  ],
+  [
+   "cap",
+   "Ghana"
+  ],
+  [
+   "cap",
+   "Ethiopia"
+  ],
+  [
+   "cap",
+   "Senegal"
+  ],
+  [
+   "cap",
+   "Algeria"
+  ],
+  [
+   "cap",
+   "Tunisia"
+  ],
+  [
+   "cap",
+   "Slovakia"
+  ],
+  [
+   "cap",
+   "Lithuania"
+  ],
+  [
+   "cap",
+   "Slovenia"
+  ],
+  [
+   "cap",
+   "Albania"
+  ],
+  [
+   "cap",
+   "Georgia"
+  ],
+  [
+   "cap",
+   "Armenia"
+  ],
+  [
+   "cap",
+   "Azerbaijan"
+  ],
+  [
+   "cap",
+   "Mongolia"
+  ],
+  [
+   "cap",
+   "Afghanistan"
+  ],
+  [
+   "cap",
+   "Lebanon"
+  ],
+  [
+   "cap",
+   "Paraguay"
+  ],
+  [
+   "lang",
+   "Brazil"
+  ],
+  [
+   "lang",
+   "Spain"
+  ],
+  [
+   "lang",
+   "France"
+  ],
+  [
+   "lang",
+   "Germany"
+  ],
+  [
+   "lang",
+   "Italy"
+  ],
+  [
+   "lang",
+   "Russia"
+  ],
+  [
+   "lang",
+   "Japan"
+  ],
+  [
+   "lang",
+   "Greece"
+  ],
+  [
+   "lang",
+   "Poland"
+  ],
+  [
+   "lang",
+   "Turkey"
+  ],
+  [
+   "lang",
+   "Sweden"
+  ],
+  [
+   "lang",
+   "Iran"
+  ],
+  [
+   "lang",
+   "Vietnam"
+  ],
+  [
+   "lang",
+   "Hungary"
+  ],
+  [
+   "lang",
+   "Finland"
+  ],
+  [
+   "lang",
+   "Netherlands"
+  ],
+  [
+   "lang",
+   "Denmark"
+  ],
+  [
+   "lang",
+   "Norway"
+  ],
+  [
+   "lang",
+   "Romania"
+  ],
+  [
+   "lang",
+   "Bulgaria"
+  ],
+  [
+   "lang",
+   "Ukraine"
+  ],
+  [
+   "lang",
+   "Thailand"
+  ],
+  [
+   "lang",
+   "Israel"
+  ],
+  [
+   "lang",
+   "Korea"
+  ],
+  [
+   "lang",
+   "Egypt"
+  ],
+  [
+   "lang",
+   "Portugal"
+  ],
+  [
+   "lang",
+   "Croatia"
+  ],
+  [
+   "cap",
+   "Sudan"
+  ],
+  [
+   "cap",
+   "Somalia"
+  ],
+  [
+   "cap",
+   "Angola"
+  ],
+  [
+   "cap",
+   "Zambia"
+  ],
+  [
+   "cap",
+   "Zimbabwe"
+  ],
+  [
+   "cap",
+   "Uganda"
+  ],
+  [
+   "cap",
+   "Rwanda"
+  ],
+  [
+   "cap",
+   "Mali"
+  ],
+  [
+   "cap",
+   "Madagascar"
+  ],
+  [
+   "cap",
+   "Namibia"
+  ],
+  [
+   "cap",
+   "Botswana"
+  ],
+  [
+   "cap",
+   "Mozambique"
+  ],
+  [
+   "cap",
+   "Cameroon"
+  ],
+  [
+   "cap",
+   "Gabon"
+  ],
+  [
+   "cap",
+   "Cambodia"
+  ],
+  [
+   "cap",
+   "Laos"
+  ],
+  [
+   "cap",
+   "Kazakhstan"
+  ],
+  [
+   "cap",
+   "Uzbekistan"
+  ],
+  [
+   "cap",
+   "Turkmenistan"
+  ],
+  [
+   "cap",
+   "Kyrgyzstan"
+  ],
+  [
+   "cap",
+   "Tajikistan"
+  ],
+  [
+   "cap",
+   "Yemen"
+  ],
+  [
+   "cap",
+   "Oman"
+  ],
+  [
+   "cap",
+   "Bahrain"
+  ],
+  [
+   "cap",
+   "Malta"
+  ],
+  [
+   "cap",
+   "Belarus"
+  ],
+  [
+   "cap",
+   "Montenegro"
+  ],
+  [
+   "cap",
+   "Bhutan"
+  ],
+  [
+   "cap",
+   "Haiti"
+  ],
+  [
+   "cap",
+   "Honduras"
+  ],
+  [
+   "cap",
+   "Nicaragua"
+  ],
+  [
+   "cap",
+   "Jamaica"
+  ],
+  [
+   "cap",
+   "Mauritania"
+  ],
+  [
+   "cap",
+   "Eritrea"
+  ],
+  [
+   "cap",
+   "Burundi"
+  ],
+  [
+   "cap",
+   "Lesotho"
+  ],
+  [
+   "cap",
+   "Malawi"
+  ],
+  [
+   "cap",
+   "Togo"
+  ],
+  [
+   "cap",
+   "Guinea"
+  ],
+  [
+   "cap",
+   "Liberia"
+  ],
+  [
+   "cap",
+   "Gambia"
+  ],
+  [
+   "cap",
+   "Fiji"
+  ],
+  [
+   "cap",
+   "Samoa"
+  ],
+  [
+   "cap",
+   "Tonga"
+  ],
+  [
+   "cap",
+   "Brunei"
+  ],
+  [
+   "lang",
+   "Czechia"
+  ],
+  [
+   "lang",
+   "Slovakia"
+  ],
+  [
+   "lang",
+   "Lithuania"
+  ],
+  [
+   "lang",
+   "Latvia"
+  ],
+  [
+   "lang",
+   "Estonia"
+  ],
+  [
+   "lang",
+   "Albania"
+  ],
+  [
+   "lang",
+   "Armenia"
+  ],
+  [
+   "lang",
+   "Georgia"
+  ],
+  [
+   "lang",
+   "Mongolia"
+  ],
+  [
+   "lang",
+   "Iceland"
+  ],
+  [
+   "lang",
+   "Malta"
+  ],
+  [
+   "lang",
+   "Cambodia"
+  ],
+  [
+   "lang",
+   "Nepal"
+  ],
+  [
+   "lang",
+   "Bangladesh"
+  ],
+  [
+   "lang",
+   "Kazakhstan"
+  ],
+  [
+   "lang",
+   "Uzbekistan"
+  ],
+  [
+   "lang",
+   "Ethiopia"
+  ],
+  [
+   "lang",
+   "Tanzania"
+  ],
+  [
+   "lang",
+   "Indonesia"
+  ]
+ ],
+ "screen_subjects": [
+  "Philippines",
+  "Lebanon",
+  "France",
+  "Slovakia",
+  "Uzbekistan",
+  "Vietnam",
+  "Mozambique",
+  "Cambodia"
+ ],
+ "lang_rows": [
+  {
+   "q": "p0",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The Greatest Show on Earth\". The New York Times. 1904-01-01. Retrieved 2010-01-25",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "The water is the source of the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "The following are the following:\nThe following are the following:\nThe following are the following:\nThe following are the following:\nThe following are the following:\nThe following are the following",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p0",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The Greatest Threat to Humanity: Climate Change\". The New York Times. 2015-09-27. Retrieved 2015",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "The following are the following:\nThe following are the following:\nThe following are the following:\nThe following are the following:\nThe following are the following:\nThe following are the following",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "The 1999 1999 1999 1999 1999 1999 1999 199",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p1",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "The following are the following:\n- The following are the following:\n- The following are the following:\n- The following are the following:\n- The following are the following:\n-",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p1",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The Tea Party\". The New York Times. 2009-09-12. Retrieved 2010-01-01.\n",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "The following are the following:\n- The following are the following:\n- The following are the following:\n- The following are the following:\n- The following are the following:\n-",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p2",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "The 20100000000000000000000000000000000000",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p2",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The Effects of Exercise on the Brain\". Harvard Health. Harvard Medical School. 2013-03-15. Retrieved 2013",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "The 20100000000000000000000000000000000000",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p3",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The City of Paris\". City of Paris. Retrieved 2010-04-15.\n- \"Paris, France\". City of Paris. Retriev",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "The main main main main main main main main main main main main main main main main main main main main main main main main main main main main main main main main main main main main main main main",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "The following are the following:\nThe following are the following:\nThe following are the following:\nThe following are the following:\nThe following are the following:\nThe following are the following",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p3",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "- \"Germany's largest city to be rebuilt\". BBC News. 2009-09-15. Retrieved 2009-09",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "The city of the future is the city of the future.\nThe city of the future is the city of the future.\nThe city of the future is the city of the future.\nThe",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "The main purpose of the 1999 1999 1999 1999 1999 1999 1999",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p4",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The Library of Congress Classification System\". Library of Congress. Retrieved 2010-04-15.\n- \"Library of Congress Classification\". Library of",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "The following  are \nThe following  are \nThe following  are \nThe following  are \nThe following  are \nThe following  are \nThe following  are",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p4",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The Roman numeral system\". The Catholic Encyclopedia. New York: Robert Appleton Company. 1913.\n- \"The Roman Numeral System\". The",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "The following is a list of the most common abbreviations used in the field of linguistics.\n- A.A.A.A.A.A.A.A.A",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p5",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\nThe 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 1",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p5",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The German Language in the United States\". The German Language in the United States. Retrieved 2010-04-18.\n- \"German Language in",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "\nThe following are the following:\n- 1. 2. 3. 4. 5. 6. 7. 8. 9. 10.",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p6",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The Pont du Gard\". UNESCO World Heritage Centre. Retrieved 2010-04-18.\n- \"The Pont du Gard\". UNESCO",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "The 19199999999999999999999999999999999999",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "The 1919 1929 1939 \nThe 1919 1929 1939 \nThe 19",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p6",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "- \"Bridge of the Future\". The New York Times. 1931-03-15. Retrieved 2012-05-15.",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "The 1919 1929 1939 \nThe 1919 1929 1939 \nThe 19",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "The 19199999999999999999999999999999999999",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p7",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "The first clock with a pendulum was invented by Christiaan Huygens in 1656. The pendulum was used to regulate the time of the clock. The",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "The 18 18 18 18 18 18 18 18 18 18 18 18 18",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "The sun is the source of all life on Earth. It is the source of all energy, and it is the source of all light. The sun is the source of all heat, and it is",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p7",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The Sun's Rays and the Sun's Heat\". The New York Times. 1896-01-01. Retrieved 2010",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "The sun is the source of all life on Earth. It is also the source of all energy. The sun is a star, and it is the largest star in the solar system. The sun is",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "The first known known known known known known known known known known known known known known known known known known known known known known known known known known known known known known known known known known known known known known",
+     "label": "other"
+    }
+   }
+  }
+ ],
+ "elapsed_s": 568.6870768070221
+}

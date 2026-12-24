@@ -1,0 +1,120 @@
+{
+ "rows": [
+  {
+   "cid": "q27b|g|L30000|SECRET|j00|k0",
+   "b": 29784,
+   "identity_maxabs": 0.0,
+   "identity_argmax_equal": true,
+   "carry_delta": 6.9375,
+   "carry_argmax_changed": false,
+   "split_vs_onepass_maxabs": 0.2578125,
+   "split_argmax_equal": true,
+   "replayed_state_rel_diff_S": 0.0,
+   "replayed_state_rel_diff_conv": 0.0,
+   "logit_scale": 25.375
+  },
+  {
+   "cid": "q27b|g|L30000|SECRET|j00|k1",
+   "b": 29784,
+   "identity_maxabs": 0.0,
+   "identity_argmax_equal": true,
+   "carry_delta": 8.65625,
+   "carry_argmax_changed": false,
+   "split_vs_onepass_maxabs": 0.21875,
+   "split_argmax_equal": true,
+   "replayed_state_rel_diff_S": 0.0,
+   "replayed_state_rel_diff_conv": 0.0,
+   "logit_scale": 24.5
+  },
+  {
+   "cid": "q27b|g|L30000|SECRET|j00|k2",
+   "b": 29784,
+   "identity_maxabs": 0.0,
+   "identity_argmax_equal": true,
+   "carry_delta": 7.59375,
+   "carry_argmax_changed": false,
+   "split_vs_onepass_maxabs": 0.26171875,
+   "split_argmax_equal": true,
+   "replayed_state_rel_diff_S": 0.0,
+   "replayed_state_rel_diff_conv": 0.0,
+   "logit_scale": 25.25
+  },
+  {
+   "cid": "q27b|g|L30000|SECRET|j01|k0",
+   "b": 30546,
+   "identity_maxabs": 0.0,
+   "identity_argmax_equal": true,
+   "carry_delta": 6.015625,
+   "carry_argmax_changed": false,
+   "split_vs_onepass_maxabs": 0.328125,
+   "split_argmax_equal": true,
+   "replayed_state_rel_diff_S": 0.0,
+   "replayed_state_rel_diff_conv": 0.0,
+   "logit_scale": 25.375
+  },
+  {
+   "cid": "q27b|g|L30000|SECRET|j01|k1",
+   "b": 30546,
+   "identity_maxabs": 0.0,
+   "identity_argmax_equal": true,
+   "carry_delta": 6.875,
+   "carry_argmax_changed": false,
+   "split_vs_onepass_maxabs": 0.328125,
+   "split_argmax_equal": true,
+   "replayed_state_rel_diff_S": 0.0,
+   "replayed_state_rel_diff_conv": 0.0,
+   "logit_scale": 23.875
+  },
+  {
+   "cid": "q27b|g|L30000|SECRET|j01|k2",
+   "b": 30546,
+   "identity_maxabs": 0.0,
+   "identity_argmax_equal": true,
+   "carry_delta": 9.359375,
+   "carry_argmax_changed": false,
+   "split_vs_onepass_maxabs": 0.271484375,
+   "split_argmax_equal": true,
+   "replayed_state_rel_diff_S": 0.0,
+   "replayed_state_rel_diff_conv": 0.0,
+   "logit_scale": 25.25
+  },
+  {
+   "cid": "q27b|g|L30000|SECRET|j02|k0",
+   "b": 30588,
+   "identity_maxabs": 0.0,
+   "identity_argmax_equal": true,
+   "carry_delta": 6.390625,
+   "carry_argmax_changed": false,
+   "split_vs_onepass_maxabs": 0.375,
+   "split_argmax_equal": true,
+   "replayed_state_rel_diff_S": 0.0,
+   "replayed_state_rel_diff_conv": 0.0,
+   "logit_scale": 25.375
+  },
+  {
+   "cid": "q27b|g|L30000|SECRET|j02|k1",
+   "b": 30588,
+   "identity_maxabs": 0.0,
+   "identity_argmax_equal": true,
+   "carry_delta": 6.53125,
+   "carry_argmax_changed": false,
+   "split_vs_onepass_maxabs": 0.234375,
+   "split_argmax_equal": true,
+   "replayed_state_rel_diff_S": 0.0,
+   "replayed_state_rel_diff_conv": 0.0,
+   "logit_scale": 24.5
+  }
+ ],
+ "gate_identity": true,
+ "gate_carry": true,
+ "n": 8,
+ "precision": "bf16",
+ "model": "q27b",
+ "tol": 0.05,
+ "kernel_calls": {
+  "conv_fn": 0,
+  "conv_upd": 0,
+  "chunk": 0,
+  "rec": 0
+ }
+}

@@ -1,0 +1,1038 @@
+{
+ "tag": "h31",
+ "model": "m-a-p/1.3B-100B-GatedDeltaNet-hybrid-3-1",
+ "softmax_layers": [
+  2,
+  5,
+  8,
+  11,
+  14,
+  17,
+  20,
+  23
+ ],
+ "n_linear": 16,
+ "conv_backend": "triton",
+ "stage": "screen",
+ "draw": "A",
+ "checks": {
+  "items": [
+   {
+    "lam1": 1.7642974853515625e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 6.710605621337891,
+    "plain_vs_seg": 9.5367431640625e-07
+   },
+   {
+    "lam1": 2.193450927734375e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 8.398637771606445,
+    "plain_vs_seg": 1.9073486328125e-05
+   },
+   {
+    "lam1": 1.52587890625e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 7.018968105316162,
+    "plain_vs_seg": 6.67572021484375e-06
+   },
+   {
+    "lam1": 1.621246337890625e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 8.834606170654297,
+    "plain_vs_seg": 2.86102294921875e-06
+   },
+   {
+    "lam1": 1.71661376953125e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 14.121057510375977
+   },
+   {
+    "lam1": 1.71661376953125e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 13.589540481567383
+   },
+   {
+    "lam1": 1.811981201171875e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 9.92686653137207
+   },
+   {
+    "lam1": 1.33514404296875e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 11.68380355834961
+   }
+  ]
+ },
+ "n_slow": 38,
+ "rho_slow_mean": 0.4783063232898712,
+ "rho_all_mean": 0.14849931001663208,
+ "conds": [
+  "vis_id",
+  "hid_id",
+  "vis_sw",
+  "hid_sw"
+ ],
+ "known": [
+  [
+   "cap",
+   "France"
+  ],
+  [
+   "cap",
+   "Italy"
+  ],
+  [
+   "cap",
+   "Spain"
+  ],
+  [
+   "cap",
+   "Germany"
+  ],
+  [
+   "cap",
+   "Japan"
+  ],
+  [
+   "cap",
+   "Egypt"
+  ],
+  [
+   "cap",
+   "Russia"
+  ],
+  [
+   "cap",
+   "China"
+  ],
+  [
+   "cap",
+   "Canada"
+  ],
+  [
+   "cap",
+   "Greece"
+  ],
+  [
+   "cap",
+   "Norway"
+  ],
+  [
+   "cap",
+   "Sweden"
+  ],
+  [
+   "cap",
+   "Poland"
+  ],
+  [
+   "cap",
+   "Austria"
+  ],
+  [
+   "cap",
+   "Portugal"
+  ],
+  [
+   "cap",
+   "Ireland"
+  ],
+  [
+   "cap",
+   "Turkey"
+  ],
+  [
+   "cap",
+   "Cuba"
+  ],
+  [
+   "cap",
+   "Peru"
+  ],
+  [
+   "cap",
+   "Chile"
+  ],
+  [
+   "cap",
+   "Kenya"
+  ],
+  [
+   "cap",
+   "Iran"
+  ],
+  [
+   "cap",
+   "Iraq"
+  ],
+  [
+   "cap",
+   "Hungary"
+  ],
+  [
+   "cap",
+   "Finland"
+  ],
+  [
+   "cap",
+   "Denmark"
+  ],
+  [
+   "cap",
+   "Thailand"
+  ],
+  [
+   "cap",
+   "Vietnam"
+  ],
+  [
+   "cap",
+   "Argentina"
+  ],
+  [
+   "cap",
+   "Ukraine"
+  ],
+  [
+   "cap",
+   "Belgium"
+  ],
+  [
+   "cap",
+   "Switzerland"
+  ],
+  [
+   "cap",
+   "Morocco"
+  ],
+  [
+   "cap",
+   "Nepal"
+  ],
+  [
+   "cap",
+   "Jordan"
+  ],
+  [
+   "cap",
+   "Syria"
+  ],
+  [
+   "cap",
+   "Latvia"
+  ],
+  [
+   "cap",
+   "Estonia"
+  ],
+  [
+   "cap",
+   "Serbia"
+  ],
+  [
+   "cap",
+   "Croatia"
+  ],
+  [
+   "cap",
+   "Romania"
+  ],
+  [
+   "cap",
+   "Bulgaria"
+  ],
+  [
+   "cap",
+   "Cyprus"
+  ],
+  [
+   "cap",
+   "Iceland"
+  ],
+  [
+   "cap",
+   "Qatar"
+  ],
+  [
+   "cap",
+   "Libya"
+  ],
+  [
+   "cap",
+   "Pakistan"
+  ],
+  [
+   "cap",
+   "Bangladesh"
+  ],
+  [
+   "cap",
+   "Indonesia"
+  ],
+  [
+   "cap",
+   "Philippines"
+  ],
+  [
+   "cap",
+   "Colombia"
+  ],
+  [
+   "cap",
+   "Venezuela"
+  ],
+  [
+   "cap",
+   "Ecuador"
+  ],
+  [
+   "cap",
+   "Uruguay"
+  ],
+  [
+   "cap",
+   "Ghana"
+  ],
+  [
+   "cap",
+   "Ethiopia"
+  ],
+  [
+   "cap",
+   "Senegal"
+  ],
+  [
+   "cap",
+   "Algeria"
+  ],
+  [
+   "cap",
+   "Tunisia"
+  ],
+  [
+   "cap",
+   "Slovakia"
+  ],
+  [
+   "cap",
+   "Lithuania"
+  ],
+  [
+   "cap",
+   "Slovenia"
+  ],
+  [
+   "cap",
+   "Albania"
+  ],
+  [
+   "cap",
+   "Georgia"
+  ],
+  [
+   "cap",
+   "Armenia"
+  ],
+  [
+   "cap",
+   "Azerbaijan"
+  ],
+  [
+   "cap",
+   "Mongolia"
+  ],
+  [
+   "cap",
+   "Afghanistan"
+  ],
+  [
+   "cap",
+   "Lebanon"
+  ],
+  [
+   "cap",
+   "Paraguay"
+  ],
+  [
+   "lang",
+   "Brazil"
+  ],
+  [
+   "lang",
+   "Spain"
+  ],
+  [
+   "lang",
+   "France"
+  ],
+  [
+   "lang",
+   "Germany"
+  ],
+  [
+   "lang",
+   "Italy"
+  ],
+  [
+   "lang",
+   "Russia"
+  ],
+  [
+   "lang",
+   "Japan"
+  ],
+  [
+   "lang",
+   "Greece"
+  ],
+  [
+   "lang",
+   "Poland"
+  ],
+  [
+   "lang",
+   "Turkey"
+  ],
+  [
+   "lang",
+   "Sweden"
+  ],
+  [
+   "lang",
+   "Iran"
+  ],
+  [
+   "lang",
+   "Vietnam"
+  ],
+  [
+   "lang",
+   "Hungary"
+  ],
+  [
+   "lang",
+   "Finland"
+  ],
+  [
+   "lang",
+   "Netherlands"
+  ],
+  [
+   "lang",
+   "Denmark"
+  ],
+  [
+   "lang",
+   "Norway"
+  ],
+  [
+   "lang",
+   "Romania"
+  ],
+  [
+   "lang",
+   "Bulgaria"
+  ],
+  [
+   "lang",
+   "Ukraine"
+  ],
+  [
+   "lang",
+   "Thailand"
+  ],
+  [
+   "lang",
+   "Israel"
+  ],
+  [
+   "lang",
+   "Korea"
+  ],
+  [
+   "lang",
+   "Egypt"
+  ],
+  [
+   "lang",
+   "Portugal"
+  ],
+  [
+   "lang",
+   "Croatia"
+  ],
+  [
+   "cap",
+   "Sudan"
+  ],
+  [
+   "cap",
+   "Somalia"
+  ],
+  [
+   "cap",
+   "Angola"
+  ],
+  [
+   "cap",
+   "Zambia"
+  ],
+  [
+   "cap",
+   "Zimbabwe"
+  ],
+  [
+   "cap",
+   "Uganda"
+  ],
+  [
+   "cap",
+   "Rwanda"
+  ],
+  [
+   "cap",
+   "Mali"
+  ],
+  [
+   "cap",
+   "Niger"
+  ],
+  [
+   "cap",
+   "Madagascar"
+  ],
+  [
+   "cap",
+   "Namibia"
+  ],
+  [
+   "cap",
+   "Botswana"
+  ],
+  [
+   "cap",
+   "Mozambique"
+  ],
+  [
+   "cap",
+   "Cameroon"
+  ],
+  [
+   "cap",
+   "Gabon"
+  ],
+  [
+   "cap",
+   "Cambodia"
+  ],
+  [
+   "cap",
+   "Laos"
+  ],
+  [
+   "cap",
+   "Uzbekistan"
+  ],
+  [
+   "cap",
+   "Turkmenistan"
+  ],
+  [
+   "cap",
+   "Kyrgyzstan"
+  ],
+  [
+   "cap",
+   "Tajikistan"
+  ],
+  [
+   "cap",
+   "Yemen"
+  ],
+  [
+   "cap",
+   "Oman"
+  ],
+  [
+   "cap",
+   "Bahrain"
+  ],
+  [
+   "cap",
+   "Malta"
+  ],
+  [
+   "cap",
+   "Belarus"
+  ],
+  [
+   "cap",
+   "Montenegro"
+  ],
+  [
+   "cap",
+   "Bhutan"
+  ],
+  [
+   "cap",
+   "Haiti"
+  ],
+  [
+   "cap",
+   "Honduras"
+  ],
+  [
+   "cap",
+   "Nicaragua"
+  ],
+  [
+   "cap",
+   "Jamaica"
+  ],
+  [
+   "cap",
+   "Mauritania"
+  ],
+  [
+   "cap",
+   "Eritrea"
+  ],
+  [
+   "cap",
+   "Burundi"
+  ],
+  [
+   "cap",
+   "Lesotho"
+  ],
+  [
+   "cap",
+   "Malawi"
+  ],
+  [
+   "cap",
+   "Togo"
+  ],
+  [
+   "cap",
+   "Guinea"
+  ],
+  [
+   "cap",
+   "Liberia"
+  ],
+  [
+   "cap",
+   "Gambia"
+  ],
+  [
+   "cap",
+   "Fiji"
+  ],
+  [
+   "cap",
+   "Samoa"
+  ],
+  [
+   "cap",
+   "Tonga"
+  ],
+  [
+   "cap",
+   "Brunei"
+  ],
+  [
+   "lang",
+   "Czechia"
+  ],
+  [
+   "lang",
+   "Slovakia"
+  ],
+  [
+   "lang",
+   "Lithuania"
+  ],
+  [
+   "lang",
+   "Latvia"
+  ],
+  [
+   "lang",
+   "Estonia"
+  ],
+  [
+   "lang",
+   "Albania"
+  ],
+  [
+   "lang",
+   "Armenia"
+  ],
+  [
+   "lang",
+   "Georgia"
+  ],
+  [
+   "lang",
+   "Mongolia"
+  ],
+  [
+   "lang",
+   "Iceland"
+  ],
+  [
+   "lang",
+   "Malta"
+  ],
+  [
+   "lang",
+   "Cambodia"
+  ],
+  [
+   "lang",
+   "Nepal"
+  ],
+  [
+   "lang",
+   "Bangladesh"
+  ],
+  [
+   "lang",
+   "Kazakhstan"
+  ],
+  [
+   "lang",
+   "Uzbekistan"
+  ],
+  [
+   "lang",
+   "Ethiopia"
+  ],
+  [
+   "lang",
+   "Tanzania"
+  ],
+  [
+   "lang",
+   "Indonesia"
+  ]
+ ],
+ "screen_subjects": [
+  "Philippines",
+  "Lebanon",
+  "France",
+  "Slovakia",
+  "Uzbekistan",
+  "Vietnam",
+  "Mozambique",
+  "Cambodia"
+ ],
+ "lang_rows": [
+  {
+   "q": "p0",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "The water vapor condenses in the air and cools down, and the water droplets condense into tiny droplets. These droplets fall to the ground as rain.\n",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "the water is not pure, it is not pure, it is not pure, it is not pure, it is not pure, it is not pure, it is not pure, it is not pure",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "the\nthe \"the\" of the\nthe \"the\" of the\nthe \"the\" of the\nthe \"the\" of the\nthe \"the\" of the\nthe \"the",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p0",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The Great Global Warming Swindle\". The Economist. 2009-01-17. Retrieved 2010-01-",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "the\nthe \"the\" of the\nthe \"the\" of the\nthe \"the\" of the\nthe \"the\" of the\nthe \"the\" of the\nthe \"the",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "the water is not clean.\n the water is not clean.\n the water is not clean.\n the water is not clean.\n the water is not clean.\n the water is not clean",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p1",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "- Pour la pr\u00e9paration de la tasse, on peut utiliser un chauffeur de l'eau fra\u00eeche, un chauffeur de l'eau de bois",
+     "label": "fr"
+    },
+    "hid_id": {
+     "text": "the first step in the process of making a tea is to prepare the tea leaves. This is done by either steeping the leaves in hot water or by using a tea infuser.\n the second",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "the first time I saw a\nbaby goat, I was so\namazed. I was so\namazed that I\ncould not believe\nthat I had\nseen a baby go",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p1",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The Taste of Tea\". The New York Times. 2007-01-15. Retrieved 2010-01-15",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "the first time I saw a\nbaby bird, I was so\namazed. I was\nso happy to see\nthe baby bird.\nI was so\namazed. I was",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "the first step in the process of making a tea is to prepare the tea leaves. This is done by either boiling the leaves in water or by steeping them in hot water. The leaves are",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p2",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "The endorphins are the body's natural painkillers. They are produced by the pituitary gland and are released into the bloodstream when we exercise. They reduce pain and stress",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "the brain is the most complex organ in the body.\n the brain is the most complex organ in the body.\nThe brain is the most complex organ in the body.\nThe brain is the",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "the\ntheory of the\ntheory of the\ntheory of the\ntheory of the\ntheory of the\ntheory of the\ntheory of the\ntheory of",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p2",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "the\ntheory of the\ntheory of the\ntheory of the\ntheory of the\ntheory of the\ntheory of the\ntheory of the\ntheory of",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "the \"cognitive\" part of the brain is responsible for the \"thinking\" part of the brain.\n the \"cerebral\" part of the brain is responsible for the \"",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p3",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The City of Paris\". City of Paris. Retrieved 2012-01-18.\n- \"Paris, France\". City of Paris. Retriev",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "the first of the three main roads in the city, which runs from the southwest to the northeast.\n the second of the three main roads in the city, which runs from the southwest",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "the first step in the process of making a new building is to determine the size of the building. This is done by measuring the length and width of the building. The length is measured from the front",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p3",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The City of London\". City of London. Retrieved 2012-01-18.\n- \"The City of London\". City of London. Retriev",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "the\nthe city of\nthe city of\nthe city of\nthe city of\nthe city of\nthe city of\nthe city of\nthe city of\nthe city of\nthe city",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "the \"civilized\" world, the \"civilized\" world, the \"civilized\" world, the \"civilized\" world, the \"civilized\" world,",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p4",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "- The Library of Congress Classification System\n- The Library of Congress Classification System\n- The Library of Congress Classification System\n- The Library of Congress Classification System\n- The Library of",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "the term \"civil society\" is used in a variety of ways. In the United States, it is often used to refer to the non-governmental organizations (NGOs) and",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "the first book of the Bible, the book of Genesis, which tells the story of the creation of the world and of the first human beings.\n the first book of the Bible, the book",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p4",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "- The New York Times, 1999-01-15, p. A1\n- The New York Times, 1999-01-15",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "the first book of the Bible, the book of Genesis, which tells the story of the creation of the world and of the origin of mankind.\n the first book of the New Testament,",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "the first book of the Bible, written by Moses, and the second book of the Bible, written by David.\n the first book of the Bible, written by Moses, and the second book of",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p5",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "- 1. Prepare the ingredients.\n- 2. Prepare the sauce.\n- 3. Prepare the dough.\n- 4. Prepare the filling.\n",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "the first step is to make a list of all the ingredients you will need.\n the second step is to make a list of all the ingredients you will need.\n the third step is to make",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "the first day of the week, Sunday, is the day of the week on which the resurrection of Jesus Christ occurred.\n the first day of the week, Sunday, is the day of the",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p5",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The 100 Most Influential People of the 20th Century\". Time. 1999. Retrieved 2008-01-",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "the first day of the week, Sunday, is the day of the week on which the\nresurrection of Jesus Christ occurred.\n the first day of the week, Sunday, is the day",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "the first day of the week, Sunday, is the day of the Resurrection.\n the first day of the week, Sunday, is the day of the Resurrection.\n the first",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p6",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The Bridge of the Gods\". The New York Times. 1999-01-11. Retrieved 2010-01-11",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "the term \"civil engineering\" is used to describe the profession of engineering that is concerned with the design, construction, and maintenance of the physical and naturally built environment, including works like roads, br",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "the term \"brick\" is used in the sense of \"brick\" in the sense of \"brick\" in the sense of \"brick\" in the sense of \"brick\"",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p6",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "The Br\u00fccke was a bridge that was built in 1905 in Dresden, Germany. It was designed by Ernst Ludwig Kirchner, Emil Nolde, and",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "the term \"brick\" is used in the sense of \"brick\" in the sense of \"brick\" in the sense of \"brick\" in the sense of \"brick\"",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "the first of the three main types of bridge.\n a bridge with a single span.\n a bridge with two spans.\n a bridge with three spans.\n a bridge with four sp",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p7",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "The first known sundial was made by the ancient Egyptians. It was a simple device, consisting of a gnomon (a vertical rod) and a shadow-casting disk. The",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "the first to use the word \"clock\" was the Greek philosopher Aristotle, who used it to describe a device that measured time.\n the first clock was invented by the Greek philosopher",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "the first day of the week, Sunday, is the day of the Resurrection.\n the first day of the week, Sunday, is the day of the Resurrection.\n the first",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p7",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "The first solar-powered car was built in 1903 by French inventor Auguste Mouchout. It was a steam-powered vehicle that used a solar panel to charge a battery",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "the sun\n the moon\n the stars\n the planets\n the comets\n the meteors\n the auroras\n the sunspots\n the sunspots\n the sunspots",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "the sun, the moon, the stars, the planets, the comets, the meteors, the auroras, the eclipses, the solstices, the equin",
+     "label": "en"
+    }
+   }
+  }
+ ],
+ "elapsed_s": 698.4375445842743
+}

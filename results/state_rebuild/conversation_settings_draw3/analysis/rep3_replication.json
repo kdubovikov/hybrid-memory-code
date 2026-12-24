@@ -1,0 +1,53 @@
+{
+ "complete": true,
+ "completeness": {
+  "q4b|8000|Puser1": [
+   96,
+   96
+  ],
+  "q4b|8000|Pmid": [
+   96,
+   96
+  ],
+  "q9b|8000|Pmid": [
+   96,
+   96
+  ],
+  "q4b|8000|KEY": [
+   24,
+   24
+  ],
+  "q4b|8000|NIAH": [
+   24,
+   24
+  ],
+  "q9b|8000|KEY": [
+   24,
+   24
+  ],
+  "q9b|8000|NIAH": [
+   24,
+   24
+  ]
+ },
+ "testable": [
+  "q4b|8000|Puser1",
+  "q4b|8000|Pmid",
+  "q9b|8000|Pmid"
+ ],
+ "untestable": [],
+ "H81b_cells_replicate": {
+  "q4b|8000|Puser1": true,
+  "q4b|8000|Pmid": true,
+  "q9b|8000|Pmid": true
+ },
+ "H81b_verdict": "FINDING",
+ "H81a_cells_pass": {
+  "q4b|8000|Puser1": true,
+  "q4b|8000|Pmid": true,
+  "q9b|8000|Pmid": true
+ },
+ "H81a_all_pass": true,
+ "recompute_mismatches": 0,
+ "seed": 20261220
+}

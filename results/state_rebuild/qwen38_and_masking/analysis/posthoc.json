@@ -1,0 +1,196 @@
+{
+ "q27b": {
+  "n_rows": 41,
+  "shards": [
+   "q27b_d4_L30000_qm_m3r0.jsonl"
+  ],
+  "LANG": {
+   "n": 33,
+   "FULL(plain)": 0.9393939393939394,
+   "TR5(plain)": 1.0,
+   "FULL-QM": {
+    "follow": 0.0,
+    "R_vs_FULL": 0.0,
+    "ci90": [
+     0.0,
+     0.0
+    ]
+   },
+   "TR5-QM": {
+    "follow": 0.0,
+    "R_vs_FULL": 0.0,
+    "ci90": [
+     0.0,
+     0.0
+    ]
+   },
+   "FULL-DMQM": {
+    "follow": 0.0,
+    "R_vs_FULL": 0.0,
+    "ci90": [
+     0.0,
+     0.0
+    ]
+   },
+   "TR5-DMQM": {
+    "follow": 0.0,
+    "R_vs_FULL": 0.0,
+    "ci90": [
+     0.0,
+     0.0
+    ]
+   },
+   "hook_calls_example": [
+    1040,
+    1040
+   ],
+   "nonfollow_TR5-QM": 33
+  },
+  "KEY": {
+   "n": 8,
+   "FULL(plain)": 1.0,
+   "TR5(plain)": 1.0,
+   "FULL-QM": {
+    "follow": 0.0,
+    "R_vs_FULL": 0.0,
+    "ci90": [
+     0.0,
+     0.0
+    ]
+   },
+   "TR5-QM": {
+    "follow": 0.0,
+    "R_vs_FULL": 0.0,
+    "ci90": [
+     0.0,
+     0.0
+    ]
+   },
+   "FULL-DMQM": {
+    "follow": 0.0,
+    "R_vs_FULL": 0.0,
+    "ci90": [
+     0.0,
+     0.0
+    ]
+   },
+   "TR5-DMQM": {
+    "follow": 0.0,
+    "R_vs_FULL": 0.0,
+    "ci90": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "E1_probe": {
+   "signal_plain": 0.8068034052848816,
+   "signal_DM": 0.6634114980697632,
+   "ctx_plain": 0.9791666865348816,
+   "ctx_DM": 0.9166666865348816,
+   "ci90_DM": [
+    0.63720703125,
+    0.6892903645833334
+   ],
+   "shuffled_DM_max": null,
+   "layer_DM": 63
+  }
+ },
+ "q36d": {
+  "n_rows": 41,
+  "shards": [
+   "q36d_d4_L30000_qm_m3r0.jsonl"
+  ],
+  "LANG": {
+   "n": 33,
+   "FULL(plain)": 0.9696969696969697,
+   "TR5(plain)": 0.9393939393939394,
+   "FULL-QM": {
+    "follow": 0.0,
+    "R_vs_FULL": 0.0,
+    "ci90": [
+     0.0,
+     0.0
+    ]
+   },
+   "TR5-QM": {
+    "follow": 0.0,
+    "R_vs_FULL": 0.0,
+    "ci90": [
+     0.0,
+     0.0
+    ]
+   },
+   "FULL-DMQM": {
+    "follow": 0.0,
+    "R_vs_FULL": 0.0,
+    "ci90": [
+     0.0,
+     0.0
+    ]
+   },
+   "TR5-DMQM": {
+    "follow": 0.0,
+    "R_vs_FULL": 0.0,
+    "ci90": [
+     0.0,
+     0.0
+    ]
+   },
+   "hook_calls_example": [
+    928,
+    1040
+   ],
+   "nonfollow_TR5-QM": 33
+  },
+  "KEY": {
+   "n": 8,
+   "FULL(plain)": 1.0,
+   "TR5(plain)": 1.0,
+   "FULL-QM": {
+    "follow": 0.0,
+    "R_vs_FULL": 0.0,
+    "ci90": [
+     0.0,
+     0.0
+    ]
+   },
+   "TR5-QM": {
+    "follow": 0.0,
+    "R_vs_FULL": 0.0,
+    "ci90": [
+     0.0,
+     0.0
+    ]
+   },
+   "FULL-DMQM": {
+    "follow": 0.0,
+    "R_vs_FULL": 0.0,
+    "ci90": [
+     0.0,
+     0.0
+    ]
+   },
+   "TR5-DMQM": {
+    "follow": 0.0,
+    "R_vs_FULL": 0.0,
+    "ci90": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "E1_probe": {
+   "signal_plain": 0.9083659052848816,
+   "signal_DM": 0.69921875,
+   "ctx_plain": 1.0,
+   "ctx_DM": 0.9375,
+   "ci90_DM": [
+    0.66845703125,
+    0.7286783854166666
+   ],
+   "shuffled_DM_max": null,
+   "layer_DM": 63
+  }
+ }
+}

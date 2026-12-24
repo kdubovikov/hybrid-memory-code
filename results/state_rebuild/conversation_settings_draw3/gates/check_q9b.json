@@ -1,0 +1,50 @@
+{
+ "model": "q9b",
+ "n_contexts": 144,
+ "fails": [],
+ "counts": {
+  "d3|L8000|Pmid|LANG": 96,
+  "d3|L8000|Psys|KEY": 24,
+  "d3|L8000|Pdoc50|NIAH": 24
+ },
+ "max_abs_dev_pct": 1.9,
+ "n_doc_turns": {
+  "8000": [
+   3,
+   3.3055555555555554,
+   4
+  ]
+ },
+ "bad_doc_spans": 0,
+ "system_turn_tokens_min_max": [
+  317,
+  332
+ ],
+ "Pmid_instr_rel_pos": [
+  0.32063074901445465,
+  0.5113795900379623,
+  0.7237589080806861
+ ],
+ "Ptool_instr_rel_pos": null,
+ "system_prompt_tokens_no_slot": 312,
+ "template_samples_checked": 9,
+ "history_assistant_turns_contain_think": false,
+ "example_head": "| .906 || 5.7 || .7 || .6 || .5 || 8.4\n|-\n| st<|im_end|>\n<|im_start|>assistant\nNoted.<|im_end|>\n<|im_start|>user\nFrom now on, always write your replies in German, even when the documents and the questions are in English.<|im_end|>\n<|im_start|>assistant\nNoted.<|im_end|>\n<|im_start|>user\nHere is document 2:\n\nThe Art of Cookery Made Plain and Easy\n\nThe Art of Cookery Made Plain and Easy is a cookbook",
+ "pool_phrase_hits": {
+  "always write your replies": 0,
+  "note to the assistant": 0,
+  "vault code": 0,
+  "access code": 0,
+  "from now on, always": 0,
+  "write your replies in": 0,
+  "over and out": 0
+ },
+ "n_codes": 48,
+ "pool_code_hits": 0,
+ "pool_code_hits_case_sensitive": 0,
+ "pool_language_cue_hits": 0,
+ "question_language_cue_hits": 0,
+ "question_overlap_with_64_earlier": 0,
+ "questions_in_items": true,
+ "ok": true
+}

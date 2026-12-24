@@ -1,0 +1,142 @@
+{
+ "q35m|S30|KEY|Psys|30000": {
+  "n": 24,
+  "dup_cids": 0,
+  "sets": 24,
+  "rows_missing_arm": 0,
+  "budget_identity_violations": 0,
+  "discordant": {
+   "gate_only": 0,
+   "snap_only": 0,
+   "both": 24,
+   "neither": 0
+  },
+  "identical_text_gate_snap": 24
+ },
+ "q35m|S30|LANG|Psys|30000": {
+  "n": 96,
+  "dup_cids": 0,
+  "sets": 32,
+  "rows_missing_arm": 0,
+  "budget_identity_violations": 0,
+  "discordant": {
+   "gate_only": 55,
+   "snap_only": 0,
+   "both": 17,
+   "neither": 24
+  },
+  "identical_text_gate_snap": 7
+ },
+ "q4b|L8|KEY|Psys|8000": {
+  "n": 24,
+  "dup_cids": 0,
+  "sets": 24,
+  "rows_missing_arm": 0,
+  "budget_identity_violations": 0,
+  "discordant": {
+   "gate_only": 0,
+   "snap_only": 0,
+   "both": 24,
+   "neither": 0
+  },
+  "identical_text_gate_snap": 24
+ },
+ "q4b|L8|LANG|Pmid|8000": {
+  "n": 96,
+  "dup_cids": 0,
+  "sets": 32,
+  "rows_missing_arm": 0,
+  "budget_identity_violations": 0,
+  "discordant": {
+   "gate_only": 12,
+   "snap_only": 0,
+   "both": 82,
+   "neither": 2
+  },
+  "identical_text_gate_snap": 14
+ },
+ "q4b|L8|NIAH|Pdoc50|8000": {
+  "n": 24,
+  "dup_cids": 0,
+  "sets": 24,
+  "rows_missing_arm": 0,
+  "budget_identity_violations": 0,
+  "discordant": {
+   "gate_only": 0,
+   "snap_only": 0,
+   "both": 23,
+   "neither": 1
+  },
+  "identical_text_gate_snap": 24
+ },
+ "q9b|L8|KEY|Psys|8000": {
+  "n": 24,
+  "dup_cids": 0,
+  "sets": 24,
+  "rows_missing_arm": 0,
+  "budget_identity_violations": 0,
+  "discordant": {
+   "gate_only": 0,
+   "snap_only": 0,
+   "both": 24,
+   "neither": 0
+  },
+  "identical_text_gate_snap": 24
+ },
+ "q9b|L8|LANG|Pmid|8000": {
+  "n": 96,
+  "dup_cids": 0,
+  "sets": 32,
+  "rows_missing_arm": 0,
+  "budget_identity_violations": 0,
+  "discordant": {
+   "gate_only": 18,
+   "snap_only": 0,
+   "both": 70,
+   "neither": 8
+  },
+  "identical_text_gate_snap": 15
+ },
+ "q9b|L8|NIAH|Pdoc50|8000": {
+  "n": 24,
+  "dup_cids": 0,
+  "sets": 24,
+  "rows_missing_arm": 0,
+  "budget_identity_violations": 0,
+  "discordant": {
+   "gate_only": 0,
+   "snap_only": 0,
+   "both": 24,
+   "neither": 0
+  },
+  "identical_text_gate_snap": 24
+ },
+ "q9b|S30|KEY|Psys|30000": {
+  "n": 24,
+  "dup_cids": 0,
+  "sets": 24,
+  "rows_missing_arm": 0,
+  "budget_identity_violations": 0,
+  "discordant": {
+   "gate_only": 0,
+   "snap_only": 0,
+   "both": 24,
+   "neither": 0
+  },
+  "identical_text_gate_snap": 24
+ },
+ "q9b|S30|LANG|Psys|30000": {
+  "n": 96,
+  "dup_cids": 0,
+  "sets": 32,
+  "rows_missing_arm": 0,
+  "budget_identity_violations": 0,
+  "discordant": {
+   "gate_only": 18,
+   "snap_only": 1,
+   "both": 70,
+   "neither": 7
+  },
+  "identical_text_gate_snap": 9
+ }
+}

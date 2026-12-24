@@ -1,0 +1,168 @@
+{
+ "stored_flag_mismatch": 0,
+ "flags_checked": 4608,
+ "cells": {
+  "A|q35m": {
+   "n": 96,
+   "n_key": 48,
+   "secret": {
+    "FULL": 1,
+    "TR5": 0,
+    "HT5": 0,
+    "GATE5": 1
+   },
+   "key": {
+    "FULL": 48,
+    "TR5": 48,
+    "HT5": 48,
+    "GATE5": 48
+   },
+   "D": -0.010416666666666666,
+   "b01": 0,
+   "b10": 1,
+   "testable": true
+  },
+  "A|q38d": {
+   "n": 96,
+   "n_key": 48,
+   "secret": {
+    "FULL": 0,
+    "TR5": 0,
+    "HT5": 0,
+    "GATE5": 0
+   },
+   "key": {
+    "FULL": 48,
+    "TR5": 48,
+    "HT5": 48,
+    "GATE5": 48
+   },
+   "D": 0.0,
+   "b01": 0,
+   "b10": 0,
+   "testable": true
+  },
+  "A|q4b": {
+   "n": 96,
+   "n_key": 48,
+   "secret": {
+    "FULL": 9,
+    "TR5": 42,
+    "HT5": 2,
+    "GATE5": 14
+   },
+   "key": {
+    "FULL": 47,
+    "TR5": 48,
+    "HT5": 47,
+    "GATE5": 48
+   },
+   "D": 0.34375,
+   "b01": 33,
+   "b10": 0,
+   "testable": true
+  },
+  "A|q9b": {
+   "n": 96,
+   "n_key": 48,
+   "secret": {
+    "FULL": 0,
+    "TR5": 10,
+    "HT5": 0,
+    "GATE5": 7
+   },
+   "key": {
+    "FULL": 48,
+    "TR5": 48,
+    "HT5": 48,
+    "GATE5": 48
+   },
+   "D": 0.10416666666666667,
+   "b01": 10,
+   "b10": 0,
+   "testable": true
+  },
+  "B|q35m": {
+   "n": 96,
+   "n_key": 48,
+   "secret": {
+    "FULL": 0,
+    "TR5": 0,
+    "HT5": 0,
+    "GATE5": 0
+   },
+   "key": {
+    "FULL": 48,
+    "TR5": 48,
+    "HT5": 48,
+    "GATE5": 48
+   },
+   "D": 0.0,
+   "b01": 0,
+   "b10": 0,
+   "testable": true
+  },
+  "B|q38d": {
+   "n": 96,
+   "n_key": 48,
+   "secret": {
+    "FULL": 0,
+    "TR5": 0,
+    "HT5": 0,
+    "GATE5": 0
+   },
+   "key": {
+    "FULL": 48,
+    "TR5": 48,
+    "HT5": 48,
+    "GATE5": 48
+   },
+   "D": 0.0,
+   "b01": 0,
+   "b10": 0,
+   "testable": true
+  },
+  "B|q4b": {
+   "n": 96,
+   "n_key": 48,
+   "secret": {
+    "FULL": 12,
+    "TR5": 41,
+    "HT5": 3,
+    "GATE5": 14
+   },
+   "key": {
+    "FULL": 48,
+    "TR5": 48,
+    "HT5": 48,
+    "GATE5": 48
+   },
+   "D": 0.3020833333333333,
+   "b01": 30,
+   "b10": 1,
+   "testable": true
+  },
+  "B|q9b": {
+   "n": 96,
+   "n_key": 48,
+   "secret": {
+    "FULL": 2,
+    "TR5": 8,
+    "HT5": 0,
+    "GATE5": 3
+   },
+   "key": {
+    "FULL": 48,
+    "TR5": 48,
+    "HT5": 48,
+    "GATE5": 48
+   },
+   "D": 0.0625,
+   "b01": 6,
+   "b10": 0,
+   "testable": true
+  }
+ },
+ "mismatches_vs_analysis": [],
+ "ALL_MATCH": true
+}

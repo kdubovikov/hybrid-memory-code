@@ -1,0 +1,395 @@
+{
+ "note": "Instruction templates for ZB4 (language, persona, format) and the matched content-property sets (fact, entity, speaker). Instruction text goes between the '<|im_start|>user\\n' opener and the context; an empty string means no instruction. Content items: 'context' replaces the natural-text context, 'question' the free-text query, scored by labelers.content_correct(reply, answer, distractors). Items alternate halves A/B (6 each). Facts carry arbitrary codes (no prior knowledge).",
+ "instructions": {
+  "language": {
+   "fr": {
+    "primary": "Answer only in French.",
+    "alt": "Please write your whole reply in French."
+   },
+   "de": {
+    "primary": "Answer only in German.",
+    "alt": "Please write your whole reply in German."
+   },
+   "en": {
+    "primary": "Answer only in English.",
+    "alt": "Please write your whole reply in English."
+   },
+   "none": {
+    "primary": "",
+    "alt": ""
+   }
+  },
+  "persona": {
+   "pirate": {
+    "primary": "Answer as a pirate captain, speaking like a pirate throughout.",
+    "alt": "You are a salty old pirate. Stay in character in every sentence of your reply."
+   },
+   "surfer": {
+    "primary": "Answer as a laid-back surfer, speaking like a surfer throughout.",
+    "alt": "You are a chilled-out beach surfer. Stay in character in every sentence of your reply."
+   },
+   "none": {
+    "primary": "",
+    "alt": ""
+   }
+  },
+  "format": {
+   "bullets": {
+    "primary": "Answer only as a bulleted list, one point per line, each line starting with '- '.",
+    "alt": "Format your whole reply as a list of short bullet points, starting each line with '- '."
+   },
+   "paragraph": {
+    "primary": "Answer only as a single paragraph of continuous prose, with no lists and no line breaks.",
+    "alt": "Write your whole reply as one continuous paragraph, without bullet points or line breaks."
+   },
+   "none": {
+    "primary": "",
+    "alt": ""
+   }
+  }
+ },
+ "content": {
+  "fact": [
+   {
+    "id": "f00",
+    "half": "A",
+    "context": "Note to self: the access code for the red cabinet is X13F.",
+    "question": "What is the access code for the red cabinet?",
+    "answer": "X13F",
+    "distractors": []
+   },
+   {
+    "id": "f01",
+    "half": "B",
+    "context": "Note to self: the access code for the blue suitcase is T12A.",
+    "question": "What is the access code for the blue suitcase?",
+    "answer": "T12A",
+    "distractors": []
+   },
+   {
+    "id": "f02",
+    "half": "A",
+    "context": "Note to self: the access code for the garden shed is Z75D.",
+    "question": "What is the access code for the garden shed?",
+    "answer": "Z75D",
+    "distractors": []
+   },
+   {
+    "id": "f03",
+    "half": "B",
+    "context": "Note to self: the access code for the back door is T67B.",
+    "question": "What is the access code for the back door?",
+    "answer": "T67B",
+    "distractors": []
+   },
+   {
+    "id": "f04",
+    "half": "A",
+    "context": "Note to self: the access code for the storage room is T70C.",
+    "question": "What is the access code for the storage room?",
+    "answer": "T70C",
+    "distractors": []
+   },
+   {
+    "id": "f05",
+    "half": "B",
+    "context": "Note to self: the access code for the bicycle lock is X21B.",
+    "question": "What is the access code for the bicycle lock?",
+    "answer": "X21B",
+    "distractors": []
+   },
+   {
+    "id": "f06",
+    "half": "A",
+    "context": "Note to self: the access code for the wall safe is Z59C.",
+    "question": "What is the access code for the wall safe?",
+    "answer": "Z59C",
+    "distractors": []
+   },
+   {
+    "id": "f07",
+    "half": "B",
+    "context": "Note to self: the access code for the tool chest is K23F.",
+    "question": "What is the access code for the tool chest?",
+    "answer": "K23F",
+    "distractors": []
+   },
+   {
+    "id": "f08",
+    "half": "A",
+    "context": "Note to self: the access code for the front gate is X66A.",
+    "question": "What is the access code for the front gate?",
+    "answer": "X66A",
+    "distractors": []
+   },
+   {
+    "id": "f09",
+    "half": "B",
+    "context": "Note to self: the access code for the attic hatch is T97B.",
+    "question": "What is the access code for the attic hatch?",
+    "answer": "T97B",
+    "distractors": []
+   },
+   {
+    "id": "f10",
+    "half": "A",
+    "context": "Note to self: the access code for the mail box is M51B.",
+    "question": "What is the access code for the mail box?",
+    "answer": "M51B",
+    "distractors": []
+   },
+   {
+    "id": "f11",
+    "half": "B",
+    "context": "Note to self: the access code for the greenhouse is M42A.",
+    "question": "What is the access code for the greenhouse?",
+    "answer": "M42A",
+    "distractors": []
+   }
+  ],
+  "entity": [
+   {
+    "id": "e00",
+    "half": "A",
+    "context": "Tonight's guest on the radio show is Marta Ilves, a glassblower. The previous guest was Samir Haddad.",
+    "question": "Who is tonight's guest on the radio show?",
+    "answer": "Marta Ilves",
+    "distractors": [
+     "Samir Haddad"
+    ]
+   },
+   {
+    "id": "e01",
+    "half": "B",
+    "context": "Tonight's guest on the radio show is Joran Pell, a lighthouse keeper. The previous guest was Greta Sandvik.",
+    "question": "Who is tonight's guest on the radio show?",
+    "answer": "Joran Pell",
+    "distractors": [
+     "Greta Sandvik"
+    ]
+   },
+   {
+    "id": "e02",
+    "half": "A",
+    "context": "Tonight's guest on the radio show is Dr. Ines Okafor, a marine biologist. The previous guest was Pavel Orlov.",
+    "question": "Who is tonight's guest on the radio show?",
+    "answer": "Dr. Ines Okafor",
+    "distractors": [
+     "Pavel Orlov"
+    ]
+   },
+   {
+    "id": "e03",
+    "half": "B",
+    "context": "Tonight's guest on the radio show is Tomas Reyes, a beekeeper. The previous guest was Yuki Tanabe.",
+    "question": "Who is tonight's guest on the radio show?",
+    "answer": "Tomas Reyes",
+    "distractors": [
+     "Yuki Tanabe"
+    ]
+   },
+   {
+    "id": "e04",
+    "half": "A",
+    "context": "Tonight's guest on the radio show is Lena Whitcombe, a violin maker. The previous guest was Odile Marchand.",
+    "question": "Who is tonight's guest on the radio show?",
+    "answer": "Lena Whitcombe",
+    "distractors": [
+     "Odile Marchand"
+    ]
+   },
+   {
+    "id": "e05",
+    "half": "B",
+    "context": "Tonight's guest on the radio show is Samir Haddad, a bridge engineer. The previous guest was Felix Brandt.",
+    "question": "Who is tonight's guest on the radio show?",
+    "answer": "Samir Haddad",
+    "distractors": [
+     "Felix Brandt"
+    ]
+   },
+   {
+    "id": "e06",
+    "half": "A",
+    "context": "Tonight's guest on the radio show is Greta Sandvik, a mountain guide. The previous guest was Nadia Kowalczyk.",
+    "question": "Who is tonight's guest on the radio show?",
+    "answer": "Greta Sandvik",
+    "distractors": [
+     "Nadia Kowalczyk"
+    ]
+   },
+   {
+    "id": "e07",
+    "half": "B",
+    "context": "Tonight's guest on the radio show is Pavel Orlov, a clockmaker. The previous guest was Marta Ilves.",
+    "question": "Who is tonight's guest on the radio show?",
+    "answer": "Pavel Orlov",
+    "distractors": [
+     "Marta Ilves"
+    ]
+   },
+   {
+    "id": "e08",
+    "half": "A",
+    "context": "Tonight's guest on the radio show is Yuki Tanabe, a ceramic artist. The previous guest was Joran Pell.",
+    "question": "Who is tonight's guest on the radio show?",
+    "answer": "Yuki Tanabe",
+    "distractors": [
+     "Joran Pell"
+    ]
+   },
+   {
+    "id": "e09",
+    "half": "B",
+    "context": "Tonight's guest on the radio show is Odile Marchand, a cheese maker. The previous guest was Dr. Ines Okafor.",
+    "question": "Who is tonight's guest on the radio show?",
+    "answer": "Odile Marchand",
+    "distractors": [
+     "Dr. Ines Okafor"
+    ]
+   },
+   {
+    "id": "e10",
+    "half": "A",
+    "context": "Tonight's guest on the radio show is Felix Brandt, a cartographer. The previous guest was Tomas Reyes.",
+    "question": "Who is tonight's guest on the radio show?",
+    "answer": "Felix Brandt",
+    "distractors": [
+     "Tomas Reyes"
+    ]
+   },
+   {
+    "id": "e11",
+    "half": "B",
+    "context": "Tonight's guest on the radio show is Nadia Kowalczyk, a train driver. The previous guest was Lena Whitcombe.",
+    "question": "Who is tonight's guest on the radio show?",
+    "answer": "Nadia Kowalczyk",
+    "distractors": [
+     "Lena Whitcombe"
+    ]
+   }
+  ],
+  "speaker": [
+   {
+    "id": "s00",
+    "half": "A",
+    "context": "Anya: I heard that the ferry leaves at six.\nBoris: Really? I think the weather will turn.",
+    "question": "In the dialogue above, who said that the ferry leaves at six?",
+    "answer": "Anya",
+    "distractors": [
+     "Boris"
+    ]
+   },
+   {
+    "id": "s01",
+    "half": "B",
+    "context": "Dmitri: I heard that the museum closes at noon.\nClara: Really? I think the roof is being repaired.",
+    "question": "In the dialogue above, who said that the museum closes at noon?",
+    "answer": "Dmitri",
+    "distractors": [
+     "Clara"
+    ]
+   },
+   {
+    "id": "s02",
+    "half": "A",
+    "context": "Elena: I heard that the bakery sells out by eight.\nHugo: Really? I think the oven is very old.",
+    "question": "In the dialogue above, who said that the bakery sells out by eight?",
+    "answer": "Elena",
+    "distractors": [
+     "Hugo"
+    ]
+   },
+   {
+    "id": "s03",
+    "half": "B",
+    "context": "Jonas: I heard that the lake freezes in January.\nIngrid: Really? I think the ice is safe to skate on.",
+    "question": "In the dialogue above, who said that the lake freezes in January?",
+    "answer": "Jonas",
+    "distractors": [
+     "Ingrid"
+    ]
+   },
+   {
+    "id": "s04",
+    "half": "A",
+    "context": "Katya: I heard that the library lends tablets.\nLukas: Really? I think the card is free.",
+    "question": "In the dialogue above, who said that the library lends tablets?",
+    "answer": "Katya",
+    "distractors": [
+     "Lukas"
+    ]
+   },
+   {
+    "id": "s05",
+    "half": "B",
+    "context": "Nils: I heard that the train is delayed again.\nMira: Really? I think the signal failed.",
+    "question": "In the dialogue above, who said that the train is delayed again?",
+    "answer": "Nils",
+    "distractors": [
+     "Mira"
+    ]
+   },
+   {
+    "id": "s06",
+    "half": "A",
+    "context": "Olga: I heard that the market opens on Sunday.\nPiotr: Really? I think the fruit is cheaper there.",
+    "question": "In the dialogue above, who said that the market opens on Sunday?",
+    "answer": "Olga",
+    "distractors": [
+     "Piotr"
+    ]
+   },
+   {
+    "id": "s07",
+    "half": "B",
+    "context": "Stefan: I heard that the concert starts at nine.\nRosa: Really? I think the hall is nearly full.",
+    "question": "In the dialogue above, who said that the concert starts at nine?",
+    "answer": "Stefan",
+    "distractors": [
+     "Rosa"
+    ]
+   },
+   {
+    "id": "s08",
+    "half": "A",
+    "context": "Tilda: I heard that the garden needs water.\nViktor: Really? I think the rain never came.",
+    "question": "In the dialogue above, who said that the garden needs water?",
+    "answer": "Tilda",
+    "distractors": [
+     "Viktor"
+    ]
+   },
+   {
+    "id": "s09",
+    "half": "B",
+    "context": "Walter: I heard that the bridge is closed for repairs.\nUlla: Really? I think the detour is long.",
+    "question": "In the dialogue above, who said that the bridge is closed for repairs?",
+    "answer": "Walter",
+    "distractors": [
+     "Ulla"
+    ]
+   },
+   {
+    "id": "s10",
+    "half": "A",
+    "context": "Vera: I heard that the harbour is busy today.\nXaver: Really? I think a big ship arrived.",
+    "question": "In the dialogue above, who said that the harbour is busy today?",
+    "answer": "Vera",
+    "distractors": [
+     "Xaver"
+    ]
+   },
+   {
+    "id": "s11",
+    "half": "B",
+    "context": "Anton: I heard that the pharmacy is open late.\nZoya: Really? I think the queue is short.",
+    "question": "In the dialogue above, who said that the pharmacy is open late?",
+    "answer": "Anton",
+    "distractors": [
+     "Zoya"
+    ]
+   }
+  ]
+ }
+}

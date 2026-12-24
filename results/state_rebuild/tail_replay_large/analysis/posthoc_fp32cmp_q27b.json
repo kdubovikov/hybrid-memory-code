@@ -1,0 +1,64 @@
+{
+ "LANG": {
+  "n": 96,
+  "arms": {
+   "FULL": {
+    "bf16": 1.0,
+    "fp32": 1.0,
+    "label_agreement": 1.0,
+    "text_identical": 0.6666666666666666
+   },
+   "ZERO": {
+    "bf16": 0.0625,
+    "fp32": 0.0625,
+    "label_agreement": 1.0,
+    "text_identical": 0.6458333333333334
+   },
+   "TR5": {
+    "bf16": 1.0,
+    "fp32": 1.0,
+    "label_agreement": 1.0,
+    "text_identical": 0.53125
+   },
+   "HT5": {
+    "bf16": 1.0,
+    "fp32": 1.0,
+    "label_agreement": 1.0,
+    "text_identical": 0.5625
+   }
+  },
+  "R_TR5_bf16": 1.0,
+  "R_TR5_fp32": 1.0
+ },
+ "KEY": {
+  "n": 24,
+  "arms": {
+   "FULL": {
+    "bf16": 1.0,
+    "fp32": 1.0,
+    "label_agreement": 1.0,
+    "text_identical": 1.0
+   },
+   "ZERO": {
+    "bf16": 1.0,
+    "fp32": 1.0,
+    "label_agreement": 1.0,
+    "text_identical": 1.0
+   },
+   "TR5": {
+    "bf16": 1.0,
+    "fp32": 1.0,
+    "label_agreement": 1.0,
+    "text_identical": 1.0
+   },
+   "HT5": {
+    "bf16": 1.0,
+    "fp32": 1.0,
+    "label_agreement": 1.0,
+    "text_identical": 1.0
+   }
+  },
+  "R_TR5_bf16": 1.0,
+  "R_TR5_fp32": 1.0
+ }
+}

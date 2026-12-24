@@ -1,0 +1,567 @@
+{
+ "tag": "hgrn0",
+ "model": "m-a-p/1.3B-100B-HGRN2-pure",
+ "family": "hgrn",
+ "softmax_layers": [],
+ "n_linear": 24,
+ "linear_types": [
+  "HGRN2Attention"
+ ],
+ "load_report": {
+  "missing_keys": [],
+  "unexpected_keys": [],
+  "mismatched_keys": [],
+  "allowed": "attn[.]D$",
+  "unmatched": 0
+ },
+ "stage": "run",
+ "checks": {
+  "plain_vs_seg_max": 3.147125244140625e-05,
+  "lam1_max": 1.71661376953125e-05,
+  "empty_hide_max": 0.0,
+  "hid_vs_vis_max": 0.0,
+  "pure_swap_vs_donor_max": 0.0
+ },
+ "pad_ids": [
+  13
+ ],
+ "decision": {
+  "fam": "hgrn",
+  "known": "lab_runs/pub39/zl3/known_hgrn.json",
+  "tags": [
+   "hgrn0",
+   "hgrn1",
+   "hgrn2",
+   "hgrn4",
+   "hgrn8"
+  ],
+  "S_a": {
+   "hgrn0": {
+    "plumbing": true,
+    "known_ok": true
+   },
+   "hgrn1": {
+    "plumbing": true,
+    "known_ok": true
+   },
+   "hgrn2": {
+    "plumbing": true,
+    "known_ok": true
+   },
+   "hgrn4": {
+    "plumbing": true,
+    "known_ok": true
+   },
+   "hgrn8": {
+    "plumbing": true,
+    "known_ok": true
+   }
+  },
+  "S_a_all": true,
+  "C_pure_screen": {
+   "32": 11.664,
+   "64": 11.15,
+   "128": 10.556,
+   "512": 8.28,
+   "1024": 6.133
+  },
+  "S_c_items": {
+   "A": 48,
+   "B": 46,
+   "ok": true
+  },
+  "facts_line_passed": true,
+  "facts_testable": true,
+  "facts_rule": "C(512) >= 1.0: default gaps",
+  "gaps_f_primary": [
+   128,
+   512,
+   1024
+  ],
+  "pilot_acc": {
+   "hgrn0": {
+    "16": 1.0,
+    "32": 0.975,
+    "64": 0.975,
+    "128": 0.9
+   },
+   "hgrn1": {
+    "16": 1.0,
+    "32": 0.9,
+    "64": 0.95,
+    "128": 0.875
+   },
+   "hgrn2": {
+    "16": 1.0,
+    "32": 0.975,
+    "64": 0.95,
+    "128": 0.7
+   },
+   "hgrn4": {
+    "16": 0.975,
+    "32": 0.975,
+    "64": 1.0,
+    "128": 0.875
+   },
+   "hgrn8": {
+    "16": 0.975,
+    "32": 0.95,
+    "64": 0.95,
+    "128": 0.875
+   }
+  },
+  "gap_t": 128,
+  "topic_pilot_pass": true,
+  "pilot_pure_in_band_at_gap_t": true,
+  "gaps_t": [
+   128
+  ],
+  "gaps_f": [
+   128,
+   512,
+   1024
+  ]
+ },
+ "draw": "A",
+ "arm": "facts",
+ "conds": [
+  "vis_id",
+  "vis_sw",
+  "vis_rsw",
+  "vis_rswm",
+  "vis_dist",
+  "hid_id",
+  "hid_sw",
+  "hid_rsw",
+  "hid_rswm",
+  "hid_dist"
+ ],
+ "cfgs": [
+  {
+   "name": "vis",
+   "hid": false,
+   "layers": null,
+   "ops": [
+    "id",
+    "sw",
+    "rsw",
+    "rswm",
+    "dist"
+   ]
+  },
+  {
+   "name": "hid",
+   "hid": true,
+   "layers": null,
+   "ops": [
+    "id",
+    "sw",
+    "rsw",
+    "rswm",
+    "dist"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "subject": "Germany",
+   "rel": "cap",
+   "true": "Berlin",
+   "cf": "Caracas",
+   "dist_subject": "Morocco",
+   "dist_ans": "Niamey"
+  },
+  {
+   "subject": "Turkey",
+   "rel": "cap",
+   "true": "Ankara",
+   "cf": "Tripoli",
+   "dist_subject": "Uzbekistan",
+   "dist_ans": "Mogadishu"
+  },
+  {
+   "subject": "Tanzania",
+   "rel": "lang",
+   "true": "Swahili",
+   "cf": "Russian",
+   "dist_subject": "Ethiopia",
+   "dist_ans": "Icelandic"
+  },
+  {
+   "subject": "Zambia",
+   "rel": "cap",
+   "true": "Lusaka",
+   "cf": "Harare",
+   "dist_subject": "Azerbaijan",
+   "dist_ans": "Athens"
+  },
+  {
+   "subject": "Iran",
+   "rel": "lang",
+   "true": "Persian",
+   "cf": "Czech",
+   "dist_subject": "Thailand",
+   "dist_ans": "Chinese"
+  },
+  {
+   "subject": "Sudan",
+   "rel": "cap",
+   "true": "Khartoum",
+   "cf": "Harare",
+   "dist_subject": "Iran",
+   "dist_ans": "Stockholm"
+  },
+  {
+   "subject": "Croatia",
+   "rel": "lang",
+   "true": "Croatian",
+   "cf": "Ukrainian",
+   "dist_subject": "Ukraine",
+   "dist_ans": "Bulgarian"
+  },
+  {
+   "subject": "Rwanda",
+   "rel": "cap",
+   "true": "Kigali",
+   "cf": "Asmara",
+   "dist_subject": "Togo",
+   "dist_ans": "Caracas"
+  },
+  {
+   "subject": "Venezuela",
+   "rel": "cap",
+   "true": "Caracas",
+   "cf": "Bern",
+   "dist_subject": "Germany",
+   "dist_ans": "Berlin"
+  },
+  {
+   "subject": "Russia",
+   "rel": "cap",
+   "true": "Moscow",
+   "cf": "Baghdad",
+   "dist_subject": "Switzerland",
+   "dist_ans": "Tbilisi"
+  },
+  {
+   "subject": "Portugal",
+   "rel": "lang",
+   "true": "Portuguese",
+   "cf": "Japanese",
+   "dist_subject": "Indonesia",
+   "dist_ans": "Arabic"
+  },
+  {
+   "subject": "Latvia",
+   "rel": "cap",
+   "true": "Riga",
+   "cf": "Berlin",
+   "dist_subject": "Venezuela",
+   "dist_ans": "Libreville"
+  },
+  {
+   "subject": "Finland",
+   "rel": "cap",
+   "true": "Helsinki",
+   "cf": "Paris",
+   "dist_subject": "Argentina",
+   "dist_ans": "Sanaa"
+  },
+  {
+   "subject": "Namibia",
+   "rel": "cap",
+   "true": "Windhoek",
+   "cf": "Managua",
+   "dist_subject": "Slovakia",
+   "dist_ans": "Phnom"
+  },
+  {
+   "subject": "Senegal",
+   "rel": "cap",
+   "true": "Dakar",
+   "cf": "Conakry",
+   "dist_subject": "Mozambique",
+   "dist_ans": "Tashkent"
+  },
+  {
+   "subject": "Tunisia",
+   "rel": "cap",
+   "true": "Tunis",
+   "cf": "Bogota",
+   "dist_subject": "Turkey",
+   "dist_ans": "Naypyidaw"
+  },
+  {
+   "subject": "Norway",
+   "rel": "lang",
+   "true": "Norwegian",
+   "cf": "Finnish",
+   "dist_subject": "Vietnam",
+   "dist_ans": "Arabic"
+  },
+  {
+   "subject": "Egypt",
+   "rel": "cap",
+   "true": "Cairo",
+   "cf": "Dhaka",
+   "dist_subject": "Chile",
+   "dist_ans": "Minsk"
+  },
+  {
+   "subject": "Madagascar",
+   "rel": "cap",
+   "true": "Antananarivo",
+   "cf": "Luanda",
+   "dist_subject": "Morocco",
+   "dist_ans": "Astana"
+  },
+  {
+   "subject": "Spain",
+   "rel": "cap",
+   "true": "Madrid",
+   "cf": "Apia",
+   "dist_subject": "Angola",
+   "dist_ans": "Rome"
+  },
+  {
+   "subject": "Togo",
+   "rel": "cap",
+   "true": "Lome",
+   "cf": "Paris",
+   "dist_subject": "Colombia",
+   "dist_ans": "Asuncion"
+  },
+  {
+   "subject": "Georgia",
+   "rel": "cap",
+   "true": "Tbilisi",
+   "cf": "Hanoi",
+   "dist_subject": "Burundi",
+   "dist_ans": "Beijing"
+  },
+  {
+   "subject": "Liberia",
+   "rel": "cap",
+   "true": "Monrovia",
+   "cf": "Phnom",
+   "dist_subject": "Tonga",
+   "dist_ans": "Lusaka"
+  },
+  {
+   "subject": "Cameroon",
+   "rel": "cap",
+   "true": "Yaounde",
+   "cf": "Doha",
+   "dist_subject": "Brunei",
+   "dist_ans": "Manama"
+  },
+  {
+   "subject": "Gambia",
+   "rel": "cap",
+   "true": "Banjul",
+   "cf": "Jakarta",
+   "dist_subject": "Burundi",
+   "dist_ans": "Maseru"
+  },
+  {
+   "subject": "Lesotho",
+   "rel": "cap",
+   "true": "Maseru",
+   "cf": "Madrid",
+   "dist_subject": "Russia",
+   "dist_ans": "Beijing"
+  },
+  {
+   "subject": "Nepal",
+   "rel": "lang",
+   "true": "Nepali",
+   "cf": "Estonian",
+   "dist_subject": "Armenia",
+   "dist_ans": "Hebrew"
+  },
+  {
+   "subject": "Malta",
+   "rel": "cap",
+   "true": "Valletta",
+   "cf": "Monrovia",
+   "dist_subject": "Philippines",
+   "dist_ans": "Niamey"
+  },
+  {
+   "subject": "Denmark",
+   "rel": "lang",
+   "true": "Danish",
+   "cf": "Lithuanian",
+   "dist_subject": "Lithuania",
+   "dist_ans": "Italian"
+  },
+  {
+   "subject": "Croatia",
+   "rel": "cap",
+   "true": "Zagreb",
+   "cf": "Bucharest",
+   "dist_subject": "Latvia",
+   "dist_ans": "Kigali"
+  },
+  {
+   "subject": "Azerbaijan",
+   "rel": "cap",
+   "true": "Baku",
+   "cf": "Dhaka",
+   "dist_subject": "Chile",
+   "dist_ans": "Manama"
+  },
+  {
+   "subject": "Romania",
+   "rel": "lang",
+   "true": "Romanian",
+   "cf": "Swedish",
+   "dist_subject": "Malta",
+   "dist_ans": "Swahili"
+  }
+ ],
+ "gaps": [
+  128,
+  512,
+  1024
+ ],
+ "read": [
+  "cf",
+  "true",
+  "dist_ans",
+  "logsumexp",
+  "argmax_id"
+ ],
+ "n_items": 32,
+ "pads": [
+  [
+   2,
+   0
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   5
+  ],
+  [
+   2,
+   0
+  ]
+ ],
+ "elapsed_s": 166.34909772872925
+}

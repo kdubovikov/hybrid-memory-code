@@ -1,0 +1,99 @@
+{
+ "fam": "gla",
+ "known": "lab_runs/pub39/zl3/known_gla.json",
+ "tags": [
+  "gla0",
+  "gla1",
+  "gla2",
+  "gla4",
+  "gla8"
+ ],
+ "S_a": {
+  "gla0": {
+   "plumbing": true,
+   "known_ok": true
+  },
+  "gla1": {
+   "plumbing": true,
+   "known_ok": true
+  },
+  "gla2": {
+   "plumbing": true,
+   "known_ok": true
+  },
+  "gla4": {
+   "plumbing": true,
+   "known_ok": true
+  },
+  "gla8": {
+   "plumbing": true,
+   "known_ok": true
+  }
+ },
+ "S_a_all": true,
+ "C_pure_screen": {
+  "32": 12.825,
+  "64": 11.335,
+  "128": 9.622,
+  "512": 8.093,
+  "1024": 4.536
+ },
+ "S_c_items": {
+  "A": 40,
+  "B": 41,
+  "ok": true
+ },
+ "facts_line_passed": true,
+ "facts_testable": true,
+ "facts_rule": "C(512) >= 1.0: default gaps",
+ "gaps_f_primary": [
+  128,
+  512,
+  1024
+ ],
+ "pilot_acc": {
+  "gla0": {
+   "16": 0.975,
+   "32": 0.975,
+   "64": 0.925,
+   "128": 0.875
+  },
+  "gla1": {
+   "16": 1.0,
+   "32": 0.975,
+   "64": 0.95,
+   "128": 0.875
+  },
+  "gla2": {
+   "16": 1.0,
+   "32": 0.975,
+   "64": 0.975,
+   "128": 0.75
+  },
+  "gla4": {
+   "16": 1.0,
+   "32": 1.0,
+   "64": 0.925,
+   "128": 0.55
+  },
+  "gla8": {
+   "16": 1.0,
+   "32": 1.0,
+   "64": 0.975,
+   "128": 0.925
+  }
+ },
+ "gap_t": 64,
+ "topic_pilot_pass": true,
+ "pilot_pure_in_band_at_gap_t": false,
+ "gaps_t": [
+  64,
+  128
+ ],
+ "gaps_f": [
+  64,
+  128,
+  512,
+  1024
+ ]
+}

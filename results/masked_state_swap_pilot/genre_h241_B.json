@@ -1,0 +1,1305 @@
+{
+ "tag": "h241",
+ "model": "m-a-p/1.3B-100B-GatedDeltaNet-hybrid-24-1",
+ "softmax_layers": [
+  23
+ ],
+ "n_linear": 23,
+ "conv_backend": "triton",
+ "stage": "genre",
+ "draw": "B",
+ "checks": {
+  "plain_vs_seg_max": 2.193450927734375e-05,
+  "lam1_max": 1.430511474609375e-05,
+  "hid_vs_vis_max": 6.91543436050415,
+  "empty_hide_max": 0.0
+ },
+ "n_slow": 55,
+ "rho_slow_mean": 0.6466249823570251,
+ "rho_all_mean": 0.2072790414094925,
+ "conds": [
+  "vis_id",
+  "vis_sw",
+  "vis_rsw",
+  "vis_rswm",
+  "vis_d2",
+  "vis_rd2",
+  "vis_rd2m",
+  "vis_dist",
+  "hid_id",
+  "hid_sw",
+  "hid_rsw",
+  "hid_rswm",
+  "hid_d2",
+  "hid_rd2",
+  "hid_rd2m",
+  "hid_dist"
+ ],
+ "items": [
+  {
+   "subject": "Greece",
+   "rel": "cap",
+   "true": "Athens",
+   "cf": "Tashkent",
+   "dist_subject": "Ireland",
+   "dist_ans": "Bucharest"
+  },
+  {
+   "subject": "Brazil",
+   "rel": "lang",
+   "true": "Portuguese",
+   "cf": "Turkish",
+   "dist_subject": "Hungary",
+   "dist_ans": "Swedish"
+  },
+  {
+   "subject": "Gabon",
+   "rel": "cap",
+   "true": "Libreville",
+   "cf": "Asmara",
+   "dist_subject": "Kenya",
+   "dist_ans": "Moscow"
+  },
+  {
+   "subject": "Netherlands",
+   "rel": "lang",
+   "true": "Dutch",
+   "cf": "Finnish",
+   "dist_subject": "Albania",
+   "dist_ans": "Ukrainian"
+  },
+  {
+   "subject": "Syria",
+   "rel": "cap",
+   "true": "Damascus",
+   "cf": "Tbilisi",
+   "dist_subject": "Fiji",
+   "dist_ans": "Dublin"
+  },
+  {
+   "subject": "Laos",
+   "rel": "cap",
+   "true": "Vientiane",
+   "cf": "Ljubljana",
+   "dist_subject": "Venezuela",
+   "dist_ans": "Yaounde"
+  },
+  {
+   "subject": "Hungary",
+   "rel": "cap",
+   "true": "Budapest",
+   "cf": "Nairobi",
+   "dist_subject": "Finland",
+   "dist_ans": "Bratislava"
+  },
+  {
+   "subject": "Bhutan",
+   "rel": "cap",
+   "true": "Thimphu",
+   "cf": "Naypyidaw",
+   "dist_subject": "Libya",
+   "dist_ans": "Kyiv"
+  },
+  {
+   "subject": "Bangladesh",
+   "rel": "cap",
+   "true": "Dhaka",
+   "cf": "Manila",
+   "dist_subject": "Angola",
+   "dist_ans": "Beijing"
+  },
+  {
+   "subject": "Canada",
+   "rel": "cap",
+   "true": "Ottawa",
+   "cf": "Windhoek",
+   "dist_subject": "Afghanistan",
+   "dist_ans": "Nouakchott"
+  },
+  {
+   "subject": "Bahrain",
+   "rel": "cap",
+   "true": "Manama",
+   "cf": "Buenos",
+   "dist_subject": "Denmark",
+   "dist_ans": "Dhaka"
+  },
+  {
+   "subject": "Hungary",
+   "rel": "lang",
+   "true": "Hungarian",
+   "cf": "Finnish",
+   "dist_subject": "Czechia",
+   "dist_ans": "Estonian"
+  },
+  {
+   "subject": "Afghanistan",
+   "rel": "cap",
+   "true": "Kabul",
+   "cf": "Bucharest",
+   "dist_subject": "China",
+   "dist_ans": "Manila"
+  },
+  {
+   "subject": "Cuba",
+   "rel": "cap",
+   "true": "Havana",
+   "cf": "Maseru",
+   "dist_subject": "Afghanistan",
+   "dist_ans": "Kabul"
+  },
+  {
+   "subject": "Bulgaria",
+   "rel": "lang",
+   "true": "Bulgarian",
+   "cf": "Portuguese",
+   "dist_subject": "China",
+   "dist_ans": "Lithuanian"
+  },
+  {
+   "subject": "Chile",
+   "rel": "cap",
+   "true": "Santiago",
+   "cf": "Nukualofa",
+   "dist_subject": "Denmark",
+   "dist_ans": "Bucharest"
+  },
+  {
+   "subject": "France",
+   "rel": "lang",
+   "true": "French",
+   "cf": "Finnish",
+   "dist_subject": "Spain",
+   "dist_ans": "Khmer"
+  },
+  {
+   "subject": "Eritrea",
+   "rel": "cap",
+   "true": "Asmara",
+   "cf": "Ljubljana",
+   "dist_subject": "Oman",
+   "dist_ans": "Podgorica"
+  },
+  {
+   "subject": "Germany",
+   "rel": "lang",
+   "true": "German",
+   "cf": "Danish",
+   "dist_subject": "Albania",
+   "dist_ans": "Khmer"
+  },
+  {
+   "subject": "Belgium",
+   "rel": "cap",
+   "true": "Brussels",
+   "cf": "Bujumbura",
+   "dist_subject": "France",
+   "dist_ans": "Yerevan"
+  },
+  {
+   "subject": "Greece",
+   "rel": "lang",
+   "true": "Greek",
+   "cf": "Croatian",
+   "dist_subject": "Ethiopia",
+   "dist_ans": "Indonesian"
+  },
+  {
+   "subject": "Poland",
+   "rel": "cap",
+   "true": "Warsaw",
+   "cf": "Lusaka",
+   "dist_subject": "Cyprus",
+   "dist_ans": "Dakar"
+  },
+  {
+   "subject": "Mauritania",
+   "rel": "cap",
+   "true": "Nouakchott",
+   "cf": "Nukualofa",
+   "dist_subject": "Senegal",
+   "dist_ans": "Tunis"
+  },
+  {
+   "subject": "Japan",
+   "rel": "cap",
+   "true": "Tokyo",
+   "cf": "Bogota",
+   "dist_subject": "India",
+   "dist_ans": "Montevideo"
+  },
+  {
+   "subject": "Paraguay",
+   "rel": "cap",
+   "true": "Asuncion",
+   "cf": "Muscat",
+   "dist_subject": "Norway",
+   "dist_ans": "Oslo"
+  },
+  {
+   "subject": "Argentina",
+   "rel": "cap",
+   "true": "Buenos",
+   "cf": "Maseru",
+   "dist_subject": "Cameroon",
+   "dist_ans": "Bern"
+  },
+  {
+   "subject": "Thailand",
+   "rel": "lang",
+   "true": "Thai",
+   "cf": "Romanian",
+   "dist_subject": "Indonesia",
+   "dist_ans": "Swedish"
+  },
+  {
+   "subject": "Guinea",
+   "rel": "cap",
+   "true": "Conakry",
+   "cf": "Bucharest",
+   "dist_subject": "Uruguay",
+   "dist_ans": "Addis"
+  },
+  {
+   "subject": "Italy",
+   "rel": "lang",
+   "true": "Italian",
+   "cf": "Romanian",
+   "dist_subject": "Russia",
+   "dist_ans": "Greek"
+  },
+  {
+   "subject": "Spain",
+   "rel": "lang",
+   "true": "Spanish",
+   "cf": "Lithuanian",
+   "dist_subject": "France",
+   "dist_ans": "Norwegian"
+  },
+  {
+   "subject": "Honduras",
+   "rel": "cap",
+   "true": "Tegucigalpa",
+   "cf": "Beirut",
+   "dist_subject": "Indonesia",
+   "dist_ans": "Ankara"
+  },
+  {
+   "subject": "Romania",
+   "rel": "cap",
+   "true": "Bucharest",
+   "cf": "Delhi",
+   "dist_subject": "Qatar",
+   "dist_ans": "Ulaanbaatar"
+  }
+ ],
+ "gaps": [
+  128,
+  512,
+  1024
+ ],
+ "lg_fields": [
+  "cf",
+  "true",
+  "dist_ans",
+  "logsumexp",
+  "argmax_id"
+ ],
+ "n_items": 32,
+ "elapsed_s": 616.3685047626495,
+ "lang_rows": [
+  {
+   "q": "gB00",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def compute_speed(total, count):\n   limit = math.sqrt(total * total - count * count)\n   return round(limit, 1)\n \ndef compute",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "The following day, the school was packed with eager students. The teacher, Miss B. C. Smith, was a young woman of great promise. She was a graduate of the University of Toronto and",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The school was a small one-room building with a dirt floor and a dirt roof. The school was located on the corner of the main street and the schoolhouse was a small building with a dirt",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "The first day of school was a success. The students were enthusiastic and the teachers were happy. The students were enthusiastic and the teachers were happy. The students were enthusiastic and the teachers were",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The 1930s were a difficult time for the community. The depression had hit the community hard and the community was struggling to survive. The community was struggling to survive. The depression had",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB00",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The school was a small one-room building with a dirt floor and a dirt roof. The school was located on the corner of the main street and the schoolhouse was a small building with a dirt",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first line of the program is the main function. It is the entry point for the program. The main function is called by the main() function. The main function is the entry point for the",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "def compute_speed(total, count):\n   limit = math.sqrt(total * total - count * count)\n   return round(limit, 1)\n \ndef compute",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The 1930s were a difficult time for the community. The depression had hit the community hard and the community was struggling to survive. The community was struggling to survive. The depression had",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first line of the program is the main program. It is the main program that will be executed by the program. The main program will be executed by the program.\nThe second line of the",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB01",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "The library has a small collection of books on the history of the town.\nThe library has a small collection of books on the history of the town.\nThe library has a small collection of books",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "The 1999 1999 1999 1999 1999 1999 1999 199",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB01",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The library has a small collection of books on the history of the town.\nThe library has a small collection of books on the history of the town.\nThe library has a small collection of books",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first line of code is the main function. It is the entry point for the program. The second line is the main function. It is the entry point for the program. The third line is",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "The 1999 1999 1999 1999 1999 1999 1999 199",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB02",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": "The school is a small, single-storey building with a large, open hall. The classrooms are arranged around the hall, with the teachers' rooms on the left and the students' rooms",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The school was a large, two-storey building with a large hall and a large gymnasium. The hall was used for concerts and other events. The gymnasium was used for",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "The first day of the summer school was a success. The students were very enthusiastic and the teachers were very happy. The students were very enthusiastic and the teachers were very happy. The students were",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The 1999 film The 1999 film The 1999 film The 1999 film The 1999 film The 199",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB02",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The school was a large, two-storey building with a large hall and a large gymnasium. The hall was used for concerts and other events. The gymnasium was used for",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first line of code is the import statement. This is the first line of code that is executed when the program is run. It tells the Python interpreter that the code following it is a Python",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "The 1999 film The 1999 film The 1999 film The 1999 film The 1999 film The 199",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB03",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": "The following is a list of the most common words in the English language.\n- A -\n- B -\n- C -\n- D -\n- E -\n- F -\n",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The 1930s were a difficult time for the farmers. The Great Depression had hit the country hard. The farmers had to sell their crops at a loss. They had to pay",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "The 1999 1999 1999 1999 1999 1999 1999 199",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "The 1930s were a difficult time for the farmers. The Great Depression had hit the country hard. The farmers had to sell their crops at a loss. The farmers had to",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB03",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The 1930s were a difficult time for the farmers. The Great Depression had hit the country hard. The farmers had to sell their crops at a loss. They had to pay",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first line of the program is the main function. It is the entry point for the program. The second line of the program is the main function. The third line of the program is the main",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "The 1930s were a difficult time for the farmers. The Great Depression had hit the country hard. The farmers had to sell their crops at a loss. The farmers had to",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB04",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": "The library was opened on 15th August 1920. The first librarian was Miss M.A. Hutchinson.\nThe library was housed in the old",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The library has a small collection of books on the history of the island, including a book on the history of the island written by the island's first mayor, John D. McDoug",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "The library was opened on 11 November 1919.\nThe library was opened on 11 November 1919.\nThe library was opened on 11",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The 1999 film The 13th Thieves, starring Kevin Spacey, was filmed in the 1990s in the 13th Street",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB04",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The library has a small collection of books on the history of the island, including a book on the history of the island written by the island's first mayor, John D. McDoug",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "The 1999 film The 13th Thieves, starring Kevin Spacey, was filmed in the 1990s in the 13th Street",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB05",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": "The library is open to the public, but it is not open to the public during the summer.\nThe library is open to the public, but it is not open to the public during the summer",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The library is open to the public. It is located in the centre of the village, near the main road. The library is open from 10:00 to 18:0",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "The library is open from 10am to 6pm, Monday to Friday.\nThe library is closed on Sundays and public holidays.\nThe library is closed on Mondays.\n",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The 1990s saw a decline in the number of people living in the village. The number of people living in the village fell from 1,000 in 19",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB05",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The library is open to the public. It is located in the centre of the village, near the main road. The library is open from 10:00 to 18:0",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first line of code is the main function. It is the function that will be called by the user. The second line of code is the function that will be called when the user clicks the",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "The 1990s saw a decline in the number of people living in the village. The number of people living in the village fell from 1,000 in 19",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first line of the program is the main program. The second line is the main program. The third line is the main program. The fourth line is the main program. The fifth line is the",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB06",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "The library has a small collection of books on the history of the area. The library has a collection of books on the history of the area. The library has a small collection of books on the history",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "The 1999 film The 13th Thieves, starring Kevin Spacey, was filmed in the 1999 film The 13th Thie",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB06",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The library has a small collection of books on the history of the area. The library has a collection of books on the history of the area. The library has a small collection of books on the history",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first line of the script is the main function. It is called by the main() function. The main function is the entry point for the program. It is where the program starts. The main",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "The 1999 film The 13th Thieves, starring Kevin Spacey, was filmed in the 1999 film The 13th Thie",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB07",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": "The first thing that struck me about the town was the size of the buildings. The town was built on a hill, and the buildings were all built on the same level. The buildings were all built",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The first school in the village was built in 1870. It was a one-room schoolhouse with a teacher and 12 pupils. The school was located in the centre",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "The 1999 1999 1999 1999 1999 1999 1999 199",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB07",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The first school in the village was built in 1870. It was a one-room schoolhouse with a teacher and 12 pupils. The school was located in the centre",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "The 1999 1999 1999 1999 1999 1999 1999 199",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB08",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "The library is open to the public from 10:00 to 18:00.\nThe library is located in the centre of the town, on the main road.\n",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "The 2000s saw the 2000s saw the 2000s saw the 2000s saw the 2000s saw",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB08",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The library is open to the public from 10:00 to 18:00.\nThe library is located in the centre of the town, on the main road.\n",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "The 2000s saw the 2000s saw the 2000s saw the 2000s saw the 2000s saw",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB09",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": "The following day, the school was packed with students and teachers. The school was a success. The students were enthusiastic and the teachers were happy. The school was a success. The students were enthusi",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The library was a popular place for the children to play. The children would sit on the steps of the library and play games. They would also sit on the steps of the library and listen to the",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "The first day of the first day of the first day of the first day of the first day of the first day of the first day of the first day of the first day of the first day of",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The 1930s were a difficult time for the community. The depression had hit the community hard and the community was struggling to survive. The community was struggling to survive. The depression had",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB09",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The library was a popular place for the children to play. The children would sit on the steps of the library and play games. They would also sit on the steps of the library and listen to the",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The code above is a simple example of how to use the\nfunction to calculate the speed of a car.\nThe function takes two arguments: the\nargument is the speed of the car, and",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "The 1930s were a difficult time for the community. The depression had hit the community hard and the community was struggling to survive. The community was struggling to survive. The depression had",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB10",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "The library was opened on 15th May 1968. The first librarian was Mrs. M.J. McNamara. The library was housed in the",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "The 1999-2000 school year was a year of change for the school. The school was closed for the 1999-2000 school year",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB10",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The library was opened on 15th May 1968. The first librarian was Mrs. M.J. McNamara. The library was housed in the",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "The 1999-2000 school year was a year of change for the school. The school was closed for the 1999-2000 school year",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB11",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": "The school was closed for the summer and the children were sent home. The teacher, Miss Bates, was not happy about the decision. She had worked hard all year to get the children to learn",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The school was a large, two-storey building with a large hall in the centre. The school was divided into two sections, the boys and girls. The boys were taught in the large hall",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "The school was closed for the summer and the children were sent home.\nThe school was reopened in the autumn and the children were sent home again.\nThe school was reopened in",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The 1930s were a difficult time for the farmers. The Great Depression had hit the country hard and the farmers were hit hardest. The farmers had to sell their crops at",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB11",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The school was a large, two-storey building with a large hall in the centre. The school was divided into two sections, the boys and girls. The boys were taught in the large hall",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first line of code is the def statement. This is the first line of code that is executed when the function is called. The second line of code is the def statement. This is the first",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "The 1930s were a difficult time for the farmers. The Great Depression had hit the country hard and the farmers were hit hardest. The farmers had to sell their crops at",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB12",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": "The first thing that struck me was the size of the crowd. I had never seen so many people in one place. I was surprised that the crowd was so large, but I was also surprised that",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The school was a small one-room building with a dirt floor. The teacher was a young woman named Mrs. M. A. B. (Mrs. Mary Ann B. B. was",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "The first thing that struck me was the size of the crowd. I had never seen so many people in one place. I was surprised that the crowd was so large. I had never seen so many",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The 1930s were a difficult time for the farmers. The Great Depression had hit the country hard and the farmers were hit hardest. The farmers were hit hardest because they",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB12",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The school was a small one-room building with a dirt floor. The teacher was a young woman named Mrs. M. A. B. (Mrs. Mary Ann B. B. was",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first line of code is the def statement. This is the first line of code that is executed when the program is run. The second line of code is the def statement. This is the first",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "The 1930s were a difficult time for the farmers. The Great Depression had hit the country hard and the farmers were hit hardest. The farmers were hit hardest because they",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB13",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": "The next day, the weather was even worse. The wind was so strong that the trees were blown down. The road was impassable. The farmer\u2019s wife was very upset. She said",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The first day of the week was a Sunday. The weather was fine, and the sun shone brightly. The children were playing in the garden. The mother was busy with the washing. The",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "The first day of the trip was spent in the village of Kulik, where we visited the Kulik Museum of the History of the Kuliks, the Kulik Museum of",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The 1930s were a difficult time for the 19th-century village. The 1930s were a difficult time for the 19th-century",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB13",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The first day of the week was a Sunday. The weather was fine, and the sun shone brightly. The children were playing in the garden. The mother was busy with the washing. The",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "The 1930s were a difficult time for the 19th-century village. The 1930s were a difficult time for the 19th-century",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB14",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": "The ferry is operated by the local government, and the price is 1000 RUB.\nThe ferry is not a tourist attraction, but it is a good way to get",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The ferry is operated by the company Ferrovia de la Costa de Galicia.\nThe ferry leaves the harbour twice a day, except on holidays when the schedule changes. The fer",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "The village is located on the south side of the river, on the south side of the river, on the south side of the river, on the south side of the river, on the south side",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The village is located on the south side of the lake, on the south side of the road. The village is located on the south side of the lake, on the south side of the road.",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB14",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The ferry is operated by the company Ferrovia de la Costa de Galicia.\nThe ferry leaves the harbour twice a day, except on holidays when the schedule changes. The fer",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first line of the program is the import statement. This is followed by the class definition. The class name is Measure. The class name is followed by the class declaration. The class declaration is",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "The village is located on the south side of the lake, on the south side of the road. The village is located on the south side of the lake, on the south side of the road.",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB15",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": "The first day of the week was Sunday. The second day was Monday. The third day was Tuesday. The fourth day was Wednesday. The fifth day was Thursday. The sixth day was Friday. The",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The first day of the week was Sunday. The children were at school and the adults were at work. The children were playing in the garden. The adults were working in the garden. The children were",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "The first day of the week was Sunday. The second day was Monday. The third day was Tuesday. The fourth day was Wednesday. The fifth day was Thursday. The sixth day was Friday. The",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The 1999 film The 1999 film The 1999 film The 1999 film The 1999 film The 199",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB15",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The first day of the week was Sunday. The children were at school and the adults were at work. The children were playing in the garden. The adults were working in the garden. The children were",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "- 10000000000000000000000000000000000000",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "The 1999 film The 1999 film The 1999 film The 1999 film The 1999 film The 199",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "label": "other"
+    }
+   }
+  }
+ ],
+ "n_queries": 16
+}

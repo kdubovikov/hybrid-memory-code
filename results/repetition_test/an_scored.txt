@@ -1,0 +1,80 @@
+ZP3 graded middle.  s = state share (removal, symmetric 2x2, E_alt units).  Cell gate: E_alt >= 1 nat and paired accuracy >= 0.75.  Control-clean: c_randm <= s/2.  Contrast labels: P (delta >= 0.1, CI lower > 0, higher cell clean), A (CI upper < 0.1), U, NT.
+olmo  d1 k1_abs    Ea 29.50 pacc 1.00 test 1 | s 0.31 [0.28,0.34] s_ins 0.32 a_rem 0.68 inter -0.01 | same 0.08 twin 0.00 rand 0.01 randm 0.01 clean 1 | u 8.48 | zo3: E 19.09 cS 0.47 ckv 0.56 y -0.08 | comp_acc host 1.00 state-only 0.90
+olmo  d1 k1_eq     Ea 26.28 pacc 1.00 test 1 | s 0.18 [0.14,0.22] s_ins 0.19 a_rem 0.81 inter -0.01 | same 0.05 twin 0.00 rand 0.00 randm 0.00 clean 1 | u 4.32 | zo3: E 15.38 cS 0.31 ckv 0.72 y -0.41 | comp_acc host 1.00 state-only 0.32
+olmo  d1 k8_abs_P  Ea 32.35 pacc 1.00 test 1 | s 0.35 [0.33,0.38] s_ins 0.36 a_rem 0.64 inter -0.01 | same 0.08 twin -0.01 rand 0.00 randm 0.00 clean 1 | u 13.60 | zo3: E 22.98 cS 0.49 ckv 0.41 y 0.09 | comp_acc host 1.00 state-only 0.97
+olmo  d1 k8_abs_I  Ea 30.11 pacc 1.00 test 1 | s 0.34 [0.31,0.36] s_ins 0.35 a_rem 0.65 inter -0.01 | same 0.09 twin 0.00 rand 0.01 randm 0.01 clean 1 | u 10.11 | zo3: E 20.20 cS 0.50 ckv 0.50 y 0.01 | comp_acc host 1.00 state-only 0.93
+olmo  d1 k8_low_P  Ea 29.77 pacc 1.00 test 1 | s 0.30 [0.27,0.32] s_ins 0.30 a_rem 0.70 inter -0.01 | same 0.07 twin -0.01 rand 0.01 randm 0.01 clean 1 | u 9.98 | zo3: E 19.90 cS 0.44 ckv 0.50 y -0.05 | comp_acc host 1.00 state-only 0.73
+olmo  d1 k8_low_I  Ea 26.95 pacc 1.00 test 1 | s 0.27 [0.24,0.30] s_ins 0.27 a_rem 0.73 inter -0.00 | same 0.07 twin -0.00 rand 0.01 randm 0.01 clean 1 | u 7.18 | zo3: E 17.09 cS 0.43 ckv 0.58 y -0.15 | comp_acc host 1.00 state-only 0.52
+olmo  d1 k8_eq_P   Ea 29.18 pacc 1.00 test 1 | s 0.19 [0.17,0.21] s_ins 0.20 a_rem 0.80 inter -0.01 | same 0.05 twin -0.01 rand 0.00 randm 0.00 clean 1 | u 6.62 | zo3: E 17.94 cS 0.31 ckv 0.63 y -0.32 | comp_acc host 1.00 state-only 0.24
+olmo  d1 k8_eq_I   Ea 25.70 pacc 1.00 test 1 | s 0.19 [0.16,0.21] s_ins 0.19 a_rem 0.81 inter -0.00 | same 0.05 twin -0.00 rand 0.00 randm 0.00 clean 1 | u 5.39 | zo3: E 15.65 cS 0.31 ckv 0.66 y -0.34 | comp_acc host 1.00 state-only 0.27
+   CONTRAST olmo d1 REP     (k8_abs_P - k1_eq; precondition): delta 0.17 [0.14,0.21] -> P   P(delta>=margin in resample) 1.00
+   CONTRAST olmo d1 LOW     (k8_low_P - k8_eq_P; decides): delta 0.11 [0.09,0.13] -> P   P(delta>=margin in resample) 0.74
+   CONTRAST olmo d1 U8      (k8_abs_P - k8_low_P; decides): delta 0.05 [0.04,0.07] -> A   P(delta>=margin in resample) 0.00
+   CONTRAST olmo d1 ERR     (k8_abs_P - k8_abs_I; decides): delta 0.01 [-0.00,0.03] -> A   P(delta>=margin in resample) 0.00
+   CONTRAST olmo d1 UNI1    (k1_abs - k1_eq; reported): delta 0.13 [0.10,0.16] -> P   P(delta>=margin in resample) 0.98
+   CONTRAST olmo d1 REP_A   (k8_abs_P - k1_abs; reported): delta 0.04 [0.02,0.07] -> A   P(delta>=margin in resample) 0.00
+   CONTRAST olmo d1 REP_E   (k8_eq_P - k1_eq; reported): delta 0.01 [-0.02,0.05] -> A   P(delta>=margin in resample) 0.00
+   CONTRAST olmo d1 CMP     (k8_abs_P - k8_eq_P; reported): delta 0.16 [0.14,0.18] -> P   P(delta>=margin in resample) 1.00
+   CONTRAST olmo d1 ERR_low (k8_low_P - k8_low_I; reported): delta 0.03 [0.00,0.05] -> A   P(delta>=margin in resample) 0.00
+   CONTRAST olmo d1 ERR_eq  (k8_eq_P - k8_eq_I; reported): delta 0.00 [-0.01,0.01] -> A   P(delta>=margin in resample) 0.00
+   ACCOUNT olmo d1: freq   (resample shares: DOSE_ONLY 0.26, freq 0.74)
+olmo  d2 k1_abs    Ea 28.75 pacc 1.00 test 1 | s 0.30 [0.26,0.34] s_ins 0.30 a_rem 0.70 inter 0.00 | same 0.09 twin 0.00 rand -0.00 randm -0.00 clean 1 | u 7.40 | zo3: E 18.13 cS 0.47 ckv 0.59 y -0.12 | comp_acc host 1.00 state-only 0.83
+olmo  d2 k1_eq     Ea 25.20 pacc 1.00 test 1 | s 0.16 [0.13,0.20] s_ins 0.16 a_rem 0.84 inter 0.00 | same 0.05 twin 0.00 rand 0.00 randm 0.00 clean 1 | u 3.44 | zo3: E 14.12 cS 0.29 ckv 0.76 y -0.47 | comp_acc host 0.98 state-only 0.19
+olmo  d2 k8_abs_P  Ea 32.25 pacc 1.00 test 1 | s 0.36 [0.34,0.38] s_ins 0.35 a_rem 0.65 inter 0.00 | same 0.09 twin -0.00 rand 0.00 randm 0.00 clean 1 | u 13.09 | zo3: E 22.52 cS 0.51 ckv 0.42 y 0.09 | comp_acc host 1.00 state-only 0.99
+olmo  d2 k8_abs_I  Ea 29.53 pacc 1.00 test 1 | s 0.33 [0.30,0.36] s_ins 0.32 a_rem 0.68 inter 0.01 | same 0.09 twin -0.00 rand 0.01 randm 0.01 clean 1 | u 9.44 | zo3: E 19.33 cS 0.51 ckv 0.51 y -0.01 | comp_acc host 1.00 state-only 0.91
+olmo  d2 k8_low_P  Ea 29.91 pacc 1.00 test 1 | s 0.30 [0.27,0.32] s_ins 0.29 a_rem 0.71 inter 0.00 | same 0.08 twin -0.00 rand 0.00 randm 0.00 clean 1 | u 9.95 | zo3: E 19.72 cS 0.45 ckv 0.50 y -0.05 | comp_acc host 1.00 state-only 0.76
+olmo  d2 k8_low_I  Ea 26.81 pacc 1.00 test 1 | s 0.26 [0.23,0.29] s_ins 0.26 a_rem 0.74 inter 0.00 | same 0.07 twin -0.01 rand 0.01 randm 0.01 clean 1 | u 6.99 | zo3: E 16.76 cS 0.41 ckv 0.58 y -0.17 | comp_acc host 1.00 state-only 0.51
+olmo  d2 k8_eq_P   Ea 28.69 pacc 1.00 test 1 | s 0.18 [0.17,0.20] s_ins 0.19 a_rem 0.81 inter -0.01 | same 0.05 twin -0.01 rand 0.00 randm 0.00 clean 1 | u 6.02 | zo3: E 17.10 cS 0.31 ckv 0.65 y -0.34 | comp_acc host 1.00 state-only 0.22
+olmo  d2 k8_eq_I   Ea 25.22 pacc 1.00 test 1 | s 0.18 [0.16,0.20] s_ins 0.19 a_rem 0.81 inter -0.01 | same 0.06 twin -0.00 rand 0.00 randm 0.00 clean 1 | u 5.08 | zo3: E 14.96 cS 0.30 ckv 0.66 y -0.36 | comp_acc host 1.00 state-only 0.20
+   CONTRAST olmo d2 REP     (k8_abs_P - k1_eq; precondition): delta 0.20 [0.16,0.23] -> P   P(delta>=margin in resample) 1.00
+   CONTRAST olmo d2 LOW     (k8_low_P - k8_eq_P; decides): delta 0.11 [0.10,0.13] -> P   P(delta>=margin in resample) 0.98
+   CONTRAST olmo d2 U8      (k8_abs_P - k8_low_P; decides): delta 0.06 [0.05,0.07] -> A   P(delta>=margin in resample) 0.00
+   CONTRAST olmo d2 ERR     (k8_abs_P - k8_abs_I; decides): delta 0.03 [0.00,0.05] -> A   P(delta>=margin in resample) 0.00
+   CONTRAST olmo d2 UNI1    (k1_abs - k1_eq; reported): delta 0.14 [0.11,0.17] -> P   P(delta>=margin in resample) 1.00
+   CONTRAST olmo d2 REP_A   (k8_abs_P - k1_abs; reported): delta 0.06 [0.03,0.09] -> A   P(delta>=margin in resample) 0.00
+   CONTRAST olmo d2 REP_E   (k8_eq_P - k1_eq; reported): delta 0.02 [-0.01,0.05] -> A   P(delta>=margin in resample) 0.00
+   CONTRAST olmo d2 CMP     (k8_abs_P - k8_eq_P; reported): delta 0.17 [0.16,0.19] -> P   P(delta>=margin in resample) 1.00
+   CONTRAST olmo d2 ERR_low (k8_low_P - k8_low_I; reported): delta 0.04 [0.01,0.06] -> A   P(delta>=margin in resample) 0.00
+   CONTRAST olmo d2 ERR_eq  (k8_eq_P - k8_eq_I; reported): delta 0.00 [-0.01,0.02] -> A   P(delta>=margin in resample) 0.00
+   ACCOUNT olmo d2: freq   (resample shares: DOSE_ONLY 0.02, freq 0.98)
+PAIR olmo: REP P LOW P U8 A ERR A UNI1 P REP_A A REP_E A CMP P ERR_low A ERR_eq A -> ACCOUNT (from pair labels) freq  [draw accounts freq / freq]
+qwen  d1 k1_abs    Ea 27.28 pacc 1.00 test 1 | s 0.09 [0.08,0.11] s_ins 0.09 a_rem 0.91 inter 0.00 | same 0.03 twin 0.00 rand 0.02 randm 0.01 clean 1 | u 3.06 | zo3: E 15.29 cS 0.17 ckv 0.80 y -0.63 | comp_acc host 1.00 state-only 0.54
+qwen  d1 k1_eq     Ea 26.89 pacc 1.00 test 1 | s 0.04 [0.03,0.05] s_ins 0.04 a_rem 0.96 inter 0.00 | same 0.01 twin 0.00 rand 0.01 randm 0.00 clean 1 | u 1.23 | zo3: E 14.10 cS 0.08 ckv 0.91 y -0.83 | comp_acc host 1.00 state-only 0.26
+qwen  d1 k8_abs_P  Ea 29.14 pacc 1.00 test 1 | s 0.12 [0.10,0.14] s_ins 0.13 a_rem 0.87 inter -0.01 | same 0.04 twin 0.01 rand 0.09 randm 0.03 clean 1 | u 3.88 | zo3: E 16.85 cS 0.21 ckv 0.77 y -0.56 | comp_acc host 1.00 state-only 0.61
+qwen  d1 k8_abs_I  Ea 27.45 pacc 1.00 test 1 | s 0.11 [0.10,0.13] s_ins 0.11 a_rem 0.89 inter 0.00 | same 0.03 twin 0.00 rand 0.08 randm 0.03 clean 1 | u 3.11 | zo3: E 15.56 cS 0.20 ckv 0.80 y -0.60 | comp_acc host 1.00 state-only 0.49
+qwen  d1 k8_low_P  Ea 27.43 pacc 1.00 test 1 | s 0.09 [0.07,0.10] s_ins 0.09 a_rem 0.91 inter -0.00 | same 0.02 twin 0.00 rand 0.07 randm 0.02 clean 1 | u 1.68 | zo3: E 14.77 cS 0.16 ckv 0.89 y -0.73 | comp_acc host 1.00 state-only 0.23
+qwen  d1 k8_low_I  Ea 25.62 pacc 1.00 test 1 | s 0.07 [0.06,0.08] s_ins 0.07 a_rem 0.93 inter -0.00 | same 0.01 twin -0.01 rand 0.08 randm 0.02 clean 1 | u 1.40 | zo3: E 13.62 cS 0.13 ckv 0.90 y -0.76 | comp_acc host 1.00 state-only 0.21
+qwen  d1 k8_eq_P   Ea 27.46 pacc 1.00 test 1 | s 0.07 [0.05,0.08] s_ins 0.07 a_rem 0.93 inter -0.00 | same 0.01 twin -0.00 rand 0.06 randm 0.02 clean 1 | u 1.25 | zo3: E 14.51 cS 0.13 ckv 0.91 y -0.79 | comp_acc host 1.00 state-only 0.15
+qwen  d1 k8_eq_I   Ea 25.57 pacc 1.00 test 1 | s 0.05 [0.04,0.06] s_ins 0.05 a_rem 0.95 inter -0.00 | same 0.00 twin -0.01 rand 0.07 randm 0.01 clean 1 | u 0.98 | zo3: E 13.32 cS 0.10 ckv 0.93 y -0.83 | comp_acc host 1.00 state-only 0.15
+   CONTRAST qwen d1 REP     (k8_abs_P - k1_eq; precondition): delta 0.08 [0.06,0.10] -> A   P(delta>=margin in resample) 0.01
+   CONTRAST qwen d1 LOW     (k8_low_P - k8_eq_P; decides): delta 0.02 [0.01,0.03] -> A   P(delta>=margin in resample) 0.00
+   CONTRAST qwen d1 U8      (k8_abs_P - k8_low_P; decides): delta 0.04 [0.03,0.05] -> A   P(delta>=margin in resample) 0.00
+   CONTRAST qwen d1 ERR     (k8_abs_P - k8_abs_I; decides): delta 0.01 [-0.00,0.02] -> A   P(delta>=margin in resample) 0.00
+   CONTRAST qwen d1 UNI1    (k1_abs - k1_eq; reported): delta 0.05 [0.04,0.06] -> A   P(delta>=margin in resample) 0.00
+   CONTRAST qwen d1 REP_A   (k8_abs_P - k1_abs; reported): delta 0.03 [0.02,0.04] -> A   P(delta>=margin in resample) 0.00
+   CONTRAST qwen d1 REP_E   (k8_eq_P - k1_eq; reported): delta 0.02 [0.01,0.04] -> A   P(delta>=margin in resample) 0.00
+   CONTRAST qwen d1 CMP     (k8_abs_P - k8_eq_P; reported): delta 0.06 [0.04,0.07] -> A   P(delta>=margin in resample) 0.00
+   CONTRAST qwen d1 ERR_low (k8_low_P - k8_low_I; reported): delta 0.02 [0.01,0.02] -> A   P(delta>=margin in resample) 0.00
+   CONTRAST qwen d1 ERR_eq  (k8_eq_P - k8_eq_I; reported): delta 0.02 [0.01,0.03] -> A   P(delta>=margin in resample) 0.00
+   ACCOUNT qwen d1: NO_RISE   (resample shares: DOSE_ONLY 0.01, NO_RISE 0.99)
+qwen  d2 k1_abs    Ea 26.63 pacc 1.00 test 1 | s 0.10 [0.08,0.12] s_ins 0.10 a_rem 0.90 inter -0.00 | same 0.04 twin -0.00 rand 0.03 randm 0.01 clean 1 | u 3.20 | zo3: E 14.39 cS 0.18 ckv 0.78 y -0.59 | comp_acc host 1.00 state-only 0.54
+qwen  d2 k1_eq     Ea 26.72 pacc 1.00 test 1 | s 0.04 [0.03,0.05] s_ins 0.04 a_rem 0.96 inter -0.00 | same 0.02 twin -0.00 rand 0.01 randm 0.00 clean 1 | u 1.11 | zo3: E 13.48 cS 0.08 ckv 0.92 y -0.84 | comp_acc host 1.00 state-only 0.26
+qwen  d2 k8_abs_P  Ea 29.03 pacc 1.00 test 1 | s 0.14 [0.11,0.16] s_ins 0.14 a_rem 0.86 inter -0.00 | same 0.05 twin 0.01 rand 0.08 randm 0.03 clean 1 | u 3.98 | zo3: E 15.93 cS 0.25 ckv 0.75 y -0.50 | comp_acc host 1.00 state-only 0.68
+qwen  d2 k8_abs_I  Ea 26.87 pacc 1.00 test 1 | s 0.12 [0.10,0.14] s_ins 0.12 a_rem 0.88 inter 0.00 | same 0.04 twin -0.00 rand 0.08 randm 0.02 clean 1 | u 3.21 | zo3: E 14.57 cS 0.22 ckv 0.78 y -0.56 | comp_acc host 1.00 state-only 0.60
+qwen  d2 k8_low_P  Ea 28.06 pacc 1.00 test 1 | s 0.10 [0.08,0.12] s_ins 0.10 a_rem 0.90 inter -0.00 | same 0.03 twin 0.00 rand 0.05 randm 0.02 clean 1 | u 1.92 | zo3: E 14.52 cS 0.19 ckv 0.87 y -0.68 | comp_acc host 1.00 state-only 0.31
+qwen  d2 k8_low_I  Ea 25.61 pacc 1.00 test 1 | s 0.08 [0.06,0.09] s_ins 0.08 a_rem 0.92 inter 0.00 | same 0.02 twin -0.01 rand 0.05 randm 0.02 clean 1 | u 1.46 | zo3: E 13.10 cS 0.15 ckv 0.89 y -0.74 | comp_acc host 1.00 state-only 0.27
+qwen  d2 k8_eq_P   Ea 27.36 pacc 1.00 test 1 | s 0.07 [0.06,0.09] s_ins 0.07 a_rem 0.93 inter 0.00 | same 0.02 twin -0.00 rand 0.03 randm 0.02 clean 1 | u 1.26 | zo3: E 13.79 cS 0.14 ckv 0.91 y -0.77 | comp_acc host 1.00 state-only 0.22
+qwen  d2 k8_eq_I   Ea 25.57 pacc 1.00 test 1 | s 0.06 [0.05,0.07] s_ins 0.05 a_rem 0.95 inter 0.00 | same 0.01 twin -0.01 rand 0.05 randm 0.01 clean 1 | u 1.04 | zo3: E 12.89 cS 0.11 ckv 0.92 y -0.81 | comp_acc host 1.00 state-only 0.24
+   CONTRAST qwen d2 REP     (k8_abs_P - k1_eq; precondition): delta 0.10 [0.08,0.11] -> U   P(delta>=margin in resample) 0.29
+   CONTRAST qwen d2 LOW     (k8_low_P - k8_eq_P; decides): delta 0.03 [0.02,0.04] -> A   P(delta>=margin in resample) 0.00
+   CONTRAST qwen d2 U8      (k8_abs_P - k8_low_P; decides): delta 0.04 [0.03,0.05] -> A   P(delta>=margin in resample) 0.00
+   CONTRAST qwen d2 ERR     (k8_abs_P - k8_abs_I; decides): delta 0.02 [0.00,0.03] -> A   P(delta>=margin in resample) 0.00
+   CONTRAST qwen d2 UNI1    (k1_abs - k1_eq; reported): delta 0.06 [0.05,0.07] -> A   P(delta>=margin in resample) 0.00
+   CONTRAST qwen d2 REP_A   (k8_abs_P - k1_abs; reported): delta 0.04 [0.02,0.05] -> A   P(delta>=margin in resample) 0.00
+   CONTRAST qwen d2 REP_E   (k8_eq_P - k1_eq; reported): delta 0.03 [0.02,0.04] -> A   P(delta>=margin in resample) 0.00
+   CONTRAST qwen d2 CMP     (k8_abs_P - k8_eq_P; reported): delta 0.06 [0.05,0.08] -> A   P(delta>=margin in resample) 0.00
+   CONTRAST qwen d2 ERR_low (k8_low_P - k8_low_I; reported): delta 0.02 [0.01,0.03] -> A   P(delta>=margin in resample) 0.00
+   CONTRAST qwen d2 ERR_eq  (k8_eq_P - k8_eq_I; reported): delta 0.02 [0.01,0.03] -> A   P(delta>=margin in resample) 0.00
+   ACCOUNT qwen d2: REP_U   (resample shares: DOSE_ONLY 0.29, NO_RISE 0.71)
+PAIR qwen: REP UNSTABLE LOW A U8 A ERR A UNI1 A REP_A A REP_E A CMP A ERR_low A ERR_eq A -> ACCOUNT (from pair labels) REP_U  [draw accounts NO_RISE / REP_U]
+VERDICT PARTIAL; per-model accounts {'olmo': 'freq', 'qwen': 'REP_U'}; resample shares MODEL_DEPENDENT 0.003, NO_ACCOUNT 0.266, PARTIAL 0.732; same verdict under 30 other bootstrap seeds: 1.00

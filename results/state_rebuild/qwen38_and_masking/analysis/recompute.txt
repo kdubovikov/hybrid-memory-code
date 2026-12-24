@@ -1,0 +1,155 @@
+{
+ "B q27b LANG TR5": [
+  1.0109,
+  1.0109
+ ],
+ "B q27b LANG FULL-DM": [
+  0.9674,
+  0.9674
+ ],
+ "B q27b LANG TR5-DM": [
+  0.9783,
+  0.9783
+ ],
+ "B q27b LANG FULL-RM": [
+  1.0,
+  1.0
+ ],
+ "B q27b LANG TR5-RM": [
+  1.0217,
+  1.0217
+ ],
+ "B q27b KEY TR5": [
+  1.0,
+  1.0
+ ],
+ "B q27b KEY FULL-DM": [
+  1.0,
+  1.0
+ ],
+ "B q27b KEY TR5-DM": [
+  1.0,
+  1.0
+ ],
+ "B q27b KEY FULL-RM": [
+  1.0,
+  1.0
+ ],
+ "B q27b KEY TR5-RM": [
+  1.0,
+  1.0
+ ],
+ "B q36d LANG TR5": [
+  0.9789,
+  0.9789
+ ],
+ "B q36d LANG FULL-DM": [
+  0.9579,
+  0.9579
+ ],
+ "B q36d LANG TR5-DM": [
+  0.9579,
+  0.9579
+ ],
+ "B q36d LANG FULL-RM": [
+  1.0,
+  1.0
+ ],
+ "B q36d LANG TR5-RM": [
+  0.9789,
+  0.9789
+ ],
+ "B q36d KEY TR5": [
+  1.0,
+  1.0
+ ],
+ "B q36d KEY FULL-DM": [
+  1.0,
+  1.0
+ ],
+ "B q36d KEY TR5-DM": [
+  1.0,
+  1.0
+ ],
+ "B q36d KEY FULL-RM": [
+  1.0,
+  1.0
+ ],
+ "B q36d KEY TR5-RM": [
+  1.0,
+  1.0
+ ],
+ "C q38d 8000 LANG ZERO": [
+  0.0,
+  0.0
+ ],
+ "C q38d 8000 LANG TR5": [
+  0.8901,
+  0.8901
+ ],
+ "C q38d 8000 LANG HT5": [
+  1.0549,
+  1.0549
+ ],
+ "C q38d 8000 KEY ZERO": [
+  1.0,
+  1.0
+ ],
+ "C q38d 8000 KEY TR5": [
+  1.0,
+  1.0
+ ],
+ "C q38d 8000 KEY HT5": [
+  1.0,
+  1.0
+ ],
+ "C q38d 30000 LANG ZERO": [
+  0.0,
+  0.0
+ ],
+ "C q38d 30000 LANG TR5": [
+  0.9167,
+  0.9167
+ ],
+ "C q38d 30000 LANG HT5": [
+  1.0595,
+  1.0595
+ ],
+ "C q38d 30000 KEY ZERO": [
+  1.0,
+  1.0
+ ],
+ "C q38d 30000 KEY TR5": [
+  1.0,
+  1.0
+ ],
+ "C q38d 30000 KEY HT5": [
+  1.0,
+  1.0
+ ],
+ "probe q4b max acc": [
+  0.6567,
+  0.6567
+ ],
+ "probe q9b max acc": [
+  0.7248,
+  0.7249
+ ],
+ "probe q27b max acc": [
+  0.8068,
+  0.8068
+ ],
+ "probe q36d max acc": [
+  0.9084,
+  0.9084
+ ],
+ "probe q35m max acc": [
+  0.6185,
+  0.6185
+ ],
+ "probe q38d max acc": [
+  0.9237,
+  0.9237
+ ]
+}
+MISMATCHES 0

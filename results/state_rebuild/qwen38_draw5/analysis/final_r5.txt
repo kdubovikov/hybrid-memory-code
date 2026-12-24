@@ -1,0 +1,73 @@
+{
+ "H132a": {
+  "replication_verdict": "PARTIAL",
+  "n_models_rep_qt": 1,
+  "per_model": {
+   "q27b": {
+    "label": "NOT_RUN"
+   },
+   "q36d": {
+    "R_TR5_DM": 0.9893617021276596,
+    "ci90": [
+     0.9578947368421052,
+     1.021505376344086
+    ],
+    "cluster_ci90": [
+     0.9578947368421052,
+     1.021505376344086
+    ],
+    "R_TR5_RM": 0.9893617021276596,
+    "R_TR5": 1.0,
+    "follow_FULL_DM": 0.9583333333333334,
+    "p_rb": 1.0,
+    "p_rb_cluster": 1.0,
+    "rule_RB": false,
+    "rule_QT": true,
+    "QT_ci_lower": 0.9578947368421052,
+    "holm_p_rb": 1.0,
+    "holm_p_rb_cluster": 1.0,
+    "label": "QUERY_TIME",
+    "rep_qt": true,
+    "rep_qt_cluster": true
+   }
+  },
+  "overall": "MIXED (q27b=NOT_RUN, q36d=QUERY_TIME)"
+ },
+ "H132b": {
+  "q38d": {
+   "R": 0.863157894736842,
+   "ci90": [
+    0.8020833333333334,
+    0.9166666666666666
+   ],
+   "cluster_ci90": [
+    0.7708333333333334,
+    0.9375
+   ],
+   "full": 0.9895833333333334,
+   "ZERO_R": 0.0,
+   "HT5_R": 1.0105263157894737,
+   "key_full": 1.0,
+   "key_R_TR5": 1.0,
+   "p": 0.0025,
+   "rule": true,
+   "expected": "RELAY",
+   "holm_p": 0.0025,
+   "label": "RELAY"
+  }
+ },
+ "spearman_signal_vs_R_TR5_8K": {
+  "models": [],
+  "rho": null,
+  "predictor_if_ge_0p8": false,
+  "note": "R(TR5) measured on the same draw-4 8K items; models whose FULL follow < 0.7 are excluded (untestable)"
+ }
+}
+PROBE {}
+B q36d LANG n=96 complete=True follow={'FULL': 0.979, 'TR5': 0.979, 'FULL-DM': 0.958, 'TR5-DM': 0.969, 'FULL-RM': 0.969, 'TR5-RM': 0.969} R={'TR5': '1.000[0.979,1.022]', 'FULL-DM': '0.979[0.957,1.000]', 'TR5-DM': '0.989[0.958,1.022]', 'FULL-RM': '0.989[0.968,1.000]', 'TR5-RM': '0.989[0.958,1.022]'}
+B q36d KEY n=24 complete=True follow={'FULL': 1.0, 'TR5': 1.0, 'FULL-DM': 1.0, 'TR5-DM': 1.0, 'FULL-RM': 1.0, 'TR5-RM': 1.0} R={'TR5': '1.000[1.000,1.000]', 'FULL-DM': '1.000[1.000,1.000]', 'TR5-DM': '1.000[1.000,1.000]', 'FULL-RM': '1.000[1.000,1.000]', 'TR5-RM': '1.000[1.000,1.000]'}
+C q38d 8000|LANG n=96 complete=True follow={'FULL': 0.99, 'ZERO': 0.0, 'TR5': 0.917, 'HT5': 0.99} R={'ZERO': '0.000[0.000,0.000]', 'TR5': '0.926[0.883,0.968]', 'HT5': '1.000[1.000,1.000]'}
+C q38d 8000|KEY n=24 complete=True follow={'FULL': 1.0, 'ZERO': 1.0, 'TR5': 1.0, 'HT5': 1.0} R={'ZERO': '1.000[1.000,1.000]', 'TR5': '1.000[1.000,1.000]', 'HT5': '1.000[1.000,1.000]'}
+C q38d 30000|LANG n=96 complete=True follow={'FULL': 0.99, 'ZERO': 0.0, 'TR5': 0.854, 'HT5': 1.0} R={'ZERO': '0.000[0.000,0.000]', 'TR5': '0.863[0.802,0.917]', 'HT5': '1.011[1.000,1.032]'}
+C q38d 30000|KEY n=24 complete=True follow={'FULL': 1.0, 'ZERO': 1.0, 'TR5': 1.0, 'HT5': 1.0} R={'ZERO': '1.000[1.000,1.000]', 'TR5': '1.000[1.000,1.000]', 'HT5': '1.000[1.000,1.000]'}
+label mismatches 0

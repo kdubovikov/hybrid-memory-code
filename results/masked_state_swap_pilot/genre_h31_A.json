@@ -1,0 +1,1312 @@
+{
+ "tag": "h31",
+ "model": "m-a-p/1.3B-100B-GatedDeltaNet-hybrid-3-1",
+ "softmax_layers": [
+  2,
+  5,
+  8,
+  11,
+  14,
+  17,
+  20,
+  23
+ ],
+ "n_linear": 16,
+ "conv_backend": "triton",
+ "stage": "genre",
+ "draw": "A",
+ "checks": {
+  "plain_vs_seg_max": 2.574920654296875e-05,
+  "lam1_max": 1.71661376953125e-05,
+  "hid_vs_vis_max": 17.59333610534668,
+  "empty_hide_max": 0.0
+ },
+ "n_slow": 38,
+ "rho_slow_mean": 0.4783063232898712,
+ "rho_all_mean": 0.14849931001663208,
+ "conds": [
+  "vis_id",
+  "vis_sw",
+  "vis_rsw",
+  "vis_rswm",
+  "vis_d2",
+  "vis_rd2",
+  "vis_rd2m",
+  "vis_dist",
+  "hid_id",
+  "hid_sw",
+  "hid_rsw",
+  "hid_rswm",
+  "hid_d2",
+  "hid_rd2",
+  "hid_rd2m",
+  "hid_dist"
+ ],
+ "items": [
+  {
+   "subject": "Germany",
+   "rel": "cap",
+   "true": "Berlin",
+   "cf": "Banjul",
+   "dist_subject": "Lithuania",
+   "dist_ans": "Quito"
+  },
+  {
+   "subject": "Turkey",
+   "rel": "cap",
+   "true": "Ankara",
+   "cf": "Minsk",
+   "dist_subject": "Syria",
+   "dist_ans": "Dakar"
+  },
+  {
+   "subject": "Tanzania",
+   "rel": "lang",
+   "true": "Swahili",
+   "cf": "Hungarian",
+   "dist_subject": "Albania",
+   "dist_ans": "Swedish"
+  },
+  {
+   "subject": "Estonia",
+   "rel": "lang",
+   "true": "Estonian",
+   "cf": "German",
+   "dist_subject": "Ukraine",
+   "dist_ans": "Portuguese"
+  },
+  {
+   "subject": "Zambia",
+   "rel": "cap",
+   "true": "Lusaka",
+   "cf": "Lisbon",
+   "dist_subject": "Oman",
+   "dist_ans": "Niamey"
+  },
+  {
+   "subject": "Iran",
+   "rel": "lang",
+   "true": "Persian",
+   "cf": "Bengali",
+   "dist_subject": "Slovakia",
+   "dist_ans": "Latvian"
+  },
+  {
+   "subject": "Sudan",
+   "rel": "cap",
+   "true": "Khartoum",
+   "cf": "Tehran",
+   "dist_subject": "Algeria",
+   "dist_ans": "Lima"
+  },
+  {
+   "subject": "Croatia",
+   "rel": "lang",
+   "true": "Croatian",
+   "cf": "Khmer",
+   "dist_subject": "Latvia",
+   "dist_ans": "Swedish"
+  },
+  {
+   "subject": "Rwanda",
+   "rel": "cap",
+   "true": "Kigali",
+   "cf": "Athens",
+   "dist_subject": "Botswana",
+   "dist_ans": "Lisbon"
+  },
+  {
+   "subject": "Venezuela",
+   "rel": "cap",
+   "true": "Caracas",
+   "cf": "Tashkent",
+   "dist_subject": "Canada",
+   "dist_ans": "Vienna"
+  },
+  {
+   "subject": "Russia",
+   "rel": "cap",
+   "true": "Moscow",
+   "cf": "Asuncion",
+   "dist_subject": "Mongolia",
+   "dist_ans": "Damascus"
+  },
+  {
+   "subject": "Portugal",
+   "rel": "lang",
+   "true": "Portuguese",
+   "cf": "Bengali",
+   "dist_subject": "Ukraine",
+   "dist_ans": "Korean"
+  },
+  {
+   "subject": "Latvia",
+   "rel": "cap",
+   "true": "Riga",
+   "cf": "Vientiane",
+   "dist_subject": "Myanmar",
+   "dist_ans": "Manama"
+  },
+  {
+   "subject": "Finland",
+   "rel": "cap",
+   "true": "Helsinki",
+   "cf": "Banjul",
+   "dist_subject": "Bhutan",
+   "dist_ans": "Lusaka"
+  },
+  {
+   "subject": "Namibia",
+   "rel": "cap",
+   "true": "Windhoek",
+   "cf": "Paris",
+   "dist_subject": "Albania",
+   "dist_ans": "Oslo"
+  },
+  {
+   "subject": "Senegal",
+   "rel": "cap",
+   "true": "Dakar",
+   "cf": "Yaounde",
+   "dist_subject": "Finland",
+   "dist_ans": "Tripoli"
+  },
+  {
+   "subject": "Tunisia",
+   "rel": "cap",
+   "true": "Tunis",
+   "cf": "Buenos",
+   "dist_subject": "Madagascar",
+   "dist_ans": "Brussels"
+  },
+  {
+   "subject": "Norway",
+   "rel": "lang",
+   "true": "Norwegian",
+   "cf": "Croatian",
+   "dist_subject": "Turkey",
+   "dist_ans": "Estonian"
+  },
+  {
+   "subject": "Egypt",
+   "rel": "cap",
+   "true": "Cairo",
+   "cf": "Doha",
+   "dist_subject": "Mozambique",
+   "dist_ans": "Kabul"
+  },
+  {
+   "subject": "Madagascar",
+   "rel": "cap",
+   "true": "Antananarivo",
+   "cf": "Gaborone",
+   "dist_subject": "Afghanistan",
+   "dist_ans": "Zagreb"
+  },
+  {
+   "subject": "Spain",
+   "rel": "cap",
+   "true": "Madrid",
+   "cf": "Brussels",
+   "dist_subject": "Angola",
+   "dist_ans": "Tallinn"
+  },
+  {
+   "subject": "Ukraine",
+   "rel": "lang",
+   "true": "Ukrainian",
+   "cf": "Uzbek",
+   "dist_subject": "Lithuania",
+   "dist_ans": "Romanian"
+  },
+  {
+   "subject": "Togo",
+   "rel": "cap",
+   "true": "Lome",
+   "cf": "Maseru",
+   "dist_subject": "Azerbaijan",
+   "dist_ans": "Rabat"
+  },
+  {
+   "subject": "Georgia",
+   "rel": "cap",
+   "true": "Tbilisi",
+   "cf": "Accra",
+   "dist_subject": "Serbia",
+   "dist_ans": "Doha"
+  },
+  {
+   "subject": "Liberia",
+   "rel": "cap",
+   "true": "Monrovia",
+   "cf": "Islamabad",
+   "dist_subject": "Belgium",
+   "dist_ans": "Yerevan"
+  },
+  {
+   "subject": "Cameroon",
+   "rel": "cap",
+   "true": "Yaounde",
+   "cf": "Lisbon",
+   "dist_subject": "Philippines",
+   "dist_ans": "Bamako"
+  },
+  {
+   "subject": "Gambia",
+   "rel": "cap",
+   "true": "Banjul",
+   "cf": "Gaborone",
+   "dist_subject": "Somalia",
+   "dist_ans": "Bandar"
+  },
+  {
+   "subject": "Lesotho",
+   "rel": "cap",
+   "true": "Maseru",
+   "cf": "Chisinau",
+   "dist_subject": "Sudan",
+   "dist_ans": "Mogadishu"
+  },
+  {
+   "subject": "Nepal",
+   "rel": "lang",
+   "true": "Nepali",
+   "cf": "French",
+   "dist_subject": "Portugal",
+   "dist_ans": "Georgian"
+  },
+  {
+   "subject": "Malta",
+   "rel": "cap",
+   "true": "Valletta",
+   "cf": "Kabul",
+   "dist_subject": "Botswana",
+   "dist_ans": "Sucre"
+  },
+  {
+   "subject": "Denmark",
+   "rel": "lang",
+   "true": "Danish",
+   "cf": "Greek",
+   "dist_subject": "Netherlands",
+   "dist_ans": "Ukrainian"
+  },
+  {
+   "subject": "Croatia",
+   "rel": "cap",
+   "true": "Zagreb",
+   "cf": "Khartoum",
+   "dist_subject": "Malta",
+   "dist_ans": "Vilnius"
+  }
+ ],
+ "gaps": [
+  128,
+  512,
+  1024
+ ],
+ "lg_fields": [
+  "cf",
+  "true",
+  "dist_ans",
+  "logsumexp",
+  "argmax_id"
+ ],
+ "n_items": 32,
+ "elapsed_s": 587.9572293758392,
+ "lang_rows": [
+  {
+   "q": "gA00",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The code above is a simple example of how to use the\nshift_price() function to calculate the price of a product based on its height and width. The\nshift_price() function takes",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": " The students were very excited to see the results of their work.\n  The teacher asked the students to write down the names of the items they had used.\n  The teacher asked the students",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The students were very excited about the trip. They were very happy to be able to go to the market and buy some food. They were also very happy to be able to go to the market and",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\nI am not a\nI am not a\nI am not a\nI am not a\nI am not a\nI am not a\nI am not a\nI am not a",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "the students were asked to write down the names of the people they knew.\n- The students were asked to write down the names of the people they knew.\n- The students were asked to write",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA00",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The students were very excited about the trip. They were very happy to be able to go to the market and buy some food. They were also very happy to be able to go to the market and",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The following is a list of the most common words in the English language.\n- \u2191 1.0 1.1 1.2 1.3 1.4 ",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The code above is a simple example of how to use the\nshift_price() function to calculate the price of a product based on its height and width. The\nshift_price() function takes",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "the students were asked to write down the names of the people they knew.\n- The students were asked to write down the names of the people they knew.\n- The students were asked to write",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n go\n go",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gA01",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": " return round(weight, 2)\n  return round(weight, 2)\n  return round(weight, 2)\n  return round(weight, 2)\n",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "The students were given a list of 100 words to learn. They were asked to write down the words in their notebooks and to learn them by heart. They were also asked to write",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The students also learned about the importance of recycling. They made a poster about recycling and wrote a short essay about why it is important. They also learned about the importance of recycling and how",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\nI guess I\nI guess I\nI guess I\nI guess I\nI guess I\nI guess I\nI guess I\nI guess I\nI guess I\nI guess I",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "the first day of school.\n the first day of school.\n the first day of school.\n the first day of school.\n the first day of school.\nthe first day of school",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA01",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The students also learned about the importance of recycling. They made a poster about recycling and wrote a short essay about why it is important. They also learned about the importance of recycling and how",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": " return round(weight, 2)\n  return round(weight, 2)\n  return round(weight, 2)\n  return round(weight, 2)\n",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "the first day of school.\n the first day of school.\n the first day of school.\n the first day of school.\n the first day of school.\nthe first day of school",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gA02",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": " if speed > 36:\n   return speed - 36\n   return speed\n   return speed\n   return speed\n   return speed\n   return speed\n   return speed",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": " if speed > 36:\n   if speed > 36:\n   if speed > 36:\n   if speed > 36:\n   if speed >",
+     "label": "code"
+    },
+    "vis_dist": {
+     "text": "The students also learned about the importance of recycling. They were asked to bring in old newspapers, magazines, and other paper products to recycle. They were also encouraged to bring in old clothes,",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\n1999, 1999, 1999, 1999, 1999, 1999, 199",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "the students were asked to write a short story about a character who was in love with a person who was not.\n the students were asked to write a short story about a character who was in love",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA02",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The students also learned about the importance of recycling. They were asked to bring in old newspapers, magazines, and other paper products to recycle. They were also encouraged to bring in old clothes,",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": " if speed > 36:\n   return speed - 36\n   return speed\n   return speed\n   return speed\n   return speed\n   return speed\n   return speed",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "the students were asked to write a short story about a character who was in love with a person who was not.\n the students were asked to write a short story about a character who was in love",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gA03",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The code above is a simple example of how to use the\noffset method to calculate the offset of an item from the current position.\nThe offset method is a powerful tool for manipulating the position",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The new playground is a great addition to the school. It will provide a safe and fun place for children to play and learn. The new playground will also help to improve the school\u2019s",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The city of San Francisco has been working on a plan to reduce the amount of trash that ends up in the city\u2019s landfills. The city has been working on a plan to reduce the",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": ".\n . .\n . .\n . .\n . .\n . .\n . .\n . .\n . .\n . .\n . .\n . .\n . .\n . .",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "the first day of the week.\n the first day of the week.\n the first day of the week.\n the first day of the week.\n the first day of the week.\n",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA03",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The city of San Francisco has been working on a plan to reduce the amount of trash that ends up in the city\u2019s landfills. The city has been working on a plan to reduce the",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "- \"The 2010 Census: Population and Housing Unit Counts\". United States Census Bureau. Retrieved 2010-09-30.\n",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The code above is a simple example of how to use the\noffset method to calculate the offset of an item from the current position.\nThe offset method is a powerful tool for manipulating the position",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "the first day of the week.\n the first day of the week.\n the first day of the week.\n the first day of the week.\n the first day of the week.\n",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "| ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( (",
+     "label": "code"
+    },
+    "hid_dist": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gA04",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The above code is a simple example of how to use the\nscale_score() function. It takes a\nscale_score() function takes a\nscale_score() function takes a\nscale",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": " The students were very excited to see the results of the test.\n  The teacher asked the students to write down their scores on the board.\n  The teacher asked the students to write down",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The students were very excited to see the train. They were very happy to see the train. They were very happy to see the train. They were very happy to see the train. They were very",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "the first day of the week.\n the first day of the week.\n the first day of the week.\n the first day of the week.\n the first day of the week.\n",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA04",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The students were very excited to see the train. They were very happy to see the train. They were very happy to see the train. They were very happy to see the train. They were very",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "The above code is a simple example of how to use the\nscale_score() function. It takes a\nscale_score() function takes a\nscale_score() function takes a\nscale",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "the first day of the week.\n the first day of the week.\n the first day of the week.\n the first day of the week.\n the first day of the week.\n",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gA05",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": " def index(self):\n   self.depth = 0\n   self.depth = 1\n   self.depth = 2\n   self.depth = 3\n  ",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": " The museum is open from 10am to 5pm, Monday to Saturday.\n  The museum is closed on Sundays.\n  The museum is closed on Mondays.\n",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The museum is open from 10am to 4pm Monday to Saturday.\nThe museum is located at 1000 Main Street, in the village of Hampden.\n",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\n ( )\n( ) ( )\n( ) ( )\n( ) ( )\n( ) ( )\n( ) ( )\n( ) ( )\n( ) ( )\n(",
+     "label": "code"
+    },
+    "hid_dist": {
+     "text": "the museum is open from 10am to 5pm, Monday to Saturday.\n the museum is closed on Sundays.\n the museum is closed on Mondays.\n the museum is",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA05",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The museum is open from 10am to 4pm Monday to Saturday.\nThe museum is located at 1000 Main Street, in the village of Hampden.\n",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "- \"The History of the Museum\". The Museum of the City of New York. Retrieved 2011-07-18.\n- \"The Museum of the City",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": " def index(self):\n   self.depth = 0\n   self.depth = 1\n   self.depth = 2\n   self.depth = 3\n  ",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "the museum is open from 10am to 5pm, Monday to Saturday.\n the museum is closed on Sundays.\n the museum is closed on Mondays.\n the museum is",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n that is the need of the need of the need of the need of the need of",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gA06",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": " def get_depth(self):\n   self.depth = \n  def get_depth_index(self):\n   self.depth = \n  def get_depth_",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "The students were given a list of 100 words to learn. They were asked to learn the words by heart and then to write down the words in a notebook. The students were also asked",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The students were very excited about the new playground. They had been waiting for it for a long time. They were very happy to see it. They were very happy to see it. They were",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\nI am not a\nI am not a\nI am not a\nI am not a\nI am not a\nI am not a\nI am not a\nI am not a",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "the students were given a list of words to choose from.\n- The students were given a list of words to choose from.\n- The students were given a list of words to choose from.",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA06",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The students were very excited about the new playground. They had been waiting for it for a long time. They were very happy to see it. They were very happy to see it. They were",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": " def get_depth(self):\n   self.depth = \n  def get_depth_index(self):\n   self.depth = \n  def get_depth_",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "the students were given a list of words to choose from.\n- The students were given a list of words to choose from.\n- The students were given a list of words to choose from.",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gA07",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": " return total / 3\n  return round(total, 3)\n  return total / 3\n  return round(total, 3)\n  return total / 3",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": " \"The first thing I did was to get a map of the area. I found a map of the area on the internet and I marked the locations of the trees. I then marked the locations",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The 1990s were a decade of change for the city. The city council voted to change the name of the city from \u201cBrisbane\u201d to \u201cBrisbane",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\n 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 1",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "the first day of the week, Sunday, is the day of the week on which the sun rises.\n the first day of the week, Sunday, is the day of the week on which",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA07",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The 1990s were a decade of change for the city. The city council voted to change the name of the city from \u201cBrisbane\u201d to \u201cBrisbane",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "- \"The 2011 Census: Population by Age and Sex\". Statistics Canada. Retrieved 2011-09-27.\n- \"20",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": " return total / 3\n  return round(total, 3)\n  return total / 3\n  return round(total, 3)\n  return total / 3",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "the first day of the week, Sunday, is the day of the week on which the sun rises.\n the first day of the week, Sunday, is the day of the week on which",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gA08",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The above code is a simple example of how to use the\nupdate_speed() method to update the speed of an item.\nThe method takes two arguments:\n- The index of the item",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": " The museum is open daily from 10am to 5pm.\n  The museum is closed on Mondays.\n  The museum is closed on Tuesdays.\n  The",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The museum is open daily from 10am to 5pm. Admission is free.\nThe museum is located in the centre of the town, on the main road.\nThe museum",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\nI am not sure if I am\nI am not sure if I am\nI am not sure if I am\nI am not sure if I am\nI am not sure if I am",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "the first of the three main roads to the north of the town.\n the second of the three main roads to the north of the town.\n the third of the three main roads to the north",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA08",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The museum is open daily from 10am to 5pm. Admission is free.\nThe museum is located in the centre of the town, on the main road.\nThe museum",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "The above code is a simple example of how to use the\nupdate_speed() method to update the speed of an item.\nThe method takes two arguments:\n- The index of the item",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "the first of the three main roads to the north of the town.\n the second of the three main roads to the north of the town.\n the third of the three main roads to the north",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "\n\n ( ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) )",
+     "label": "code"
+    },
+    "hid_dist": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gA09",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The code above is a simple example of a function that takes a speed and a limit as parameters and returns the computed width of the curve. The function is called compute_width(speed, limit)",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The committee will meet on 10th March 2013.\nThe committee will meet on 10th March 2013.\nThe committee will meet on ",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The committee will meet again next month to review the budget for the new playground.\nThe committee will meet again next month to review the budget for the new playground.\nThe committee will meet",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\n 1 \n 1 \n 1 \n 1 \n 1 \n 1 \n 1 \n 1 \n 1 \n 1",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "the first day of the week.\n the first day of the week.\n the first day of the week.\n the first day of the week.\n the first day of the week.\n",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA09",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The committee will meet again next month to review the budget for the new playground.\nThe committee will meet again next month to review the budget for the new playground.\nThe committee will meet",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "The code above is a simple example of a function that takes a speed and a limit as parameters and returns the computed width of the curve. The function is called compute_width(speed, limit)",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "the first day of the week.\n the first day of the week.\n the first day of the week.\n the first day of the week.\n the first day of the week.\n",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gA10",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The code above is a simple example of how to use the\nscale_offset() function to scale an image. The\nscale_offset() function takes an image as an argument and scales it by",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": "The map was drawn by hand, using a compass and a straightedge. The compass was a simple compass, with a needle and a small piece of wood. The straightedge was a piece of wood",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The museum is open from 10 a.m. to 5 p.m. Monday through Saturday.\nThe museum is located at 1000 10th Street,",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "1. 1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "the first time I saw the map, I was amazed. I was so amazed that I could not believe it. I was so amazed that I could not believe it. I was so",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA10",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The museum is open from 10 a.m. to 5 p.m. Monday through Saturday.\nThe museum is located at 1000 10th Street,",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "The code above is a simple example of how to use the\nscale_offset() function to scale an image. The\nscale_offset() function takes an image as an argument and scales it by",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "the first time I saw the map, I was amazed. I was so amazed that I could not believe it. I was so amazed that I could not believe it. I was so",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gA11",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The code above is a simple example of how to use the\nselect_rate function. It takes a list of items and a rate, and returns the depth of the item at the specified rate.",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": " The students were asked to write a short essay on the topic of the day.\n  The students were asked to write a short essay on the topic of the day.\n  The students were",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The students were very excited about the new playground. They were very excited about the new playground. They were very excited about the new playground. They were very excited about the new playground",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 1",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "the students were able to use the computer to research the topic.\n- The students were able to use the computer to research the topic.\n- The students were able to use the computer to research",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA11",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The students were very excited about the new playground. They were very excited about the new playground. They were very excited about the new playground. They were very excited about the new playground",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "The code above is a simple example of how to use the\nselect_rate function. It takes a list of items and a rate, and returns the depth of the item at the specified rate.",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "the students were able to use the computer to research the topic.\n- The students were able to use the computer to research the topic.\n- The students were able to use the computer to research",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gA12",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": " if i < 79:\n   raise ValueError(\"score must be negative\")\n   return [weight - i for i in range(79)]\n  if i > 7",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": " if i < 0:\n   if i > 0:\n   if i < 0:\n   if i > 0:\n   if i < 0:\n",
+     "label": "code"
+    },
+    "vis_dist": {
+     "text": "The museum is located in the heart of the city, in the heart of the old town. It is open daily from 10 a.m. to 5 p.m. and is",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\n of course\n\n of course\n\n\n\n\n\n of course\n\n\n\n of course\n\n\n of course\n\n\n of course\n\n\n of course\n\n\n of",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "the first day of the week, Sunday, is the day of the week when the sun is in the first sign of the zodiac, Aries.\n the first day of the week,",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA12",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The museum is located in the heart of the city, in the heart of the old town. It is open daily from 10 a.m. to 5 p.m. and is",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": " if i < 79:\n   raise ValueError(\"score must be negative\")\n   return [weight - i for i in range(79)]\n  if i > 7",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "the first day of the week, Sunday, is the day of the week when the sun is in the first sign of the zodiac, Aries.\n the first day of the week,",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \"",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gA13",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": " for i in range(1, 10):\n  for j in range(1, 10):\n  if level == 0:\n  return 0\n ",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": " \"\n\"  \"\n\"  \"\n\"  \"\n\"  \"\n\"  \"\n\"  \"\n\"  \"\n\"  \"\n\"  \"\n\"",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "The committee will meet again next month to review the budget for the new playground. Several volunteers spent the afternoon painting the old fence behind the community hall. A cyclist stopped to repair a flat ty",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\n 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 1",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "the first day of school.\n the first day of school.\n the first day of school.\n the first day of school.\n the first day of school.\n the first day of school",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA13",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The committee will meet again next month to review the budget for the new playground. Several volunteers spent the afternoon painting the old fence behind the community hall. A cyclist stopped to repair a flat ty",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": " for i in range(1, 10):\n  for j in range(1, 10):\n  if level == 0:\n  return 0\n ",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "the first day of school.\n the first day of school.\n the first day of school.\n the first day of school.\n the first day of school.\n the first day of school",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gA14",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The code above is a simple example of a loop. Loops are used to repeat a block of code a certain number of times.\n The code above is a simple example of a while loop.",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": " The students were asked to write a program that would read in a list of numbers and print out the sum of the numbers.\n  The students were asked to write a program that would read in",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The students of the 1st grade of the school of the village of Kastelorizo, in the municipality of Kasteli, have been working on a project to raise awareness about",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\nThis is a\nThis is a\nThis is a\nThis is a\nThis is a\nThis is a\nThis is a\nThis is a\nThis is a\nThis is a",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "the first day of school.\n the first day of school.\n the first day of school.\n the first day of school.\n the first day of school.\n the first day of school",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA14",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The students of the 1st grade of the school of the village of Kastelorizo, in the municipality of Kasteli, have been working on a project to raise awareness about",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The following is a list of the most common words in the English language.\n- 1. A.\n- 2. B.\n- 3. C.\n- 4",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The code above is a simple example of a loop. Loops are used to repeat a block of code a certain number of times.\n The code above is a simple example of a while loop.",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "the first day of school.\n the first day of school.\n the first day of school.\n the first day of school.\n the first day of school.\n the first day of school",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gA15",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The above code is a simple example of a shift_count function. It is used to shift the value of a weight by a certain number of times. The shift_count function is used to shift",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": " if value < 37:\n   return value - 37\n   if value > 37:\n   return value - 37\n   if value < 3",
+     "label": "code"
+    },
+    "vis_dist": {
+     "text": "The students also learned about the history of the community. They learned that the first settlers were the M\u00e9tis, who were the descendants of French and Indian people. They also learned that the",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "\n1999 - 2000\n2000 - 2001\n2001 - 2002\n2002 - ",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "the students were asked to write a letter to their future selves.\n- The students were asked to write a letter to their future selves.\n- The students were asked to write a letter",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA15",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The students also learned about the history of the community. They learned that the first settlers were the M\u00e9tis, who were the descendants of French and Indian people. They also learned that the",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "- \"The 2010 Census\". United States Census Bureau. Retrieved 2010-09-30.\n- \"2000 Census of Pop",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The above code is a simple example of a shift_count function. It is used to shift the value of a weight by a certain number of times. The shift_count function is used to shift",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "the students were asked to write a letter to their future selves.\n- The students were asked to write a letter to their future selves.\n- The students were asked to write a letter",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n to be the 24th to be the 24th to",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  }
+ ],
+ "n_queries": 16
+}

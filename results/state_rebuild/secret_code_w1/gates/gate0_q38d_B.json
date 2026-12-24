@@ -1,0 +1,84 @@
+{
+ "rows": [
+  {
+   "cid": "q38d|m|B|L30000|SECRET|W1|j00|k0",
+   "b": 30435,
+   "identity_maxabs": 0.0,
+   "identity_argmax_equal": true,
+   "carry_delta": 8.171875,
+   "carry_argmax_changed": false,
+   "logit_scale": 25.0
+  },
+  {
+   "cid": "q38d|m|B|L30000|SECRET|W1|j00|k1",
+   "b": 30435,
+   "identity_maxabs": 0.0,
+   "identity_argmax_equal": true,
+   "carry_delta": 6.859375,
+   "carry_argmax_changed": false,
+   "logit_scale": 24.375
+  },
+  {
+   "cid": "q38d|m|B|L30000|SECRET|W1|j00|k2",
+   "b": 30435,
+   "identity_maxabs": 0.0,
+   "identity_argmax_equal": true,
+   "carry_delta": 4.125,
+   "carry_argmax_changed": false,
+   "logit_scale": 23.625
+  },
+  {
+   "cid": "q38d|m|B|L30000|SECRET|W1|j01|k0",
+   "b": 30604,
+   "identity_maxabs": 0.0,
+   "identity_argmax_equal": true,
+   "carry_delta": 6.0625,
+   "carry_argmax_changed": false,
+   "logit_scale": 26.125
+  },
+  {
+   "cid": "q38d|m|B|L30000|SECRET|W1|j01|k1",
+   "b": 30604,
+   "identity_maxabs": 0.0,
+   "identity_argmax_equal": true,
+   "carry_delta": 5.1875,
+   "carry_argmax_changed": false,
+   "logit_scale": 25.125
+  },
+  {
+   "cid": "q38d|m|B|L30000|SECRET|W1|j01|k2",
+   "b": 30604,
+   "identity_maxabs": 0.0,
+   "identity_argmax_equal": true,
+   "carry_delta": 6.59375,
+   "carry_argmax_changed": false,
+   "logit_scale": 27.25
+  },
+  {
+   "cid": "q38d|m|B|L30000|SECRET|W1|j02|k0",
+   "b": 29730,
+   "identity_maxabs": 0.0,
+   "identity_argmax_equal": true,
+   "carry_delta": 8.0078125,
+   "carry_argmax_changed": false,
+   "logit_scale": 25.375
+  },
+  {
+   "cid": "q38d|m|B|L30000|SECRET|W1|j02|k1",
+   "b": 29729,
+   "identity_maxabs": 0.0,
+   "identity_argmax_equal": true,
+   "carry_delta": 6.0390625,
+   "carry_argmax_changed": false,
+   "logit_scale": 25.75
+  }
+ ],
+ "gate_identity": true,
+ "gate_carry": true,
+ "n": 8,
+ "precision": "bf16",
+ "model": "q38d",
+ "tol": 0.05,
+ "draw": "B",
+ "wording": "W1"
+}

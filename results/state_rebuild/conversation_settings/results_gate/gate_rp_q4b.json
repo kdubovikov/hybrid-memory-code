@@ -1,0 +1,463 @@
+{
+ "rows": [
+  {
+   "cid": "q4b|d1|L8000|Psys|LANG|fr|j00",
+   "b": 8347,
+   "identity_maxabs": 0.0,
+   "identity_argmax": true,
+   "pieces_n": 11,
+   "pieces_maxabs": 0.0,
+   "pieces_argmax": true,
+   "carry_delta": 12.251811981201172,
+   "gate_capture": [
+    {
+     "layer": 0,
+     "g_maxabs": 0.0,
+     "beta_maxabs": 1.1920928955078125e-07,
+     "state_maxabs": 0.010473251342773438,
+     "state_scale": 12.725298881530762
+    },
+    {
+     "layer": 30,
+     "g_maxabs": 0.0,
+     "beta_maxabs": 1.1920928955078125e-07,
+     "state_maxabs": 0.0009415149688720703,
+     "state_scale": 2.230196952819824
+    }
+   ],
+   "budget": {
+    "ROLE5": 755,
+    "TR5": 418,
+    "TRM": 755,
+    "PAGE128": 128,
+    "PAGEM": 520,
+    "ORACLE": 436,
+    "RAND": 754,
+    "GATE5_min": 754,
+    "GATE5_max": 754,
+    "instr_len": 18,
+    "n_win": 42
+   },
+   "cover": {
+    "ROLE5": 1.0,
+    "GATE5": {
+     "emb": 0.0,
+     "3": 0.0,
+     "7": 0.4444,
+     "11": 0.4444,
+     "15": 0.4444,
+     "19": 0.0,
+     "23": 0.0,
+     "27": 0.0
+    },
+    "RAND": 0.0,
+    "ORACLE": 1.0,
+    "PAGEM": 0.2222
+   },
+   "pos": "Psys"
+  },
+  {
+   "cid": "q4b|d1|L8000|Psys|LANG|fr|j01",
+   "b": 8257,
+   "identity_maxabs": 0.0,
+   "identity_argmax": true,
+   "pieces_n": 9,
+   "pieces_maxabs": 0.0,
+   "pieces_argmax": true,
+   "carry_delta": 12.981880187988281,
+   "gate_capture": [
+    {
+     "layer": 0,
+     "g_maxabs": 0.0,
+     "beta_maxabs": 1.1920928955078125e-07,
+     "state_maxabs": 0.011336326599121094,
+     "state_scale": 12.727371215820312
+    },
+    {
+     "layer": 30,
+     "g_maxabs": 0.0,
+     "beta_maxabs": 1.1920928955078125e-07,
+     "state_maxabs": 0.0011334419250488281,
+     "state_scale": 2.127584457397461
+    }
+   ],
+   "budget": {
+    "ROLE5": 750,
+    "TR5": 413,
+    "TRM": 750,
+    "PAGE128": 128,
+    "PAGEM": 516,
+    "ORACLE": 431,
+    "RAND": 749,
+    "GATE5_min": 749,
+    "GATE5_max": 749,
+    "instr_len": 18,
+    "n_win": 42
+   },
+   "cover": {
+    "ROLE5": 1.0,
+    "GATE5": {
+     "emb": 0.0,
+     "3": 0.0,
+     "7": 0.4444,
+     "11": 0.4444,
+     "15": 0.4444,
+     "19": 0.4444,
+     "23": 0.0,
+     "27": 0.0
+    },
+    "RAND": 0.0,
+    "ORACLE": 1.0,
+    "PAGEM": 0.2222
+   },
+   "pos": "Psys"
+  },
+  {
+   "cid": "q4b|d1|L8000|Puser1|LANG|fr|j00",
+   "b": 8362,
+   "identity_maxabs": 0.0,
+   "identity_argmax": true,
+   "pieces_n": 13,
+   "pieces_maxabs": 0.0,
+   "pieces_argmax": true,
+   "carry_delta": 11.506322860717773,
+   "gate_capture": [
+    {
+     "layer": 0,
+     "g_maxabs": 0.0,
+     "beta_maxabs": 1.1920928955078125e-07,
+     "state_maxabs": 0.010272979736328125,
+     "state_scale": 12.734079360961914
+    },
+    {
+     "layer": 30,
+     "g_maxabs": 0.0,
+     "beta_maxabs": 1.1920928955078125e-07,
+     "state_maxabs": 0.0013053268194198608,
+     "state_scale": 2.2446932792663574
+    }
+   ],
+   "budget": {
+    "ROLE5": 763,
+    "TR5": 419,
+    "TRM": 763,
+    "PAGE128": 128,
+    "PAGEM": 520,
+    "ORACLE": 441,
+    "RAND": 763,
+    "GATE5_min": 763,
+    "GATE5_max": 763,
+    "instr_len": 22,
+    "n_win": 43
+   },
+   "cover": {
+    "ROLE5": 1.0,
+    "GATE5": {
+     "emb": 0.3636,
+     "3": 0.1818,
+     "7": 0.1818,
+     "11": 0.3636,
+     "15": 0.0909,
+     "19": 0.0455,
+     "23": 0.0,
+     "27": 0.1818
+    },
+    "RAND": 0.0,
+    "ORACLE": 1.0,
+    "PAGEM": 0.0
+   },
+   "pos": "Puser1"
+  },
+  {
+   "cid": "q4b|d1|L8000|Puser1|LANG|fr|j01",
+   "b": 8272,
+   "identity_maxabs": 0.0,
+   "identity_argmax": true,
+   "pieces_n": 11,
+   "pieces_maxabs": 0.0,
+   "pieces_argmax": true,
+   "carry_delta": 12.162181854248047,
+   "gate_capture": [
+    {
+     "layer": 0,
+     "g_maxabs": 0.0,
+     "beta_maxabs": 1.1920928955078125e-07,
+     "state_maxabs": 0.010714530944824219,
+     "state_scale": 12.734149932861328
+    },
+    {
+     "layer": 30,
+     "g_maxabs": 0.0,
+     "beta_maxabs": 1.1920928955078125e-07,
+     "state_maxabs": 0.0009517669677734375,
+     "state_scale": 2.026163339614868
+    }
+   ],
+   "budget": {
+    "ROLE5": 758,
+    "TR5": 414,
+    "TRM": 758,
+    "PAGE128": 128,
+    "PAGEM": 516,
+    "ORACLE": 436,
+    "RAND": 758,
+    "GATE5_min": 758,
+    "GATE5_max": 758,
+    "instr_len": 22,
+    "n_win": 43
+   },
+   "cover": {
+    "ROLE5": 1.0,
+    "GATE5": {
+     "emb": 0.0,
+     "3": 0.1818,
+     "7": 0.1818,
+     "11": 0.3636,
+     "15": 0.0909,
+     "19": 0.4091,
+     "23": 0.0,
+     "27": 0.1818
+    },
+    "RAND": 0.0,
+    "ORACLE": 1.0,
+    "PAGEM": 0.0
+   },
+   "pos": "Puser1"
+  },
+  {
+   "cid": "q4b|d1|L8000|Pmid|LANG|fr|j00",
+   "b": 8362,
+   "identity_maxabs": 0.0,
+   "identity_argmax": true,
+   "pieces_n": 13,
+   "pieces_maxabs": 0.0,
+   "pieces_argmax": true,
+   "carry_delta": 12.007087707519531,
+   "gate_capture": [
+    {
+     "layer": 0,
+     "g_maxabs": 0.0,
+     "beta_maxabs": 1.1920928955078125e-07,
+     "state_maxabs": 0.010136604309082031,
+     "state_scale": 12.752021789550781
+    },
+    {
+     "layer": 30,
+     "g_maxabs": 0.0,
+     "beta_maxabs": 1.1920928955078125e-07,
+     "state_maxabs": 0.0010085999965667725,
+     "state_scale": 2.026789426803589
+    }
+   ],
+   "budget": {
+    "ROLE5": 763,
+    "TR5": 419,
+    "TRM": 763,
+    "PAGE128": 128,
+    "PAGEM": 520,
+    "ORACLE": 441,
+    "RAND": 763,
+    "GATE5_min": 763,
+    "GATE5_max": 763,
+    "instr_len": 22,
+    "n_win": 43
+   },
+   "cover": {
+    "ROLE5": 1.0,
+    "GATE5": {
+     "emb": 0.0,
+     "3": 0.3636,
+     "7": 0.3636,
+     "11": 0.3636,
+     "15": 0.4545,
+     "19": 0.4091,
+     "23": 0.0,
+     "27": 0.3636
+    },
+    "RAND": 0.0,
+    "ORACLE": 1.0,
+    "PAGEM": 0.0
+   },
+   "pos": "Pmid"
+  },
+  {
+   "cid": "q4b|d1|L8000|Pmid|LANG|fr|j01",
+   "b": 8272,
+   "identity_maxabs": 0.0,
+   "identity_argmax": true,
+   "pieces_n": 11,
+   "pieces_maxabs": 0.0,
+   "pieces_argmax": true,
+   "carry_delta": 12.475910186767578,
+   "gate_capture": [
+    {
+     "layer": 0,
+     "g_maxabs": 0.0,
+     "beta_maxabs": 1.1920928955078125e-07,
+     "state_maxabs": 0.010190963745117188,
+     "state_scale": 12.756443977355957
+    },
+    {
+     "layer": 30,
+     "g_maxabs": 0.0,
+     "beta_maxabs": 1.1920928955078125e-07,
+     "state_maxabs": 0.0008714795112609863,
+     "state_scale": 2.0236730575561523
+    }
+   ],
+   "budget": {
+    "ROLE5": 758,
+    "TR5": 414,
+    "TRM": 758,
+    "PAGE128": 128,
+    "PAGEM": 516,
+    "ORACLE": 436,
+    "RAND": 758,
+    "GATE5_min": 758,
+    "GATE5_max": 758,
+    "instr_len": 22,
+    "n_win": 43
+   },
+   "cover": {
+    "ROLE5": 1.0,
+    "GATE5": {
+     "emb": 0.0,
+     "3": 0.3636,
+     "7": 0.3636,
+     "11": 0.3636,
+     "15": 0.0909,
+     "19": 0.4091,
+     "23": 0.0,
+     "27": 0.3636
+    },
+    "RAND": 0.0,
+    "ORACLE": 1.0,
+    "PAGEM": 0.1364
+   },
+   "pos": "Pmid"
+  },
+  {
+   "cid": "q4b|d1|L8000|Ptool|LANG|fr|j00",
+   "b": 8339,
+   "identity_maxabs": 0.0,
+   "identity_argmax": true,
+   "pieces_n": 11,
+   "pieces_maxabs": 0.0,
+   "pieces_argmax": true,
+   "carry_delta": 4.579558372497559,
+   "gate_capture": [
+    {
+     "layer": 0,
+     "g_maxabs": 0.0,
+     "beta_maxabs": 1.1920928955078125e-07,
+     "state_maxabs": 0.010840415954589844,
+     "state_scale": 12.727121353149414
+    },
+    {
+     "layer": 30,
+     "g_maxabs": 0.0,
+     "beta_maxabs": 1.1920928955078125e-07,
+     "state_maxabs": 0.00106048583984375,
+     "state_scale": 2.161670207977295
+    }
+   ],
+   "budget": {
+    "ROLE5": 734,
+    "TR5": 417,
+    "TRM": 734,
+    "PAGE128": 128,
+    "PAGEM": 520,
+    "ORACLE": 429,
+    "RAND": 737,
+    "GATE5_min": 737,
+    "GATE5_max": 737,
+    "instr_len": 12,
+    "n_win": 40
+   },
+   "cover": {
+    "ROLE5": 0.0,
+    "GATE5": {
+     "emb": 0.0,
+     "3": 0.25,
+     "7": 0.0,
+     "11": 0.5,
+     "15": 0.0,
+     "19": 0.5,
+     "23": 0.0,
+     "27": 0.0
+    },
+    "RAND": 0.0,
+    "ORACLE": 1.0,
+    "PAGEM": 0.0
+   },
+   "pos": "Ptool"
+  },
+  {
+   "cid": "q4b|d1|L8000|Ptool|LANG|fr|j01",
+   "b": 8249,
+   "identity_maxabs": 0.0,
+   "identity_argmax": true,
+   "pieces_n": 9,
+   "pieces_maxabs": 0.0,
+   "pieces_argmax": true,
+   "carry_delta": 7.254900932312012,
+   "gate_capture": [
+    {
+     "layer": 0,
+     "g_maxabs": 0.0,
+     "beta_maxabs": 1.1920928955078125e-07,
+     "state_maxabs": 0.009999275207519531,
+     "state_scale": 12.72314167022705
+    },
+    {
+     "layer": 30,
+     "g_maxabs": 0.0,
+     "beta_maxabs": 1.1920928955078125e-07,
+     "state_maxabs": 0.001785367727279663,
+     "state_scale": 2.1039273738861084
+    }
+   ],
+   "budget": {
+    "ROLE5": 730,
+    "TR5": 413,
+    "TRM": 730,
+    "PAGE128": 128,
+    "PAGEM": 512,
+    "ORACLE": 425,
+    "RAND": 733,
+    "GATE5_min": 733,
+    "GATE5_max": 733,
+    "instr_len": 12,
+    "n_win": 40
+   },
+   "cover": {
+    "ROLE5": 0.0,
+    "GATE5": {
+     "emb": 0.0,
+     "3": 0.3333,
+     "7": 0.6667,
+     "11": 0.5,
+     "15": 0.0,
+     "19": 0.5,
+     "23": 0.0,
+     "27": 0.5
+    },
+    "RAND": 0.0,
+    "ORACLE": 1.0,
+    "PAGEM": 0.0
+   },
+   "pos": "Ptool"
+  }
+ ],
+ "ok": {
+  "identity": true,
+  "pieces": true,
+  "carry": true,
+  "gate_g_beta": true,
+  "gate_state": false,
+  "budgets": true
+ },
+ "all_ok": false,
+ "n": 8,
+ "precision": "fp32"
+}

@@ -1,0 +1,245 @@
+{
+ "note": "24 natural-text contexts from the Z6 wiki / fiction files (scripts/exp/pub28_z6_data; fiction slices are <= 1800 chars so no fiction at 600 tokens). Dev items 0-3 of each file skipped. Halves A/B matched on length and source (12 each). n_tokens counted with the Qwen3.5-4B tokenizer.",
+ "contexts": [
+  {
+   "source": "wiki",
+   "title": "Dra\u017ea Mihailovi\u0107",
+   "target_tokens": 50,
+   "text": "Dragoljub \"Dra\u017ea\" Mihailovi\u0107 (; 27 April 1893\u00a0\u2013 17 July 1946) was a Yugoslav Serb general during World War II.",
+   "n_tokens": 45,
+   "k": 0,
+   "half": "A",
+   "id": "c00"
+  },
+  {
+   "source": "wiki",
+   "title": "Metoclopramide",
+   "target_tokens": 50,
+   "text": "Metoclopramide is a medication used for stomach and esophageal problems. It is commonly used to treat and prevent nausea and vomiting, to help with emptying of the stomach in people with delayed stomach emptying, and to help with",
+   "n_tokens": 49,
+   "k": 1,
+   "half": "B",
+   "id": "c01"
+  },
+  {
+   "source": "wiki",
+   "title": "James Ellroy",
+   "target_tokens": 50,
+   "text": "Lee Earle \"James\" Ellroy (born March 4, 1948) is an American crime fiction writer and essayist. Ellroy has become known for a telegrammatic prose style in his most recent work, wherein he frequently",
+   "n_tokens": 50,
+   "k": 2,
+   "half": "A",
+   "id": "c02"
+  },
+  {
+   "source": "wiki",
+   "title": "Bohermeen",
+   "target_tokens": 50,
+   "text": "Bohermeen is a Roman Catholic parish in the Irish Diocese of Meath. Its English name is a corruption of an ancient Irish language name, An B\u00f3thar M\u00edn, which meant the smooth road.",
+   "n_tokens": 43,
+   "k": 3,
+   "half": "B",
+   "id": "c03"
+  },
+  {
+   "source": "fiction",
+   "title": "pg43750-8",
+   "target_tokens": 50,
+   "text": "The discovery of metals in Britain and Ireland was, no doubt, first made by prospectors who had obtained experience in working them elsewhere. They may have simply come to exploit the country. How these men conducted their investigations is indicated by the report found in",
+   "n_tokens": 50,
+   "k": 0,
+   "half": "A",
+   "id": "c04"
+  },
+  {
+   "source": "fiction",
+   "title": "pg16424-8",
+   "target_tokens": 50,
+   "text": "It was not, then, organization, or ritual, or creed, that made the Christian Church, but oneness of purpose with Christ. In the picture of its earliest days we see it maintaining Jesus' intercourse with God by prayer; continuing to learn",
+   "n_tokens": 50,
+   "k": 1,
+   "half": "B",
+   "id": "c05"
+  },
+  {
+   "source": "fiction",
+   "title": "pg41659-8",
+   "target_tokens": 50,
+   "text": "Laughing at the idea of Ernest turning scientific cook, we sat down. The fowls gathered round us to pick up the crumbs, and the tame flamingo joined them, while Master Knips skipped about from one to the other, chattering",
+   "n_tokens": 50,
+   "k": 2,
+   "half": "A",
+   "id": "c06"
+  },
+  {
+   "source": "fiction",
+   "title": "pg42754-8",
+   "target_tokens": 50,
+   "text": "\"Running away with Marie Antoinette,\" said a second voice. And then, in a sharp, feminine treble: \"Jack, look at that thing on her shoulders! Why, it's just exactly like my----\"",
+   "n_tokens": 46,
+   "k": 3,
+   "half": "B",
+   "id": "c07"
+  },
+  {
+   "source": "wiki",
+   "title": "Norwegian Army",
+   "target_tokens": 200,
+   "text": "The Norwegian Army () is the land warfare service branch of the Norwegian Armed Forces. The Army is the oldest of the Norwegian service branches, established as a modern military organization under the command of the King of Norway in 1628. The Army participated in various continental wars during the 17th, 18th, and 19th centuries as well, both in Norway and abroad, especially in World War II (1939\u20131945). It constitutes part of the Norwegian military contribution as a charter member of the North Atlantic Treaty Organization (NATO) since 1949. History Creation of the Norwegian Army After the Kalmar War broke out in 1611, the Danish-Norwegian king, Christian IV tried to revive the leidang, with dire results. As the Norwegian peasantry had not been armed or trained in the use of arms for nearly three centuries, they were not able to fight.",
+   "n_tokens": 195,
+   "k": 0,
+   "half": "A",
+   "id": "c08"
+  },
+  {
+   "source": "wiki",
+   "title": "Cebu Pacific",
+   "target_tokens": 200,
+   "text": "Cebu Air, Inc., operating as Cebu Pacific (), is a Philippine low-cost airline based at Pasay in Metro Manila. Founded in 1988, it is Asia's oldest low-cost airline. It offers scheduled flights to both domestic and international destinations. The airline operates flights from two primary hubs in Cebu and Manila, five secondary hubs in Cagayan de Oro, Clark, Davao, Iloilo, and Kalibo, and a focus city in Zamboanga. With its low-cost business model and its extensive destination network, Cebu Pacific became the Philippines' largest airline based on number of passengers flown on domestic and international routes in 2010, overtaking rival Philippine Airlines (PAL). According to Civil Aeronautics Board data, Cebu Pacific flew 2.45 million total passengers in the first quarter of 2010, nearly 110,000 more than PAL, which carried",
+   "n_tokens": 196,
+   "k": 1,
+   "half": "B",
+   "id": "c09"
+  },
+  {
+   "source": "wiki",
+   "title": "Eastern Washington University",
+   "target_tokens": 200,
+   "text": "Eastern Washington University (EWU) is a public university in Cheney, Washington. It also offers programs at a campus in EWU Spokane at the Riverpoint Campus and other campus locations throughout the state. Founded in 1882, the university is academically divided into four colleges: the College of Arts, Humanities & Social Sciences; the College of Health Science & Public Health; the College of Professional Programs; and the College of Science, Technology, Engineering & Mathematics. History The city of Cheney, then known as Depot Springs, was surveyed in 1880 along the tracks of the Northern Pacific Railroad; expressman Benjamin Pierce Cheney was a member of that railroad's board of directors. Officials renamed the city for Cheney by October 1880, prompting him to donate $10,000 to establish the Benjamin P. Cheney Academy in 1882 on an  site at present-day Showalter Hall.",
+   "n_tokens": 190,
+   "k": 2,
+   "half": "A",
+   "id": "c10"
+  },
+  {
+   "source": "wiki",
+   "title": "UBC Thunderbirds",
+   "target_tokens": 200,
+   "text": "The UBC Thunderbirds are the athletic teams that represent the University of British Columbia in the University Endowment Lands just outside the city limits of Vancouver, British Columbia, Canada. In Canadian intercollegiate competition, the Thunderbirds are the most successful athletic program both regionally in the Canada West Universities Athletic Association, and nationally in U Sports, winning 112 national titles. UBC has won an additional 20 national titles competing in the National Association of Intercollegiate Athletics against collegiate competition from the United States and 38 national titles in sports that compete in independent competitions. Teams Across 15 varsity sport disciplines, UBC fields 26 teams overall; notably, 13 of which compete in U Sports, eight in the American collegiate NAIA, and five of which are independent of these governing organizations: U Sports Basketball (m/w) Field Hockey (w) Football (m) Ice Hockey (m/w) Rugby (w) Soccer",
+   "n_tokens": 197,
+   "k": 3,
+   "half": "B",
+   "id": "c11"
+  },
+  {
+   "source": "fiction",
+   "title": "pg47832-8",
+   "target_tokens": 200,
+   "text": "One man, turning to his fellow, said, in a low tone: \"If I were given my choice, I would die by fire rather than linger in the pit.\" \"Will he die there of starvation?\" asked another, \"or will he smother in the mire?\" \"If he be sentenced to be retained there till he tells what he does not know, he must die there, it matters not how.\" \"God deliver me from such a trial of my faith! I might win the crown through the sword, but a passage to everlasting life through that foul abyss--that would be past endurance.\" As Baudillas was supported through the doorway into the inner prison, he turned his head and looked at the brilliant sky above the yard wall. Then the door was shut and barred behind him. All, however, was not absolutely dark, for there was a gap, through which two fingers could be thrust, under the door, and the sun lay on the threshold and sent a faint reflection",
+   "n_tokens": 200,
+   "k": 0,
+   "half": "A",
+   "id": "c12"
+  },
+  {
+   "source": "fiction",
+   "title": "pg33300-8",
+   "target_tokens": 200,
+   "text": "\"What was happening to you, child? Sudden terror seized me. What was going on?\" Mary went up to the bed without looking at J\u00f6rgen. She knelt down and put her arm round her old friend's neck. \"Oh, Aunt Eva!\" she said, and laid her head on the old lady's breast. Presently she began to cry. \"What is it? What is it? What is making you so unhappy?\" moaned Mrs. Dawes, stroking the beautiful hair. At last Mary looked up. J\u00f6rgen Thiis had gone; but she still kept silence. \"I have never felt like that,\" began Mrs. Dawes again, \"except when something dreadful was happening.\" Mary kept silence. \"Had J\u00f6rgen Thiis anything to do with it?\" Mary gave her a look. \"Ah! that is what I feared.",
+   "n_tokens": 175,
+   "k": 1,
+   "half": "B",
+   "id": "c13"
+  },
+  {
+   "source": "fiction",
+   "title": "pg23987-8",
+   "target_tokens": 200,
+   "text": "\"Well, I guess you'll know better than to lift a baby by the arm another time,\" the doctor said, with a kindly smile into Elizabeth's tired face. \"Is it your sister?\" \"No--hers.\" Elizabeth indicated Peggy, who twisted her bare feet nervously one over the other as the doctor looked her over. \"They live at Slabtown,\" Elizabeth added. \"O--at Slabtown. And where do you live?\" \"I'm--we,\" Elizabeth's gesture included Olga, \"we are at the camp.\" \"And how came you mixed up in this business?\" The doctor meant to know all about the affair now. When Elizabeth had told him, he looked at her curiously. \"And so you lugged that heavy child all the way down here?\" he said. \"Olga wanted to carry her, but the baby wouldn't let her--and she was crying, so----\" Elizabeth's voice trailed off into silence.",
+   "n_tokens": 195,
+   "k": 2,
+   "half": "A",
+   "id": "c14"
+  },
+  {
+   "source": "fiction",
+   "title": "pg41804-8",
+   "target_tokens": 200,
+   "text": "\"And,\" said Sir Alain, \"as thou valuest thine own life, or the future health of thy repentant soul, have a care of the little Alice in the affray.\" John laid his right hand upon his breast, and bowed lowly. Following him almost to the door of the room our kind-hearted lord abbat said, \"Still there is one thought that doth spoil my present hope and joy: thou mayest fail in thine enterprise, and if thou art but suspected thou wilt be murthered by that bloody Wolf. Bethink thee, my son! Peradventure it may be better that thou stayest in safety where thou art, and that we leave this vile castellum to be reduced by regular siege at some future day.\" \"My lord and father,\" said John, dropping on his knee, and kissing the abbat's hand, \"should I die in the attempt to perform a good deed, thou wilt have prayers and masses said for me.",
+   "n_tokens": 199,
+   "k": 3,
+   "half": "B",
+   "id": "c15"
+  },
+  {
+   "source": "wiki",
+   "title": "Panoramic photography",
+   "target_tokens": 600,
+   "text": "Panoramic photography is a technique of photography, using specialized equipment or software, that captures images with horizontally elongated fields of view. It is sometimes known as wide format photography. The term has also been applied to a photograph that is cropped to a relatively wide aspect ratio, like the familiar letterbox format in wide-screen video. While there is no formal division between \"wide-angle\" and \"panoramic\" photography, \"wide-angle\" normally refers to a type of lens, but using this lens type does not necessarily make an image a panorama. An image made with an ultra wide-angle fisheye lens covering the normal film frame of 1:1.33 is not automatically considered to be a panorama. An image showing a field of view approximating, or greater than, that of the human eye \u2013 about 160\u00b0 by 75\u00b0 \u2013 may be termed panoramic. This generally means it has an aspect ratio of 2:1 or larger, the image being at least twice as wide as it is high. The resulting images take the form of a wide strip. Some panoramic images have aspect ratios of 4:1 and sometimes 10:1, covering fields of view of up to 360 degrees. Both the aspect ratio and coverage of field are important factors in defining a true panoramic image. Photo-finishers and manufacturers of Advanced Photo System (APS) cameras use the word \"panoramic\" to define any print format with a wide aspect ratio, not necessarily photos that encompass a large field of view. History The device of the panorama existed in painting, particularly in murals as early as 20 A.D. in those found in Pompeii, as a means of generating an immersive 'panoptic' experience of a vista, long before the advent of photography. In the century prior to the advent of photography, and from 1787, with the work of Robert Barker, it reached a pinnacle of development in which whole buildings were constructed to house 360\u00b0 panoramas, and even incorporated lighting effects and moving elements. Indeed, the careers of one of the inventors of photography, Daguerre, began in the production of popular panoramas and dioramas. The idea and longing to create a detailed cityscape without a paintbrush, inspired Friedrich von Marten. von Marten created panoramic daguerreotype by using a special panoramic camera that he created himself. The camera could capture a broad view on a single daguerreotype plate. In complete and vivid detail, a cityscape is laid out before the viewer. The development of panoramic cameras was a logical extension of the nineteenth-century fad for the panorama.",
+   "n_tokens": 547,
+   "k": 0,
+   "half": "A",
+   "id": "c16"
+  },
+  {
+   "source": "wiki",
+   "title": "Jimmy Yang",
+   "target_tokens": 600,
+   "text": "James Carson Yun (born May 13, 1981) is an American professional wrestler and actor. He is best known for his appearances with World Championship Wrestling and the World Wrestling Federation/World Wrestling Entertainment in the late 1990s and 2000s under the ring names Jimmy Yang, Akio and Jimmy Wang Yang. Yun was trained in the Power Plant, the World Championship Wrestling farm territory. He worked in WCW until its closure in 2001. During the following years, he worked for several promotions. In the United States, he worked with NWA Total Nonstop Action (where he was part of the promotion's first match) or Ring of Honor, but most notably with World Wrestling Entertainment, where he had three different stints from 2001 to 2002, 2003 to 2005 and 2006 to 2010. During his last stint, he wrestled as Jimmy Wang Yang, an Asian-American cowboy and redneck. He also starred in All Japan Pro Wrestling, where he won the World's Strongest Junior Tag League in 2002 with Kaz Hayashi and the Junior League in 2010. Early life Yun was born in Hollywood, California, to a German mother, and a Korean father. His father was in the U.S. Army, stationed in Germany, where he met Yun's mother. He grew up in Austell, Georgia, and has three sisters and one brother. Professional wrestling career World Championship Wrestling (1999\u20132001) In June 1999, Yun signed with World Championship Wrestling, making his WCW television debut in January 2000 under the ring name \"Jimmy Yang\". He was originally a part of the Jung Dragons faction along with Jamie-San and Kaz Hayashi. They were brought into WCW by Jimmy Hart to feud with 3 Count, another faction. They made their pay-per-view debut at New Blood Rising, losing a ladder match to 3 Count. They added a manager, Leia Meow, and continued the feud with 3 Count, until, in late 2000, Jamie-San unmasked and left the group, becoming known as Jamie Knoble and forming a tag team with former 3 Count member Evan Karagias. The team of Hayashi and Yang feuded with Knoble and Karagias until the WWF purchased WCW. World Wrestling Federation (2001) In March 2001, the World Wrestling Federation acquired Yun's contract and assigned him to the company's Heartland Wrestling Association developmental territory, but he was released in December 2001.",
+   "n_tokens": 566,
+   "k": 1,
+   "half": "B",
+   "id": "c17"
+  },
+  {
+   "source": "wiki",
+   "title": "American Indian Wars",
+   "target_tokens": 600,
+   "text": "The American Indian Wars, also known as the American Frontier Wars, and the Indian Wars, were fought by European governments and colonists in North America, and later by the United States government and American settlers, against various American Indian tribes. These conflicts occurred in the United States from the time of the earliest colonial settlements in the 17th century until the end of the 19th century. The various wars resulted from a wide variety of factors, the most common being the desire of settlers and governments for Indian tribes' lands. The European powers and their colonies also enlisted allied Indian tribes to help them conduct warfare against each other's colonial settlements. After the American Revolution, many conflicts were local to specific states or regions and frequently involved disputes over land use; some entailed cycles of violent reprisal. As settlers spread westward across the United States after 1780, armed conflicts increased in size, duration, and intensity between settlers and various Indian tribes. The climax came in the War of 1812, when major Indian coalitions in the U.S. Midwest and the U.S. South fought against the United States and lost. Conflict with settlers became less common and was usually resolved by treaties between the federal government and specific tribes, which often required the tribes to sell or surrender land to the United States. These treaties were frequently broken by the U.S. government. The Indian Removal Act of 1830 authorized the U.S. government to force Indian tribes to move from east of the Mississippi River to the west on the American frontier, especially to Indian Territory which became Oklahoma. As settlers expanded onto the Great Plains and the Western United States, the nomadic and semi-nomadic Indian tribes of those regions were forced to relocate to reservations. Indian tribes and coalitions often won battles with the encroaching settlers and soldiers, but their numbers were too few and their resources too limited to win more than temporary victories and concessions from the U.S. and other countries that colonized areas that had composed the modern-day borders of the U.S. Colonial periods (1609\u20131774) The colonization of North America by English, Spanish, French, Russian and Dutch was resisted by some Indian tribes and assisted by other tribes. Wars and other armed conflicts in the 17th and 18th centuries included: Beaver Wars (1609\u20131701) between the Iroquois and the French, who allied with the Algonquians Anglo-Powhatan Wars (1610\u201314, 1622\u201332, 1644\u201346), including the 1622 Jamestown Massacre, between English colonists and the Powhatan Confederacy in the Colony of Virginia Pequot War of 1636\u201338 between the Pequot tribe and colonists from the Massachusetts Bay Colony and Connecticut Colony and allied tribes Kieft's",
+   "n_tokens": 600,
+   "k": 2,
+   "half": "A",
+   "id": "c18"
+  },
+  {
+   "source": "wiki",
+   "title": "Armenian Soviet Socialist Republic",
+   "target_tokens": 600,
+   "text": "The Armenian Soviet Socialist Republic, also known as Soviet Armenia, or simply Armenia, was one of the constituent republics of the Soviet Union, located in the Caucasus region of Eurasia. Soviet Armenia bordered the Soviet Republics of Azerbaijan and Georgia and the independent states of Iran and Turkey. The capital of the republic was Yerevan and it contained thirty-seven districts (raions). Other major cities in the ArmSSR included Leninakan, Kirovakan, Hrazdan, Etchmiadzin, and Kapan. The republic was governed by Communist Party of Armenia, a branch of the main Communist Party of the Soviet Union. Soviet Armenia was established on 2 December 1920, with the Sovietization of the short-lived First Republic of Armenia. Consequently, historians often refer to it as the Second Republic of Armenia. It became part of the Transcaucasian SFSR, along with neighboring Georgia and Azerbaijan, which comprised one of the four founding republics of the USSR. When the TSFSR was dissolved in 1936, Armenia became a full republic of the Soviet Union. As part of the Soviet Union, Armenia initially experienced stabilization under the administration of Alexander Miasnikian during Lenin's New Economic Policy (NEP). During its seventy-one year history, the republic was transformed from a largely agricultural hinterland to an important industrial production center, while its population almost quadrupled from around 880,000 in 1926 to 3.3 million in 1989 due to natural growth and large-scale influx of Armenian genocide survivors and their descendants. Soviet Armenia suffered during the Great Purge of Joseph Stalin, but contributed significantly to the Soviet victory in the Great Patriotic War of World War II. After the death of Stalin, Armenia experienced a new period of liberalization during the Khrushchev Thaw. Following the Brezhnev era, Mikhail Gorbachev's reforms of glasnost and perestroika led to the rise of the Karabakh movement. The republic declared \"state sovereignty\" on 23 August 1990, boycotted the March 1991 referendum on the New Union Treaty, and on 21 September 1991, held a successful independence referendum. It was recognized on 26 December 1991 with the dissolution of the Soviet Union, although the republic's 1978 Soviet constitution remained in effect with major amendments until 5 July 1995 when the new Armenian constitution was adopted via referendum. Formal name Following the Sovietization of Armenia, the republic became officially known as the Socialist Soviet Republic of Armenia. After the dissolution of the TSFSR in 1936, the name was changed to the Armenian Soviet Socialist Republic, which was used until 1991.",
+   "n_tokens": 586,
+   "k": 3,
+   "half": "B",
+   "id": "c19"
+  },
+  {
+   "source": "wiki",
+   "title": "Metropolitan Transportation Authority",
+   "target_tokens": 600,
+   "text": "The Metropolitan Transportation Authority (MTA) is a public benefit corporation responsible for public transportation in the New York City metropolitan area of the U.S. state of New York. The MTA is the largest public transit authority in North America, serving 12 counties in Downstate New York, along with two counties in southwestern Connecticut under contract to the Connecticut Department of Transportation, carrying over 11 million passengers on an average weekday systemwide, and over 850,000 vehicles on its seven toll bridges and two tunnels per weekday. History Founding In February 1965, New York Governor Nelson Rockefeller suggested that the New York State Legislature create an authority to purchase, operate, and modernize the Long Island Rail Road (LIRR). The LIRR, then a subsidiary of the Pennsylvania Railroad (PRR), had been operating under bankruptcy protection since 1949. The proposed authority would also have the power to make contracts or arrangements with other commuter railroad operators in the New York City area. On June 1, 1965, the legislature chartered the Metropolitan Commuter Transportation Authority (MCTA) to take over the operations of the LIRR. Governor Rockefeller appointed his top aide, Dr. William J. Ronan, as chairman and chief executive officer of the MCTA. In June 1965, the state finalized an agreement to buy the LIRR from the PRR for $65 million. The MCTA made a down payment of $10 million for the LIRR in December 1965, and it completed the rest of the payment the next month. In February 1965, Rockefeller and Connecticut Governor John N. Dempsey jointly suggested that operations of the New Haven Line, the New Haven Railroad's struggling commuter rail operation, be transferred to the New York Central Railroad as part of a plan to prevent the New Haven Railroad from going bankrupt. If the operational merger occurred, the proposed MCTA and the existing Connecticut Transportation Authority would contract with New York Central to operate the New Haven Line to Grand Central Terminal. A September 1965 joint report from both agencies, recommended that the line be leased to New York Central for 99 years, with the MCTA and CTA acting as agents for both states. In October 1965, the MCTA found that the New Haven Line's stations and infrastructure were even more decrepit than those of the LIRR. The New Haven Railroad's trustees initially opposed New York Central's takeover of the New Haven Line, as they felt that the $140 million offer for the New Haven Line was too low. After some discussion, the trustees decided to continue operating the New Haven Line until June 1967.",
+   "n_tokens": 567,
+   "k": 4,
+   "half": "A",
+   "id": "c20"
+  },
+  {
+   "source": "wiki",
+   "title": "Utility cycling",
+   "target_tokens": 600,
+   "text": "Utility cycling encompasses any cycling done simply as a means of transport rather than as a sport or leisure activity. It is the original and most common type of cycling in the world. Cycling mobility is one of the various types of private transport and a major part of individual mobility. Overview Utility or \"transportational\" cycling generally involves traveling short and medium distances (several kilometres, not uncommonly 3\u201315 kilometres one way, or somewhat longer), often in an urban environment. It includes commuting (i.e. going to work, school or university), going shopping and running errands, as well as heading out to see friends and family or for other social activities. It also includes economic activity such as the delivering of goods or services. In cities, the bicycle courier is often a familiar feature, and cargo bikes are capable of competing with trucks and vans particularly where many small deliveries are required, especially in congested areas. Velotaxis can also provide a public transport service like buses and taxicabs. Utility cycling is known to have several social and economic benefits. Policies that encourage utility cycling have been proposed and implemented for reasons including: improved public health, individual health and employers' profits a reduction in traffic congestion and air pollution, improvements in road traffic safety, improved quality of life, improved mobility and social inclusiveness, and benefits to child development. In the Chinese city of Beijing alone, there are an estimated four million bicycles in use (it has been estimated that in the early-1980s there were approximately 500 million cyclists in China). As of 2000, there were an estimated 80 million bicycles in Japan, accounting for 17% of commuter trips, and in the Netherlands, 27% of all trips are made by bicycle. Cycling has been considered Cycling mobility can be contrasted with mass automobility for which it is an immediate competitor in cities and for shorter distances. Cities are a hotbed for experimenting with new bicycle-based forms of mobility like bicycle sharing, electric bicycles and transport of bulky goods with cargo bikes. After decades of relative stagnation in bicycle development, new technologies and materials are tried to further improve upon the environmental footprint of the bicycle. Even though it is recognized that cycling - the one foremost active mobility besides walking - is the most sustainable kind of mobility and means of transportation, in some countries, cycling is still the mode of transport for the poor; in  others, cycling is seen fit only for leisure purposes. In a 2010 document requested by the European Parliament Committee on Transport and Tourism that mobility not only entails the ability to travel, but also encompasses, more importantly, the possibility for the traveller to decide when and where to travel. In terms of this flexibility and cost, bicycles rank among the top choices for shorter distances, up to several kilometers. History The development of the safety bicycle was arguably the most important change in the history of the bicycle.",
+   "n_tokens": 594,
+   "k": 5,
+   "half": "B",
+   "id": "c21"
+  },
+  {
+   "source": "wiki",
+   "title": "Radomsko",
+   "target_tokens": 600,
+   "text": "Radomsko  is a city in southern Poland with 44,700 inhabitants (2021). It is situated on the Radomka river in the \u0141\u00f3d\u017a Voivodeship (since 1999), having previously been in Piotrk\u00f3w Trybunalski Voivodeship (1975\u20131998). It is the county seat of Radomsko county. History Radomsko dates back to the 11th century. The oldest known mention of Radomsko comes from a document of Konrad I of Masovia from 1243. It received town privileges from Duke Leszek II the Black of Sieradz in 1266. During the times of fragmentation of Piast-ruled Poland, it was part of the Seniorate Province and Duchy of Sieradz, and afterwards it was a royal town of the Polish Crown, administratively located in the Sieradz Voivodeship in the Greater Poland Province of the Polish Crown. In 1288, Duke Leszek II the Black brought Franciscans to the town, and in 1328, King Ladislaus the Short funded the construction of the Gothic Franciscan church. In 1382 and 1384, congresses of Polish nobility were held in Radomsko, during which Princess Jadwiga of Poland was chosen as Queen of Poland as the country's first female monarch. It was probably Radomsko where an agreement was concluded under which the future king of Poland W\u0142adys\u0142aw II Jagie\u0142\u0142o married Jadwiga, hence founding the Jagiellonian dynasty. Nowadays, Queen Jadwiga is considered the patron saint of Radomsko. The town developed under the patronage of the Jagiellonian dynasty, and was granted important trade and tax privileges by Kings W\u0142adys\u0142aw II Jagie\u0142\u0142o in 1427 and Sigismund II Augustus in 1549 and 1552. In 1793 as a consequence of the Second Partition of Poland the town became part of the Kingdom of Prussia. In 1807 it became part of the Polish Duchy of Warsaw, then in 1815 part of Congress Poland within the Russian Empire. In 1846 the section of the Warsaw\u2013Vienna railway that ran through the town opened, providing a railway connection to Warsaw. Inhabitants took part in the November and January uprisings against Russia. One of the first battles of the Polish January Uprising in the region took place in Radomsko on January 24, 1863. Further clashes between Polish insurgents and Russian troops took place in Radomsko on March 14 and June 24, 1863.",
+   "n_tokens": 592,
+   "k": 6,
+   "half": "A",
+   "id": "c22"
+  },
+  {
+   "source": "wiki",
+   "title": "Maurice Rose",
+   "target_tokens": 600,
+   "text": "Maurice Rose (November 26, 1899 \u2013 March 30, 1945) was a career officer in the United States Army who attained the rank of major general. A veteran of World War I and World War II, Rose was commanding the 3rd Armored Division when he was killed in action in Germany during the closing days of the war. The son and grandson of rabbis from Poland, Rose was at the time the highest-ranking Jew in the U.S. Army, though he was not especially religious, did not publicize his faith, and claimed in his Army records to be Protestant. He was also the highest-ranking American killed by enemy fire during World War II in the European Theater of Operations. Rose was married twice and had two sons. The 3rd Armored Division's official history of World War II memorialized Rose by stating \"He was over six feet tall, erect, dark haired, and had finely chiseled features. He was firm and prompt of decision, brooking no interference by man, events or conditions in order to destroy the enemy.\" Early life Rose was born in Middletown, Connecticut on November 26, 1899, the son of Rabbi Samuel Rose and Katherin \"Katy\" (Bronowitz) Rose. In 1902, the Rose family relocated to Denver, Colorado, where Rose was raised and educated. He attended East High School, where he was editor of the school newspaper and graduated with honors in 1916. His desire for a military career became well known among his classmates; in the school yearbook, a cartoon illustrating the newspaper staff depicted him carrying a rifle. Rose lied about his age to enlist in the Colorado National Guard as a private after graduating from high school in 1916, hoping to serve in the Pancho Villa Expedition. He was discharged six weeks later when his commander was informed that he was underage. Start of military career Rose worked for a year in a meatpacking plant where one of his brothers was employed, and enlisted again in 1917 after he obtained his parents' permission. Rose was soon selected for officer training, and falsely claimed to have been born in 1895 so that he would appear to meet the minimum required age of twenty-one. After graduating from Officer Candidate School (OCS) at Fort Riley, Kansas, in August 1917, four months after the American entry into World War I, Rose was commissioned as a Reserve second lieutenant of Infantry. World War I Rose was assigned to command a platoon in the 353rd Infantry Regiment, a unit of the 89th Division. The division was organized and trained at Camp Funston to prepare for service in France, and in December 1917 he was promoted to temporary first lieutenant.",
+   "n_tokens": 587,
+   "k": 7,
+   "half": "B",
+   "id": "c23"
+  }
+ ]
+}

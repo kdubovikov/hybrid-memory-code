@@ -1,0 +1,73 @@
+{
+ "model": "q27b",
+ "precision": "bf16",
+ "rows": [
+  {
+   "cid": "q27b|d1|L8000|LANG|fr|j00",
+   "b": 7886,
+   "k5": 395,
+   "S_rel_mean": 0.5390470580508312,
+   "S_rel_first_third": 0.42594656348228455,
+   "S_rel_last_third": 0.6296754144132137,
+   "S_rel_max": 0.8388379812240601,
+   "conv_rel_mean": 0.03873295389348641,
+   "zero_S_rel_mean": 1.0,
+   "tr5_vs_full_logit_maxabs": 5.0,
+   "zero_vs_full_logit_maxabs": 11.890625,
+   "first_token_differs_tr5": false
+  },
+  {
+   "cid": "q27b|d1|L8000|LANG|fr|j01",
+   "b": 8004,
+   "k5": 401,
+   "S_rel_mean": 0.6446977443993092,
+   "S_rel_first_third": 0.5243101101368666,
+   "S_rel_last_third": 0.7273640669882298,
+   "S_rel_max": 0.907436192035675,
+   "conv_rel_mean": 0.05513948178850114,
+   "zero_S_rel_mean": 1.0,
+   "tr5_vs_full_logit_maxabs": 3.46875,
+   "zero_vs_full_logit_maxabs": 12.3125,
+   "first_token_differs_tr5": false
+  },
+  {
+   "cid": "q27b|d1|L8000|LANG|fr|j02",
+   "b": 7869,
+   "k5": 394,
+   "S_rel_mean": 0.5416827217365304,
+   "S_rel_first_third": 0.43175471760332584,
+   "S_rel_last_third": 0.6470503844320774,
+   "S_rel_max": 0.8784446120262146,
+   "conv_rel_mean": 0.0306083942996338,
+   "zero_S_rel_mean": 1.0,
+   "tr5_vs_full_logit_maxabs": 2.53125,
+   "zero_vs_full_logit_maxabs": 12.078125,
+   "first_token_differs_tr5": false
+  },
+  {
+   "cid": "q27b|d1|L8000|LANG|fr|j03",
+   "b": 7960,
+   "k5": 398,
+   "S_rel_mean": 0.6269226546088854,
+   "S_rel_first_third": 0.47846260853111744,
+   "S_rel_last_third": 0.7349092178046703,
+   "S_rel_max": 0.8880475163459778,
+   "conv_rel_mean": 0.04554034067162623,
+   "zero_S_rel_mean": 1.0,
+   "tr5_vs_full_logit_maxabs": 3.8125,
+   "zero_vs_full_logit_maxabs": 11.015625,
+   "first_token_differs_tr5": false
+  }
+ ],
+ "n_lin_layers": 48,
+ "mean": {
+  "S_rel_mean": 0.588087544698889,
+  "S_rel_first_third": 0.4651184999383986,
+  "S_rel_last_third": 0.6847497709095478,
+  "S_rel_max": 0.8781915754079819,
+  "conv_rel_mean": 0.0425052926633119,
+  "zero_S_rel_mean": 1.0,
+  "tr5_vs_full_logit_maxabs": 3.703125,
+  "zero_vs_full_logit_maxabs": 11.82421875
+ }
+}

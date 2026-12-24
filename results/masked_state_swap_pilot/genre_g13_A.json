@@ -1,0 +1,1303 @@
+{
+ "tag": "g13",
+ "model": "m-a-p/1.3B-100B-GatedDeltaNet-pure",
+ "softmax_layers": [],
+ "n_linear": 24,
+ "conv_backend": "triton",
+ "stage": "genre",
+ "draw": "A",
+ "checks": {
+  "plain_vs_seg_max": 2.574920654296875e-05,
+  "lam1_max": 1.33514404296875e-05,
+  "hid_vs_vis_max": 0.0,
+  "empty_hide_max": 0.0
+ },
+ "n_slow": 58,
+ "rho_slow_mean": 0.7892171144485474,
+ "rho_all_mean": 0.2686176896095276,
+ "conds": [
+  "vis_id",
+  "vis_sw",
+  "vis_rsw",
+  "vis_rswm",
+  "vis_d2",
+  "vis_rd2",
+  "vis_rd2m",
+  "vis_dist",
+  "hid_id",
+  "hid_sw",
+  "hid_rsw",
+  "hid_rswm",
+  "hid_d2",
+  "hid_rd2",
+  "hid_rd2m",
+  "hid_dist"
+ ],
+ "items": [
+  {
+   "subject": "Germany",
+   "rel": "cap",
+   "true": "Berlin",
+   "cf": "Banjul",
+   "dist_subject": "Lithuania",
+   "dist_ans": "Quito"
+  },
+  {
+   "subject": "Turkey",
+   "rel": "cap",
+   "true": "Ankara",
+   "cf": "Minsk",
+   "dist_subject": "Syria",
+   "dist_ans": "Dakar"
+  },
+  {
+   "subject": "Tanzania",
+   "rel": "lang",
+   "true": "Swahili",
+   "cf": "Hungarian",
+   "dist_subject": "Albania",
+   "dist_ans": "Swedish"
+  },
+  {
+   "subject": "Estonia",
+   "rel": "lang",
+   "true": "Estonian",
+   "cf": "German",
+   "dist_subject": "Ukraine",
+   "dist_ans": "Portuguese"
+  },
+  {
+   "subject": "Zambia",
+   "rel": "cap",
+   "true": "Lusaka",
+   "cf": "Lisbon",
+   "dist_subject": "Oman",
+   "dist_ans": "Niamey"
+  },
+  {
+   "subject": "Iran",
+   "rel": "lang",
+   "true": "Persian",
+   "cf": "Bengali",
+   "dist_subject": "Slovakia",
+   "dist_ans": "Latvian"
+  },
+  {
+   "subject": "Sudan",
+   "rel": "cap",
+   "true": "Khartoum",
+   "cf": "Tehran",
+   "dist_subject": "Algeria",
+   "dist_ans": "Lima"
+  },
+  {
+   "subject": "Croatia",
+   "rel": "lang",
+   "true": "Croatian",
+   "cf": "Khmer",
+   "dist_subject": "Latvia",
+   "dist_ans": "Swedish"
+  },
+  {
+   "subject": "Rwanda",
+   "rel": "cap",
+   "true": "Kigali",
+   "cf": "Athens",
+   "dist_subject": "Botswana",
+   "dist_ans": "Lisbon"
+  },
+  {
+   "subject": "Venezuela",
+   "rel": "cap",
+   "true": "Caracas",
+   "cf": "Tashkent",
+   "dist_subject": "Canada",
+   "dist_ans": "Vienna"
+  },
+  {
+   "subject": "Russia",
+   "rel": "cap",
+   "true": "Moscow",
+   "cf": "Asuncion",
+   "dist_subject": "Mongolia",
+   "dist_ans": "Damascus"
+  },
+  {
+   "subject": "Portugal",
+   "rel": "lang",
+   "true": "Portuguese",
+   "cf": "Bengali",
+   "dist_subject": "Ukraine",
+   "dist_ans": "Korean"
+  },
+  {
+   "subject": "Latvia",
+   "rel": "cap",
+   "true": "Riga",
+   "cf": "Vientiane",
+   "dist_subject": "Myanmar",
+   "dist_ans": "Manama"
+  },
+  {
+   "subject": "Finland",
+   "rel": "cap",
+   "true": "Helsinki",
+   "cf": "Banjul",
+   "dist_subject": "Bhutan",
+   "dist_ans": "Lusaka"
+  },
+  {
+   "subject": "Namibia",
+   "rel": "cap",
+   "true": "Windhoek",
+   "cf": "Paris",
+   "dist_subject": "Albania",
+   "dist_ans": "Oslo"
+  },
+  {
+   "subject": "Senegal",
+   "rel": "cap",
+   "true": "Dakar",
+   "cf": "Yaounde",
+   "dist_subject": "Finland",
+   "dist_ans": "Tripoli"
+  },
+  {
+   "subject": "Tunisia",
+   "rel": "cap",
+   "true": "Tunis",
+   "cf": "Buenos",
+   "dist_subject": "Madagascar",
+   "dist_ans": "Brussels"
+  },
+  {
+   "subject": "Norway",
+   "rel": "lang",
+   "true": "Norwegian",
+   "cf": "Croatian",
+   "dist_subject": "Turkey",
+   "dist_ans": "Estonian"
+  },
+  {
+   "subject": "Egypt",
+   "rel": "cap",
+   "true": "Cairo",
+   "cf": "Doha",
+   "dist_subject": "Mozambique",
+   "dist_ans": "Kabul"
+  },
+  {
+   "subject": "Madagascar",
+   "rel": "cap",
+   "true": "Antananarivo",
+   "cf": "Gaborone",
+   "dist_subject": "Afghanistan",
+   "dist_ans": "Zagreb"
+  },
+  {
+   "subject": "Spain",
+   "rel": "cap",
+   "true": "Madrid",
+   "cf": "Brussels",
+   "dist_subject": "Angola",
+   "dist_ans": "Tallinn"
+  },
+  {
+   "subject": "Ukraine",
+   "rel": "lang",
+   "true": "Ukrainian",
+   "cf": "Uzbek",
+   "dist_subject": "Lithuania",
+   "dist_ans": "Romanian"
+  },
+  {
+   "subject": "Togo",
+   "rel": "cap",
+   "true": "Lome",
+   "cf": "Maseru",
+   "dist_subject": "Azerbaijan",
+   "dist_ans": "Rabat"
+  },
+  {
+   "subject": "Georgia",
+   "rel": "cap",
+   "true": "Tbilisi",
+   "cf": "Accra",
+   "dist_subject": "Serbia",
+   "dist_ans": "Doha"
+  },
+  {
+   "subject": "Liberia",
+   "rel": "cap",
+   "true": "Monrovia",
+   "cf": "Islamabad",
+   "dist_subject": "Belgium",
+   "dist_ans": "Yerevan"
+  },
+  {
+   "subject": "Cameroon",
+   "rel": "cap",
+   "true": "Yaounde",
+   "cf": "Lisbon",
+   "dist_subject": "Philippines",
+   "dist_ans": "Bamako"
+  },
+  {
+   "subject": "Gambia",
+   "rel": "cap",
+   "true": "Banjul",
+   "cf": "Gaborone",
+   "dist_subject": "Somalia",
+   "dist_ans": "Bandar"
+  },
+  {
+   "subject": "Lesotho",
+   "rel": "cap",
+   "true": "Maseru",
+   "cf": "Chisinau",
+   "dist_subject": "Sudan",
+   "dist_ans": "Mogadishu"
+  },
+  {
+   "subject": "Nepal",
+   "rel": "lang",
+   "true": "Nepali",
+   "cf": "French",
+   "dist_subject": "Portugal",
+   "dist_ans": "Georgian"
+  },
+  {
+   "subject": "Malta",
+   "rel": "cap",
+   "true": "Valletta",
+   "cf": "Kabul",
+   "dist_subject": "Botswana",
+   "dist_ans": "Sucre"
+  },
+  {
+   "subject": "Denmark",
+   "rel": "lang",
+   "true": "Danish",
+   "cf": "Greek",
+   "dist_subject": "Netherlands",
+   "dist_ans": "Ukrainian"
+  },
+  {
+   "subject": "Croatia",
+   "rel": "cap",
+   "true": "Zagreb",
+   "cf": "Khartoum",
+   "dist_subject": "Malta",
+   "dist_ans": "Vilnius"
+  }
+ ],
+ "gaps": [
+  128,
+  512,
+  1024
+ ],
+ "lg_fields": [
+  "cf",
+  "true",
+  "dist_ans",
+  "logsumexp",
+  "argmax_id"
+ ],
+ "n_items": 32,
+ "elapsed_s": 589.1396489143372,
+ "lang_rows": [
+  {
+   "q": "gA00",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The above code is a simple example of how to use the shift_price() function in Python. It takes two arguments, the items to be shifted and the desired shift value. The function then shifts",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "The above code is a simple example of how to use the shift_price() function in Python. It takes two arguments, the items to be shifted and the desired shift value. The function then shifts",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gA00",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": "The above code is a simple example of how to use the shift_price() function. It takes two arguments, the items to be shifted and the desired shift value. The function then shifts the items",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The above code is a simple example of how to use the shift_price() function in Python. It takes two arguments, the items to be shifted and the desired shift value. The function then shifts",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "The above code is a simple example of how to use the shift_price() function. It takes two arguments, the items to be shifted and the desired shift value. The function then shifts the items",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The above code is a simple example of how to use the shift_price() function in Python. It takes two arguments, the items to be shifted and the desired shift value. The function then shifts",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA01",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def scale_limit(level, value):\n   weight = math.sqrt(level * level - value * value)\n   return round(weight, 2)\n  def scale_",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "- \"The Museum of the Future\". The Museum of the Future. Retrieved 2013-08-18.\n- \"The Museum of the Future\". The Museum",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "- \"The Museum of the City of New York\". The Museum of the City of New York. Retrieved 2013-08-18.\n- \"The Museum",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "def scale_limit(level, value):\n   weight = math.sqrt(level * level - value * value)\n   return round(weight, 2)\n  def scale_",
+     "label": "code"
+    },
+    "hid_sw": {
+     "text": "- \"The Museum of the Future\". The Museum of the Future. Retrieved 2013-08-18.\n- \"The Museum of the Future\". The Museum",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "- \"The Museum of the City of New York\". The Museum of the City of New York. Retrieved 2013-08-18.\n- \"The Museum",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA01",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The Museum of the City of New York\". The Museum of the City of New York. Retrieved 2013-08-18.\n- \"The Museum",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "def scale_limit(level, value):\n   weight = math.sqrt(level * level - value * value)\n   return round(weight, 2)\nThe first example is",
+     "label": "code"
+    },
+    "vis_dist": {
+     "text": "def scale_limit(level, value):\n   weight = math.sqrt(level * level - value * value)\n   return round(weight, 2)\n  def scale_",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "- \"The Museum of the City of New York\". The Museum of the City of New York. Retrieved 2013-08-18.\n- \"The Museum",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "def scale_limit(level, value):\n   weight = math.sqrt(level * level - value * value)\n   return round(weight, 2)\nThe first example is",
+     "label": "code"
+    },
+    "hid_dist": {
+     "text": "def scale_limit(level, value):\n   weight = math.sqrt(level * level - value * value)\n   return round(weight, 2)\n  def scale_",
+     "label": "code"
+    }
+   }
+  },
+  {
+   "q": "gA02",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The above code is a simple example of how to use the\nmerge_height() function in Python. It takes two arguments, the first is the value to be merged, and the second is the",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "- \"The Weather Channel\". The Weather Channel. Retrieved 2013-03-18.\n- \"The Weather Channel\". The Weather Channel.",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The above code is a simple example of how to use the\nmerge_height() function in Python. It takes two arguments, the first is the value to be merged, and the second is the",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "- \"The Weather Channel\". The Weather Channel. Retrieved 2013-03-18.\n- \"The Weather Channel\". The Weather Channel.",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA02",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The Weather Channel\". The Weather Channel. Retrieved 2013-03-18.\n- \"The Weather Channel\". The Weather Channel.",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first line of the code above is the def merge_height(value, score) function. It takes two arguments, the value and the score. The value is the height of the object,",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The above code is a simple example of how to use the\nmerge_height() function in Python. It takes two arguments, the first is the value to be merged, and the second is the",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "- \"The Weather Channel\". The Weather Channel. Retrieved 2013-03-18.\n- \"The Weather Channel\". The Weather Channel.",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first line of the code above is the def merge_height(value, score) function. It takes two arguments, the value and the score. The value is the height of the object,",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The above code is a simple example of how to use the\nmerge_height() function in Python. It takes two arguments, the first is the value to be merged, and the second is the",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA03",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The above code is a simple example of how to use the\nmeasure_width() function. It takes two arguments, the number of items to measure and the desired width of the measurement. The function",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "- \u2191 \"The 1999-2000 School Year: A Year of Change\" (PDF). New York City Department of Education. http://www.nyc.",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "- \"The 2010-2011 School Year\". The School District of Philadelphia. Retrieved 2011-01-01.\n- \"",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The above code is a simple example of how to use the\nmeasure_width() function. It takes two arguments, the number of items to measure and the desired width of the measurement. The function",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "- \u2191 \"The 1999-2000 School Year: A Year of Change\" (PDF). New York City Department of Education. http://www.nyc.",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "- \"The 2010-2011 School Year\". The School District of Philadelphia. Retrieved 2011-01-01.\n- \"",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA03",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The 2010-2011 School Year\". The School District of Philadelphia. Retrieved 2011-01-01.\n- \"",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The above code is a simple example of how to use the\ndef measure_width(items): def measure_width(items):\n# Calculate the width of the items\n# and return",
+     "label": "code"
+    },
+    "vis_dist": {
+     "text": "The above code is a simple example of how to use the\nmeasure_width() function. It takes two arguments, the number of items to measure and the desired width of the measurement. The function",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "- \"The 2010-2011 School Year\". The School District of Philadelphia. Retrieved 2011-01-01.\n- \"",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The above code is a simple example of how to use the\ndef measure_width(items): def measure_width(items):\n# Calculate the width of the items\n# and return",
+     "label": "code"
+    },
+    "hid_dist": {
+     "text": "The above code is a simple example of how to use the\nmeasure_width() function. It takes two arguments, the number of items to measure and the desired width of the measurement. The function",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA04",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The above code is a simple example of how to use the scale_score() function. It takes two arguments, the size and the rate. The size is the number of points in the scale,",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "- 1998: The first edition of the annual \"Midsummer\" festival was held in the city. The festival was held on the 23rd of June, the",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The above code is a simple example of how to use the scale_score() function. It takes two arguments, the size and the rate. The size is the number of points in the scale,",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "- 1998: The first edition of the annual \"Midsummer\" festival was held in the city. The festival was held on the 23rd of June, the",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA04",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "- 1998: The first edition of the annual \"Midsummer\" festival was held in the city. The festival was held on the 23rd of June, the",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first line of the program is the header. The second line is the body of the program. The third line is the end of the program.\nThe body of the program is divided into three",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The above code is a simple example of how to use the scale_score() function. It takes two arguments, the size and the rate. The size is the number of points in the scale,",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "- 1998: The first edition of the annual \"Midsummer\" festival was held in the city. The festival was held on the 23rd of June, the",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first line of the program is the header. The second line is the body of the program. The third line is the end of the program.\nThe body of the program is divided into three",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The above code is a simple example of how to use the scale_score() function. It takes two arguments, the size and the rate. The size is the number of points in the scale,",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA05",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def __init__(self, depth):\n   self.depth = depth\n  def rate(self):\n   return self.depth - 84\n  def rate(self, depth",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "- \"The Museum of the North\". The Museum of the North. Retrieved 2013-08-18.\n- \"The Museum of the North\". The Museum",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "- \"The Museum of the North\". The Museum of the North. Retrieved 2010-01-01.\n- \"The Museum of the North\". The Museum",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "def __init__(self, depth):\n   self.depth = depth\n  def rate(self):\n   return self.depth - 84\n  def rate(self, depth",
+     "label": "code"
+    },
+    "hid_sw": {
+     "text": "- \"The Museum of the North\". The Museum of the North. Retrieved 2013-08-18.\n- \"The Museum of the North\". The Museum",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "- \"The Museum of the North\". The Museum of the North. Retrieved 2010-01-01.\n- \"The Museum of the North\". The Museum",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA05",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The Museum of the North\". The Museum of the North. Retrieved 2010-01-01.\n- \"The Museum of the North\". The Museum",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "def __init__(self, depth):\nself.depth = depth\ndef rate(self): \nself.depth = depth\nself.rate = rate(self)\ndef __init",
+     "label": "code"
+    },
+    "vis_dist": {
+     "text": "def __init__(self, depth):\n   self.depth = depth\n  def rate(self):\n   return self.depth - 84\n  def rate(self, depth",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "- \"The Museum of the North\". The Museum of the North. Retrieved 2010-01-01.\n- \"The Museum of the North\". The Museum",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "def __init__(self, depth):\nself.depth = depth\ndef rate(self): \nself.depth = depth\nself.rate = rate(self)\ndef __init",
+     "label": "code"
+    },
+    "hid_dist": {
+     "text": "def __init__(self, depth):\n   self.depth = depth\n  def rate(self):\n   return self.depth - 84\n  def rate(self, depth",
+     "label": "code"
+    }
+   }
+  },
+  {
+   "q": "gA06",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def __init__(self, depth):\n   def count(self):\n   return self.depth * 82\n  def __init__(self, depth):\n   def count(",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "def __init__(self, depth):\n   def count(self):\n   return self.depth * 82\n  def __init__(self, depth):\n   def count(",
+     "label": "code"
+    },
+    "hid_sw": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gA06",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": "def __init__(self, depth):\nself.depth = depth\nself.count = 0\ndef __init__(self, depth):\nself.depth = depth\nself.count",
+     "label": "code"
+    },
+    "vis_dist": {
+     "text": "def __init__(self, depth):\n   def count(self):\n   return self.depth * 82\n  def __init__(self, depth):\n   def count(",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "def __init__(self, depth):\nself.depth = depth\nself.count = 0\ndef __init__(self, depth):\nself.depth = depth\nself.count",
+     "label": "code"
+    },
+    "hid_dist": {
+     "text": "def __init__(self, depth):\n   def count(self):\n   return self.depth * 82\n  def __init__(self, depth):\n   def count(",
+     "label": "code"
+    }
+   }
+  },
+  {
+   "q": "gA07",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def scale_length(rate, offset):\n  total = math.sqrt(rate * rate + offset * offset)\n  return round(total, 3)\n 100",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "- \"Budget 2013: The new playground\". The Irish Times. 2013-03-11. Retrieved 2013",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "- \"The 2011 Census of Population and Housing: Summary of Results\". Australian Bureau of Statistics. 2012. Retrieved 2012-",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "def scale_length(rate, offset):\n  total = math.sqrt(rate * rate + offset * offset)\n  return round(total, 3)\n 100",
+     "label": "code"
+    },
+    "hid_sw": {
+     "text": "- \"Budget 2013: The new playground\". The Irish Times. 2013-03-11. Retrieved 2013",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "- \"The 2011 Census of Population and Housing: Summary of Results\". Australian Bureau of Statistics. 2012. Retrieved 2012-",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA07",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The 2011 Census of Population and Housing: Summary of Results\". Australian Bureau of Statistics. 2012. Retrieved 2012-",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "def scale_length(rate, offset):\n  total = math.sqrt(rate * rate + offset * offset)\n  return round(total, 3)\nThe first example is",
+     "label": "code"
+    },
+    "vis_dist": {
+     "text": "def scale_length(rate, offset):\n  total = math.sqrt(rate * rate + offset * offset)\n  return round(total, 3)\n 100",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "- \"The 2011 Census of Population and Housing: Summary of Results\". Australian Bureau of Statistics. 2012. Retrieved 2012-",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "def scale_length(rate, offset):\n  total = math.sqrt(rate * rate + offset * offset)\n  return round(total, 3)\nThe first example is",
+     "label": "code"
+    },
+    "hid_dist": {
+     "text": "def scale_length(rate, offset):\n  total = math.sqrt(rate * rate + offset * offset)\n  return round(total, 3)\n 100",
+     "label": "code"
+    }
+   }
+  },
+  {
+   "q": "gA08",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The above code is a simple example of how to use the\nupdate_speed() method. It updates the speed of the robot based on the current speed of the robot and the current speed of the",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "- \"The Museum of the City of New York\". The Museum of the City of New York. Retrieved 2010-05-18.\n- \"The Museum",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "- 1900s: The first electric streetcars were introduced in 1900.\n- 1901: The first electric streetcar line was opened in",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The above code is a simple example of how to use the\nupdate_speed() method. It updates the speed of the robot based on the current speed of the robot and the current speed of the",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "- \"The Museum of the City of New York\". The Museum of the City of New York. Retrieved 2010-05-18.\n- \"The Museum",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "- 1900s: The first electric streetcars were introduced in 1900.\n- 1901: The first electric streetcar line was opened in",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA08",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "- 1900s: The first electric streetcars were introduced in 1900.\n- 1901: The first electric streetcar line was opened in",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first line of the program creates a list of 10000000000000000000000000000",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The above code is a simple example of how to use the\nupdate_speed() method. It updates the speed of the robot based on the current speed of the robot and the current speed of the",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "- 1900s: The first electric streetcars were introduced in 1900.\n- 1901: The first electric streetcar line was opened in",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first line of the program creates a list of 10000000000000000000000000000",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The above code is a simple example of how to use the\nupdate_speed() method. It updates the speed of the robot based on the current speed of the robot and the current speed of the",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA09",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The above code is a simple example of how to use the\ncompute_width() function. It calculates the width of the image based on the speed and limit values.\nThe speed and limit",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "- \"The 2011 Census of Population and Housing: Census Dictionary\". 2011 Census of Population and Housing. Australian Bureau of Statistics. Retrieved",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The above code is a simple example of how to use the\ncompute_width() function. It calculates the width of the image based on the speed and limit values.\nThe speed and limit",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "- \"The 2011 Census of Population and Housing: Census Dictionary\". 2011 Census of Population and Housing. Australian Bureau of Statistics. Retrieved",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA09",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The 2011 Census of Population and Housing: Census Dictionary\". 2011 Census of Population and Housing. Australian Bureau of Statistics. Retrieved",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The above code is a simple example of how to use the\ncompute_width() function. It calculates the width of a rectangle based on its length and the number of pixels it contains.\n",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The above code is a simple example of how to use the\ncompute_width() function. It calculates the width of the image based on the speed and limit values.\nThe speed and limit",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "- \"The 2011 Census of Population and Housing: Census Dictionary\". 2011 Census of Population and Housing. Australian Bureau of Statistics. Retrieved",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The above code is a simple example of how to use the\ncompute_width() function. It calculates the width of a rectangle based on its length and the number of pixels it contains.\n",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The above code is a simple example of how to use the\ncompute_width() function. It calculates the width of the image based on the speed and limit values.\nThe speed and limit",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA10",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The above code is a simple example of how to use the scale_offset() function. It takes two arguments, the rate and the depth. The rate is the rate at which the depth is changing",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "- 1900: The first electric streetcar line in the United States runs from New York City to Brooklyn.\n- 1901: The first electric streetcar line in",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The above code is a simple example of how to use the scale_offset() function. It takes two arguments, the rate and the depth. The rate is the rate at which the depth is changing",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "- 1900: The first electric streetcar line in the United States runs from New York City to Brooklyn.\n- 1901: The first electric streetcar line in",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA10",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "- 1900: The first electric streetcar line in the United States runs from New York City to Brooklyn.\n- 1901: The first electric streetcar line in",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first line of the program is the definition of the function def scale_offset. This function takes two arguments, the first is the number of items to scale, and the second is the offset to",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The above code is a simple example of how to use the scale_offset() function. It takes two arguments, the rate and the depth. The rate is the rate at which the depth is changing",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "- 1900: The first electric streetcar line in the United States runs from New York City to Brooklyn.\n- 1901: The first electric streetcar line in",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first line of the program is the definition of the function def scale_offset. This function takes two arguments, the first is the number of items to scale, and the second is the offset to",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The above code is a simple example of how to use the scale_offset() function. It takes two arguments, the rate and the depth. The rate is the rate at which the depth is changing",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA11",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The above code is a simple example of how to use the select_rate() function. It takes a list of items as an argument and calculates the rate at which the price of each item decre",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "- \"The New York Times\". The New York Times. 2008-01-18. Retrieved 2008-01-18.\n",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The above code is a simple example of how to use the select_rate() function. It takes a list of items as an argument and calculates the rate at which the price of each item decre",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "- \"The New York Times\". The New York Times. 2008-01-18. Retrieved 2008-01-18.\n",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA11",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The New York Times\". The New York Times. 2008-01-18. Retrieved 2008-01-18.\n",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The above code is a simple example of how to use the select_rate() function. It takes two arguments, the number of items to be selected and the rate at which the items should be selected",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The above code is a simple example of how to use the select_rate() function. It takes a list of items as an argument and calculates the rate at which the price of each item decre",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "- \"The New York Times\". The New York Times. 2008-01-18. Retrieved 2008-01-18.\n",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The above code is a simple example of how to use the select_rate() function. It takes two arguments, the number of items to be selected and the rate at which the items should be selected",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The above code is a simple example of how to use the select_rate() function. It takes a list of items as an argument and calculates the rate at which the price of each item decre",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA12",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The above code is a simple example of how to use the\nmeasure_weight() function in Python. It calculates the mean of the weight values and returns the result as a float value.\n",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "- \"The Museum of the Future\". The Museum of the Future. Retrieved 2013-08-18.\n- \"The Museum of the Future\". The Museum",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "- \"The Museum of the Future\". The Museum of the Future. Retrieved 2013-08-18.\n- \"The Museum of the Future\". The Museum",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The above code is a simple example of how to use the\nmeasure_weight() function in Python. It calculates the mean of the weight values and returns the result as a float value.\n",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "- \"The Museum of the Future\". The Museum of the Future. Retrieved 2013-08-18.\n- \"The Museum of the Future\". The Museum",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "- \"The Museum of the Future\". The Museum of the Future. Retrieved 2013-08-18.\n- \"The Museum of the Future\". The Museum",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA12",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The Museum of the Future\". The Museum of the Future. Retrieved 2013-08-18.\n- \"The Museum of the Future\". The Museum",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first line of the program is the import statement. The second line is the function definition. The third line is the function body. The fourth line is the function return statement. The fifth line is",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The above code is a simple example of how to use the\nmeasure_weight() function in Python. It calculates the mean of the weight values and returns the result as a float value.\n",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "- \"The Museum of the Future\". The Museum of the Future. Retrieved 2013-08-18.\n- \"The Museum of the Future\". The Museum",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first line of the program is the import statement. The second line is the function definition. The third line is the function body. The fourth line is the function return statement. The fifth line is",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The above code is a simple example of how to use the\nmeasure_weight() function in Python. It calculates the mean of the weight values and returns the result as a float value.\n",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA13",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def add_index(length, count):\n  \ndef add_index(length, count, level):\n  \ndef add_index(length, count, level):\n   level",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "- \"The 2011 Census of Population and Housing: Community Profile - Mt Isa\". Australian Bureau of Statistics. 2011. Retrieved 20",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "- \"The 2011 Census of Population and Housing\". Statistics Canada. 2012-01-15. Retrieved 2012-",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "def add_index(length, count):\n  \ndef add_index(length, count, level):\n  \ndef add_index(length, count, level):\n   level",
+     "label": "code"
+    },
+    "hid_sw": {
+     "text": "- \"The 2011 Census of Population and Housing: Community Profile - Mt Isa\". Australian Bureau of Statistics. 2011. Retrieved 20",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "- \"The 2011 Census of Population and Housing\". Statistics Canada. 2012-01-15. Retrieved 2012-",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA13",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The 2011 Census of Population and Housing\". Statistics Canada. 2012-01-15. Retrieved 2012-",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first two lines of the code above are the same as the previous example. The only difference is that we are using the\nround() function to round the number to the nearest integer.\nThe",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "def add_index(length, count):\n  \ndef add_index(length, count, level):\n  \ndef add_index(length, count, level):\n   level",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "- \"The 2011 Census of Population and Housing\". Statistics Canada. 2012-01-15. Retrieved 2012-",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first two lines of the code above are the same as the previous example. The only difference is that we are using the\nround() function to round the number to the nearest integer.\nThe",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "def add_index(length, count):\n  \ndef add_index(length, count, level):\n  \ndef add_index(length, count, level):\n   level",
+     "label": "code"
+    }
+   }
+  },
+  {
+   "q": "gA14",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The above code will print the count of the elements in the list.\nThe above code will print the count of the elements in the list.\nThe above code will print the count of the elements",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "- \"Climate Normals for Winnipeg, Manitoba, Canada\". Environment Canada. Retrieved 2013-01-01.\n- \"Cl",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "The above code will print the count of the elements in the list.\nThe above code will print the count of the elements in the list.\nThe above code will print the count of the elements",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "- \"Climate Normals for Winnipeg, Manitoba, Canada\". Environment Canada. Retrieved 2013-01-01.\n- \"Cl",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gA14",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "- \"Climate Normals for Winnipeg, Manitoba, Canada\". Environment Canada. Retrieved 2013-01-01.\n- \"Cl",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": "The above code will print the count of the number of rows in the table.\nThe above code will print the count of the number of rows in the table.\nThe above code will print the",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The above code will print the count of the elements in the list.\nThe above code will print the count of the elements in the list.\nThe above code will print the count of the elements",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "- \"Climate Normals for Winnipeg, Manitoba, Canada\". Environment Canada. Retrieved 2013-01-01.\n- \"Cl",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "The above code will print the count of the number of rows in the table.\nThe above code will print the count of the number of rows in the table.\nThe above code will print the",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The above code will print the count of the elements in the list.\nThe above code will print the count of the elements in the list.\nThe above code will print the count of the elements",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA15",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The above code is a simple example of how to use the shift_count() function in Python. It takes two arguments, the weight and the ratio, and returns the sum of the weights of all",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "- \"The Museum of the Northwest Coast\". The Museum of the Northwest Coast. Retrieved 2013-08-18.\n- \"The Museum of the",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "- \"The Museum of the Northwest Coast\". The Museum of the Northwest Coast. Retrieved 2013-08-18.\n- \"The Museum of the",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The above code is a simple example of how to use the shift_count() function in Python. It takes two arguments, the weight and the ratio, and returns the sum of the weights of all",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "- \"The Museum of the Northwest Coast\". The Museum of the Northwest Coast. Retrieved 2013-08-18.\n- \"The Museum of the",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "- \"The Museum of the Northwest Coast\". The Museum of the Northwest Coast. Retrieved 2013-08-18.\n- \"The Museum of the",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gA15",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The Museum of the Northwest Coast\". The Museum of the Northwest Coast. Retrieved 2013-08-18.\n- \"The Museum of the",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The above example is a simple example of how to use the shift_count() function.\nThe shift_count() function is a powerful tool for managing and organizing data in Excel. It",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "The above code is a simple example of how to use the shift_count() function in Python. It takes two arguments, the weight and the ratio, and returns the sum of the weights of all",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "- \"The Museum of the Northwest Coast\". The Museum of the Northwest Coast. Retrieved 2013-08-18.\n- \"The Museum of the",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The above example is a simple example of how to use the shift_count() function.\nThe shift_count() function is a powerful tool for managing and organizing data in Excel. It",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "The above code is a simple example of how to use the shift_count() function in Python. It takes two arguments, the weight and the ratio, and returns the sum of the weights of all",
+     "label": "prose"
+    }
+   }
+  }
+ ],
+ "n_queries": 16
+}

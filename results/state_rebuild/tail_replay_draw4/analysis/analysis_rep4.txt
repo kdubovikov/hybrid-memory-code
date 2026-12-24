@@ -1,0 +1,56 @@
+{
+ "per_model": {
+  "q27b": {
+   "R": 1.0108695652173914,
+   "ci90": [
+    0.9789473684210526,
+    1.0444444444444445
+   ],
+   "key_R_TR5": 1.0,
+   "key_full": 1.0,
+   "full": 0.9583333333333334,
+   "ZERO_R": 0.043478260869565216,
+   "HT5_R": 1.0217391304347825,
+   "HT5_ci90": [
+    0.9787234042553192,
+    1.0681818181818181
+   ],
+   "rule_STORE_LOSS": false,
+   "rule_RELAY": true,
+   "p": 0.0,
+   "holm_p": 0.0,
+   "label": "REPLICATES_RELAY"
+  },
+  "q35m": {
+   "R": 0.2261904761904762,
+   "ci90": [
+    0.15384615384615385,
+    0.3023255813953488
+   ],
+   "key_R_TR5": 1.0,
+   "key_full": 1.0,
+   "full": 0.875,
+   "ZERO_R": 0.0,
+   "HT5_R": 1.119047619047619,
+   "HT5_ci90": [
+    1.0666666666666667,
+    1.1898734177215189
+   ],
+   "rule_STORE_LOSS": true,
+   "rule_RELAY": false,
+   "p": 0.0,
+   "holm_p": 0.0,
+   "label": "REPLICATES_STORE_LOSS"
+  }
+ },
+ "overall": "FINDING (dense 27B relays, MoE 35B-A3B loses: the loss is not a size property)"
+}
+CLUSTER SENSITIVITY {"q27b": "REPLICATES_RELAY", "q35m": "REPLICATES_STORE_LOSS"} FINDING (dense 27B relays, MoE 35B-A3B loses: the loss is not a size property)
+q36d {"q36d": {"R": 0.9789473684210526, "ci90": [0.9473684210526315, 1.010752688172043], "key_R_TR5": 1.0, "key_full": 1.0, "full": 0.9895833333333334, "ZERO_R": 0.021052631578947368, "HT5_R": 1.0, "HT5_ci90": [0.9789473684210526, 1.021505376344086], "rule_STORE_LOSS": false, "rule_RELAY": true, "p": 0.0, "label_descriptive": "RELAY-like (R >= 0.85, CI lower >= 0.75, KEY >= 0.9)"}}
+q27b|LANG n 96 complete True FULL 0.958 testable True {'ZERO': '0.043[0.011,0.080]', 'TR5': '1.011[0.979,1.044]', 'HT5': '1.022[0.979,1.068]'} {'fr': 1.0, 'de': 1.0, 'es': 1.0333333333333334}
+q27b|KEY n 24 complete True FULL 1.0 testable True {'ZERO': '1.000[1.000,1.000]', 'TR5': '1.000[1.000,1.000]', 'HT5': '1.000[1.000,1.000]'} 
+q35m|LANG n 96 complete True FULL 0.875 testable True {'ZERO': '0.000[0.000,0.000]', 'TR5': '0.226[0.154,0.302]', 'HT5': '1.119[1.067,1.190]'} {'fr': 0.25806451612903225, 'de': 0.07407407407407407, 'es': 0.34615384615384615}
+q35m|KEY n 24 complete True FULL 1.0 testable True {'ZERO': '1.000[1.000,1.000]', 'TR5': '1.000[1.000,1.000]', 'HT5': '1.000[1.000,1.000]'} 
+q36d|LANG n 96 complete True FULL 0.99 testable True {'ZERO': '0.021[0.000,0.043]', 'TR5': '0.979[0.947,1.011]', 'HT5': '1.000[0.979,1.022]'} {'fr': 1.032258064516129, 'de': 1.0, 'es': 0.90625}
+q36d|KEY n 24 complete True FULL 1.0 testable True {'ZERO': '1.000[1.000,1.000]', 'TR5': '1.000[1.000,1.000]', 'HT5': '1.000[1.000,1.000]'} 
+label mismatches 0 rows 360

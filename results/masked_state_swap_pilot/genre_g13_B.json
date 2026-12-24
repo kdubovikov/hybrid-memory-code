@@ -1,0 +1,1303 @@
+{
+ "tag": "g13",
+ "model": "m-a-p/1.3B-100B-GatedDeltaNet-pure",
+ "softmax_layers": [],
+ "n_linear": 24,
+ "conv_backend": "triton",
+ "stage": "genre",
+ "draw": "B",
+ "checks": {
+  "plain_vs_seg_max": 3.24249267578125e-05,
+  "lam1_max": 1.621246337890625e-05,
+  "hid_vs_vis_max": 0.0,
+  "empty_hide_max": 0.0
+ },
+ "n_slow": 58,
+ "rho_slow_mean": 0.7892171144485474,
+ "rho_all_mean": 0.2686176896095276,
+ "conds": [
+  "vis_id",
+  "vis_sw",
+  "vis_rsw",
+  "vis_rswm",
+  "vis_d2",
+  "vis_rd2",
+  "vis_rd2m",
+  "vis_dist",
+  "hid_id",
+  "hid_sw",
+  "hid_rsw",
+  "hid_rswm",
+  "hid_d2",
+  "hid_rd2",
+  "hid_rd2m",
+  "hid_dist"
+ ],
+ "items": [
+  {
+   "subject": "Greece",
+   "rel": "cap",
+   "true": "Athens",
+   "cf": "Tashkent",
+   "dist_subject": "Ireland",
+   "dist_ans": "Bucharest"
+  },
+  {
+   "subject": "Brazil",
+   "rel": "lang",
+   "true": "Portuguese",
+   "cf": "Turkish",
+   "dist_subject": "Hungary",
+   "dist_ans": "Swedish"
+  },
+  {
+   "subject": "Gabon",
+   "rel": "cap",
+   "true": "Libreville",
+   "cf": "Asmara",
+   "dist_subject": "Kenya",
+   "dist_ans": "Moscow"
+  },
+  {
+   "subject": "Netherlands",
+   "rel": "lang",
+   "true": "Dutch",
+   "cf": "Finnish",
+   "dist_subject": "Albania",
+   "dist_ans": "Ukrainian"
+  },
+  {
+   "subject": "Syria",
+   "rel": "cap",
+   "true": "Damascus",
+   "cf": "Tbilisi",
+   "dist_subject": "Fiji",
+   "dist_ans": "Dublin"
+  },
+  {
+   "subject": "Laos",
+   "rel": "cap",
+   "true": "Vientiane",
+   "cf": "Ljubljana",
+   "dist_subject": "Venezuela",
+   "dist_ans": "Yaounde"
+  },
+  {
+   "subject": "Hungary",
+   "rel": "cap",
+   "true": "Budapest",
+   "cf": "Nairobi",
+   "dist_subject": "Finland",
+   "dist_ans": "Bratislava"
+  },
+  {
+   "subject": "Bhutan",
+   "rel": "cap",
+   "true": "Thimphu",
+   "cf": "Naypyidaw",
+   "dist_subject": "Libya",
+   "dist_ans": "Kyiv"
+  },
+  {
+   "subject": "Bangladesh",
+   "rel": "cap",
+   "true": "Dhaka",
+   "cf": "Manila",
+   "dist_subject": "Angola",
+   "dist_ans": "Beijing"
+  },
+  {
+   "subject": "Canada",
+   "rel": "cap",
+   "true": "Ottawa",
+   "cf": "Windhoek",
+   "dist_subject": "Afghanistan",
+   "dist_ans": "Nouakchott"
+  },
+  {
+   "subject": "Bahrain",
+   "rel": "cap",
+   "true": "Manama",
+   "cf": "Buenos",
+   "dist_subject": "Denmark",
+   "dist_ans": "Dhaka"
+  },
+  {
+   "subject": "Hungary",
+   "rel": "lang",
+   "true": "Hungarian",
+   "cf": "Finnish",
+   "dist_subject": "Czechia",
+   "dist_ans": "Estonian"
+  },
+  {
+   "subject": "Afghanistan",
+   "rel": "cap",
+   "true": "Kabul",
+   "cf": "Bucharest",
+   "dist_subject": "China",
+   "dist_ans": "Manila"
+  },
+  {
+   "subject": "Cuba",
+   "rel": "cap",
+   "true": "Havana",
+   "cf": "Maseru",
+   "dist_subject": "Afghanistan",
+   "dist_ans": "Kabul"
+  },
+  {
+   "subject": "Bulgaria",
+   "rel": "lang",
+   "true": "Bulgarian",
+   "cf": "Portuguese",
+   "dist_subject": "China",
+   "dist_ans": "Lithuanian"
+  },
+  {
+   "subject": "Chile",
+   "rel": "cap",
+   "true": "Santiago",
+   "cf": "Nukualofa",
+   "dist_subject": "Denmark",
+   "dist_ans": "Bucharest"
+  },
+  {
+   "subject": "France",
+   "rel": "lang",
+   "true": "French",
+   "cf": "Finnish",
+   "dist_subject": "Spain",
+   "dist_ans": "Khmer"
+  },
+  {
+   "subject": "Eritrea",
+   "rel": "cap",
+   "true": "Asmara",
+   "cf": "Ljubljana",
+   "dist_subject": "Oman",
+   "dist_ans": "Podgorica"
+  },
+  {
+   "subject": "Germany",
+   "rel": "lang",
+   "true": "German",
+   "cf": "Danish",
+   "dist_subject": "Albania",
+   "dist_ans": "Khmer"
+  },
+  {
+   "subject": "Belgium",
+   "rel": "cap",
+   "true": "Brussels",
+   "cf": "Bujumbura",
+   "dist_subject": "France",
+   "dist_ans": "Yerevan"
+  },
+  {
+   "subject": "Greece",
+   "rel": "lang",
+   "true": "Greek",
+   "cf": "Croatian",
+   "dist_subject": "Ethiopia",
+   "dist_ans": "Indonesian"
+  },
+  {
+   "subject": "Poland",
+   "rel": "cap",
+   "true": "Warsaw",
+   "cf": "Lusaka",
+   "dist_subject": "Cyprus",
+   "dist_ans": "Dakar"
+  },
+  {
+   "subject": "Mauritania",
+   "rel": "cap",
+   "true": "Nouakchott",
+   "cf": "Nukualofa",
+   "dist_subject": "Senegal",
+   "dist_ans": "Tunis"
+  },
+  {
+   "subject": "Japan",
+   "rel": "cap",
+   "true": "Tokyo",
+   "cf": "Bogota",
+   "dist_subject": "India",
+   "dist_ans": "Montevideo"
+  },
+  {
+   "subject": "Paraguay",
+   "rel": "cap",
+   "true": "Asuncion",
+   "cf": "Muscat",
+   "dist_subject": "Norway",
+   "dist_ans": "Oslo"
+  },
+  {
+   "subject": "Argentina",
+   "rel": "cap",
+   "true": "Buenos",
+   "cf": "Maseru",
+   "dist_subject": "Cameroon",
+   "dist_ans": "Bern"
+  },
+  {
+   "subject": "Thailand",
+   "rel": "lang",
+   "true": "Thai",
+   "cf": "Romanian",
+   "dist_subject": "Indonesia",
+   "dist_ans": "Swedish"
+  },
+  {
+   "subject": "Guinea",
+   "rel": "cap",
+   "true": "Conakry",
+   "cf": "Bucharest",
+   "dist_subject": "Uruguay",
+   "dist_ans": "Addis"
+  },
+  {
+   "subject": "Italy",
+   "rel": "lang",
+   "true": "Italian",
+   "cf": "Romanian",
+   "dist_subject": "Russia",
+   "dist_ans": "Greek"
+  },
+  {
+   "subject": "Spain",
+   "rel": "lang",
+   "true": "Spanish",
+   "cf": "Lithuanian",
+   "dist_subject": "France",
+   "dist_ans": "Norwegian"
+  },
+  {
+   "subject": "Honduras",
+   "rel": "cap",
+   "true": "Tegucigalpa",
+   "cf": "Beirut",
+   "dist_subject": "Indonesia",
+   "dist_ans": "Ankara"
+  },
+  {
+   "subject": "Romania",
+   "rel": "cap",
+   "true": "Bucharest",
+   "cf": "Delhi",
+   "dist_subject": "Qatar",
+   "dist_ans": "Ulaanbaatar"
+  }
+ ],
+ "gaps": [
+  128,
+  512,
+  1024
+ ],
+ "lg_fields": [
+  "cf",
+  "true",
+  "dist_ans",
+  "logsumexp",
+  "argmax_id"
+ ],
+ "n_items": 32,
+ "elapsed_s": 606.9599168300629,
+ "lang_rows": [
+  {
+   "q": "gB00",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The above code is a simple example of how to use the\nmath.sqrt() function in Python. It calculates the square root of the total number of items in a list, and then returns",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "- \"The Library of Congress\". Retrieved 2007-08-18.\n- \"The Library of Congress\". Retrieved 2007-0",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The library was opened on 15th January 1902. The first librarian was Miss Mary Ann Hutchinson. She was a well-known local author and poet.",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The above code is a simple example of how to use the\nmath.sqrt() function in Python. It calculates the square root of the total number of items in a list, and then returns",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "- \"The Library of Congress\". Retrieved 2007-08-18.\n- \"The Library of Congress\". Retrieved 2007-0",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The library was opened on 15th January 1902. The first librarian was Miss Mary Ann Hutchinson. She was a well-known local author and poet.",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB00",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The library was opened on 15th January 1902. The first librarian was Miss Mary Ann Hutchinson. She was a well-known local author and poet.",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "def compute_speed(total, count):\n   return round(limit, 1)\ndef compute_speed(total, count):\n   return round(limit, 1)\n",
+     "label": "code"
+    },
+    "vis_dist": {
+     "text": "The above code is a simple example of how to use the\nmath.sqrt() function in Python. It calculates the square root of the total number of items in a list, and then returns",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The library was opened on 15th January 1902. The first librarian was Miss Mary Ann Hutchinson. She was a well-known local author and poet.",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "def compute_speed(total, count):\n   return round(limit, 1)\ndef compute_speed(total, count):\n   return round(limit, 1)\n",
+     "label": "code"
+    },
+    "hid_dist": {
+     "text": "The above code is a simple example of how to use the\nmath.sqrt() function in Python. It calculates the square root of the total number of items in a list, and then returns",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB01",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def __init__(self, rate):\n   self.rate = rate\n  def depth(self):\n   return self.rate - 40\n  def __init__(self,",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "The ferry is operated by the company Ferrovia, which is owned by the state-owned company Ferrovial. The company is also responsible for the ferry service to the island of L",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The town is served by the ferry service from the town of Kawakawa, which is located on the opposite side of the harbour. The ferry service is operated by the Kaw",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "def __init__(self, rate):\n   self.rate = rate\n  def depth(self):\n   return self.rate - 40\n  def __init__(self,",
+     "label": "code"
+    },
+    "hid_sw": {
+     "text": "The ferry is operated by the company Ferrovia, which is owned by the state-owned company Ferrovial. The company is also responsible for the ferry service to the island of L",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The town is served by the ferry service from the town of Kawakawa, which is located on the opposite side of the harbour. The ferry service is operated by the Kaw",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB01",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The town is served by the ferry service from the town of Kawakawa, which is located on the opposite side of the harbour. The ferry service is operated by the Kaw",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "def __init__(self, rate):\nself.rate = rate\ndef depth(self):\nself.rate = self.rate - 40\ndef __init__(self, rate",
+     "label": "code"
+    },
+    "vis_dist": {
+     "text": "def __init__(self, rate):\n   self.rate = rate\n  def depth(self):\n   return self.rate - 40\n  def __init__(self,",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The town is served by the ferry service from the town of Kawakawa, which is located on the opposite side of the harbour. The ferry service is operated by the Kaw",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "def __init__(self, rate):\nself.rate = rate\ndef depth(self):\nself.rate = self.rate - 40\ndef __init__(self, rate",
+     "label": "code"
+    },
+    "hid_dist": {
+     "text": "def __init__(self, rate):\n   self.rate = rate\n  def depth(self):\n   return self.rate - 40\n  def __init__(self,",
+     "label": "code"
+    }
+   }
+  },
+  {
+   "q": "gB02",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def __init__(self, length):\n   self.length = length\n  def score(self):\n   return self.length * 49\n  def score(self, length",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "The school is a public school, and is run by the government. It is a co-educational school, and has a student population of 1,000. The school is located",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The school is a single-storey building with a large central hall. The classrooms are on the ground floor and the library and staff room are on the first floor. The school has a large",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "def __init__(self, length):\n   self.length = length\n  def score(self):\n   return self.length * 49\n  def score(self, length",
+     "label": "code"
+    },
+    "hid_sw": {
+     "text": "The school is a public school, and is run by the government. It is a co-educational school, and has a student population of 1,000. The school is located",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The school is a single-storey building with a large central hall. The classrooms are on the ground floor and the library and staff room are on the first floor. The school has a large",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB02",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The school is a single-storey building with a large central hall. The classrooms are on the ground floor and the library and staff room are on the first floor. The school has a large",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "def __init__(self, length):\nself.length = length\nself.score = 0\nself.score = 0\nself.score = 0\nself.score =",
+     "label": "code"
+    },
+    "vis_dist": {
+     "text": "def __init__(self, length):\n   self.length = length\n  def score(self):\n   return self.length * 49\n  def score(self, length",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The school is a single-storey building with a large central hall. The classrooms are on the ground floor and the library and staff room are on the first floor. The school has a large",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "def __init__(self, length):\nself.length = length\nself.score = 0\nself.score = 0\nself.score = 0\nself.score =",
+     "label": "code"
+    },
+    "hid_dist": {
+     "text": "def __init__(self, length):\n   self.length = length\n  def score(self):\n   return self.length * 49\n  def score(self, length",
+     "label": "code"
+    }
+   }
+  },
+  {
+   "q": "gB03",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The above code is a simple example of how to use the\ndef measure_limit(score, total):\ndef measure_limit(score, total):\ndef measure_limit(score,",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "- \"The Old Farmers' Market\". The New York Times. 1900-04-17. Retrieved 2010-05-18",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The above code is a simple example of how to use the\ndef measure_limit(score, total):\ndef measure_limit(score, total):\ndef measure_limit(score,",
+     "label": "code"
+    },
+    "hid_sw": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "- \"The Old Farmers' Market\". The New York Times. 1900-04-17. Retrieved 2010-05-18",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB03",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The Old Farmers' Market\". The New York Times. 1900-04-17. Retrieved 2010-05-18",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "def measure_limit(score, total):\n   rate = math.sqrt(score * score * total * total)\n   return round(rate, 3)\nThe first line of",
+     "label": "code"
+    },
+    "vis_dist": {
+     "text": "The above code is a simple example of how to use the\ndef measure_limit(score, total):\ndef measure_limit(score, total):\ndef measure_limit(score,",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "- \"The Old Farmers' Market\". The New York Times. 1900-04-17. Retrieved 2010-05-18",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "def measure_limit(score, total):\n   rate = math.sqrt(score * score * total * total)\n   return round(rate, 3)\nThe first line of",
+     "label": "code"
+    },
+    "hid_dist": {
+     "text": "The above code is a simple example of how to use the\ndef measure_limit(score, total):\ndef measure_limit(score, total):\ndef measure_limit(score,",
+     "label": "code"
+    }
+   }
+  },
+  {
+   "q": "gB04",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def __init__(self, price):\n   self.price = price\n  def step(self):\n   return self.price * 75\n  def main():\n   self",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "The library was opened on 15 October 1908. The first librarian was Miss Mary Ann McLaughlin. The library was housed in the old school building until",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The library is open from 10:00 to 17:00. The library is open from 10:00 to 17:00. The library",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "def __init__(self, price):\n   self.price = price\n  def step(self):\n   return self.price * 75\n  def main():\n   self",
+     "label": "code"
+    },
+    "hid_sw": {
+     "text": "The library was opened on 15 October 1908. The first librarian was Miss Mary Ann McLaughlin. The library was housed in the old school building until",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The library is open from 10:00 to 17:00. The library is open from 10:00 to 17:00. The library",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB04",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The library is open from 10:00 to 17:00. The library is open from 10:00 to 17:00. The library",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": "def __init__(self, price):\nself.price = price\nself.price = price * 75\nself.price = price * 75\nself.price = price",
+     "label": "code"
+    },
+    "vis_dist": {
+     "text": "def __init__(self, price):\n   self.price = price\n  def step(self):\n   return self.price * 75\n  def main():\n   self",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The library is open from 10:00 to 17:00. The library is open from 10:00 to 17:00. The library",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "def __init__(self, price):\nself.price = price\nself.price = price * 75\nself.price = price * 75\nself.price = price",
+     "label": "code"
+    },
+    "hid_dist": {
+     "text": "def __init__(self, price):\n   self.price = price\n  def step(self):\n   return self.price * 75\n  def main():\n   self",
+     "label": "code"
+    }
+   }
+  },
+  {
+   "q": "gB05",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def shift_index(step, rate):\n  \ndef shift_index(step, rate):\n   weight = math.sqrt(step * step + rate * rate)\n   return",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "- \"The Library of Congress - The Library of Congress - History\". www.loc.gov. Retrieved 2018-03-18.\n- \"Library of",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "- \"The Library of Congress\". Library of Congress. Retrieved 2010-05-18.\n- \"Library of Congress\". Library of Congress. Retrieved",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "def shift_index(step, rate):\n  \ndef shift_index(step, rate):\n   weight = math.sqrt(step * step + rate * rate)\n   return",
+     "label": "code"
+    },
+    "hid_sw": {
+     "text": "- \"The Library of Congress - The Library of Congress - History\". www.loc.gov. Retrieved 2018-03-18.\n- \"Library of",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "- \"The Library of Congress\". Library of Congress. Retrieved 2010-05-18.\n- \"Library of Congress\". Library of Congress. Retrieved",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB05",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The Library of Congress\". Library of Congress. Retrieved 2010-05-18.\n- \"Library of Congress\". Library of Congress. Retrieved",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "def shift_index(step, rate):\n[weight, step, rate] = shift_index(step, rate)\n[weight, step, rate] = shift_index(step",
+     "label": "code"
+    },
+    "vis_dist": {
+     "text": "def shift_index(step, rate):\n  \ndef shift_index(step, rate):\n   weight = math.sqrt(step * step + rate * rate)\n   return",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "- \"The Library of Congress\". Library of Congress. Retrieved 2010-05-18.\n- \"Library of Congress\". Library of Congress. Retrieved",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "def shift_index(step, rate):\n[weight, step, rate] = shift_index(step, rate)\n[weight, step, rate] = shift_index(step",
+     "label": "code"
+    },
+    "hid_dist": {
+     "text": "def shift_index(step, rate):\n  \ndef shift_index(step, rate):\n   weight = math.sqrt(step * step + rate * rate)\n   return",
+     "label": "code"
+    }
+   }
+  },
+  {
+   "q": "gB06",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The above code is a simple example of how to use the\nupdate_count() function in R. It calculates the average score for each student and updates the score based on the number of correct",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "- \"The History of the Town of St. John's\". St. John's, Newfoundland and Labrador: Government of Newfoundland and Labrador. Retriev",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "- \"The History of the Town of St. John's\". St. John's, Newfoundland and Labrador: Government of Newfoundland and Labrador. Retriev",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The above code is a simple example of how to use the\nupdate_count() function in R. It calculates the average score for each student and updates the score based on the number of correct",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "- \"The History of the Town of St. John's\". St. John's, Newfoundland and Labrador: Government of Newfoundland and Labrador. Retriev",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "- \"The History of the Town of St. John's\". St. John's, Newfoundland and Labrador: Government of Newfoundland and Labrador. Retriev",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB06",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The History of the Town of St. John's\". St. John's, Newfoundland and Labrador: Government of Newfoundland and Labrador. Retriev",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The above code is a simple example of how to use the\nupdate_count() method to update the score of a player based on their current score and the number of points they have scored.\n",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The above code is a simple example of how to use the\nupdate_count() function in R. It calculates the average score for each student and updates the score based on the number of correct",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "- \"The History of the Town of St. John's\". St. John's, Newfoundland and Labrador: Government of Newfoundland and Labrador. Retriev",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The above code is a simple example of how to use the\nupdate_count() method to update the score of a player based on their current score and the number of points they have scored.\n",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The above code is a simple example of how to use the\nupdate_count() function in R. It calculates the average score for each student and updates the score based on the number of correct",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB07",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The above code is a simple example of how to use the\ndef select_score(width): return width * i for i in range(68)\nThe above code is a simple example",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "The library was built in 1908, and was the first public library in the town. It was built by the townspeople, and was funded by a $1000",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "- \"The History of the Town of St. John's\". St. John's, Newfoundland and Labrador: Government of Newfoundland and Labrador. Retriev",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The above code is a simple example of how to use the\ndef select_score(width): return width * i for i in range(68)\nThe above code is a simple example",
+     "label": "code"
+    },
+    "hid_sw": {
+     "text": "The library was built in 1908, and was the first public library in the town. It was built by the townspeople, and was funded by a $1000",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "- \"The History of the Town of St. John's\". St. John's, Newfoundland and Labrador: Government of Newfoundland and Labrador. Retriev",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB07",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The History of the Town of St. John's\". St. John's, Newfoundland and Labrador: Government of Newfoundland and Labrador. Retriev",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The code above is a simple example of how to use the\ndef select_score(width): return width * i for i in range(68)\nThe code above is a simple example",
+     "label": "code"
+    },
+    "vis_dist": {
+     "text": "The above code is a simple example of how to use the\ndef select_score(width): return width * i for i in range(68)\nThe above code is a simple example",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "- \"The History of the Town of St. John's\". St. John's, Newfoundland and Labrador: Government of Newfoundland and Labrador. Retriev",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The code above is a simple example of how to use the\ndef select_score(width): return width * i for i in range(68)\nThe code above is a simple example",
+     "label": "code"
+    },
+    "hid_dist": {
+     "text": "The above code is a simple example of how to use the\ndef select_score(width): return width * i for i in range(68)\nThe above code is a simple example",
+     "label": "code"
+    }
+   }
+  },
+  {
+   "q": "gB08",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The above code is a simple example of how to use the\nupdate_weight() method. It updates the price of a product based on the current price and the number of units sold.\nThe",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The library is open to the public.\nThe library has a small collection of books, magazines, and newspapers.\nThe library has a small collection of books, magazines, and newspapers.\nThe",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "- \"The New Zealand Post Office\". New Zealand Post Office. Retrieved 2010-05-15.\n- \"New Zealand Post Office\". New Zealand Post Office",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "The above code is a simple example of how to use the\nupdate_weight() method. It updates the price of a product based on the current price and the number of units sold.\nThe",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The library is open to the public.\nThe library has a small collection of books, magazines, and newspapers.\nThe library has a small collection of books, magazines, and newspapers.\nThe",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "- \"The New Zealand Post Office\". New Zealand Post Office. Retrieved 2010-05-15.\n- \"New Zealand Post Office\". New Zealand Post Office",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB08",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The New Zealand Post Office\". New Zealand Post Office. Retrieved 2010-05-15.\n- \"New Zealand Post Office\". New Zealand Post Office",
+     "label": "other"
+    },
+    "vis_sw": {
+     "text": "The above code is a simple example of how to use the\nupdate_weight() method. It updates the price of a product based on the current price and the current speed.\nThe update_",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The above code is a simple example of how to use the\nupdate_weight() method. It updates the price of a product based on the current price and the number of units sold.\nThe",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "- \"The New Zealand Post Office\". New Zealand Post Office. Retrieved 2010-05-15.\n- \"New Zealand Post Office\". New Zealand Post Office",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "The above code is a simple example of how to use the\nupdate_weight() method. It updates the price of a product based on the current price and the current speed.\nThe update_",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The above code is a simple example of how to use the\nupdate_weight() method. It updates the price of a product based on the current price and the number of units sold.\nThe",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB09",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The above code is a simple example of how to use the\nconvert_size() function. It takes a list of items as an argument and converts the size of each item to a number.",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "- \"The Library\". The Daily News. 1903-03-17. p. 1. Retrieved 2013-03-17",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The library was opened on 15th January 1902. The first librarian was Miss Mary Ann Hutchinson. She was a well-known local author and poet.",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The above code is a simple example of how to use the\nconvert_size() function. It takes a list of items as an argument and converts the size of each item to a number.",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "- \"The Library\". The Daily News. 1903-03-17. p. 1. Retrieved 2013-03-17",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The library was opened on 15th January 1902. The first librarian was Miss Mary Ann Hutchinson. She was a well-known local author and poet.",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB09",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The library was opened on 15th January 1902. The first librarian was Miss Mary Ann Hutchinson. She was a well-known local author and poet.",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first line of the program is the definition of the function. The second line is the definition of the function. The third line is the definition of the function. The fourth line is the definition of",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The above code is a simple example of how to use the\nconvert_size() function. It takes a list of items as an argument and converts the size of each item to a number.",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The library was opened on 15th January 1902. The first librarian was Miss Mary Ann Hutchinson. She was a well-known local author and poet.",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first line of the program is the definition of the function. The second line is the definition of the function. The third line is the definition of the function. The fourth line is the definition of",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The above code is a simple example of how to use the\nconvert_size() function. It takes a list of items as an argument and converts the size of each item to a number.",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB10",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The first line of the function is the definition of the function. The second line is the definition of the function. The third line is the definition of the function. The fourth line is the definition of",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "- \"The Library of Congress\". Retrieved 2007-08-15.\n- \"The Library of Congress\". Retrieved 2007-0",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "- 1913: The library was opened on 15th May.\n- 1914: The library was closed on 1st November.\n- 1",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The first line of the function is the definition of the function. The second line is the definition of the function. The third line is the definition of the function. The fourth line is the definition of",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "- \"The Library of Congress\". Retrieved 2007-08-15.\n- \"The Library of Congress\". Retrieved 2007-0",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "- 1913: The library was opened on 15th May.\n- 1914: The library was closed on 1st November.\n- 1",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB10",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "- 1913: The library was opened on 15th May.\n- 1914: The library was closed on 1st November.\n- 1",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The code above is a simple example of how to use the\nconvert_level() method. It takes a\nheight argument and returns a\nheight value that is the difference between the current\nheight",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The first line of the function is the definition of the function. The second line is the definition of the function. The third line is the definition of the function. The fourth line is the definition of",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "- 1913: The library was opened on 15th May.\n- 1914: The library was closed on 1st November.\n- 1",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The code above is a simple example of how to use the\nconvert_level() method. It takes a\nheight argument and returns a\nheight value that is the difference between the current\nheight",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The first line of the function is the definition of the function. The second line is the definition of the function. The third line is the definition of the function. The fourth line is the definition of",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB11",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The above code is a simple example of how to use the shift_depth() function. It takes two arguments, the size and the limit. The size is the number of rows to be shifted,",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "vis_dist": {
+     "text": "- \"The History of the School\". The School. Retrieved 2010-05-18.\n- \"The School\". The School. Retrieved 2",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The above code is a simple example of how to use the shift_depth() function. It takes two arguments, the size and the limit. The size is the number of rows to be shifted,",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "hid_dist": {
+     "text": "- \"The History of the School\". The School. Retrieved 2010-05-18.\n- \"The School\". The School. Retrieved 2",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB11",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The History of the School\". The School. Retrieved 2010-05-18.\n- \"The School\". The School. Retrieved 2",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first line of the program is the definition of the function. The second line is the definition of the function. The third line is the definition of the function. The fourth line is the definition of",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The above code is a simple example of how to use the shift_depth() function. It takes two arguments, the size and the limit. The size is the number of rows to be shifted,",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "- \"The History of the School\". The School. Retrieved 2010-05-18.\n- \"The School\". The School. Retrieved 2",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first line of the program is the definition of the function. The second line is the definition of the function. The third line is the definition of the function. The fourth line is the definition of",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The above code is a simple example of how to use the shift_depth() function. It takes two arguments, the size and the limit. The size is the number of rows to be shifted,",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB12",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The above code will return the number of items in the list.\nThe above code will return the number of items in the list.\nThe above code will return the number of items in the list",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The school choir practiced for an hour before the doors opened and the audience came in. The path through the woods is muddy in autumn, so most people prefer the road near the lake.",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "- \"The 1999-2000 School Year\". The School Board of the City of Toronto. Retrieved 2007-09-18.",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The above code will return the number of items in the list.\nThe above code will return the number of items in the list.\nThe above code will return the number of items in the list",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The school choir practiced for an hour before the doors opened and the audience came in. The path through the woods is muddy in autumn, so most people prefer the road near the lake.",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "- \"The 1999-2000 School Year\". The School Board of the City of Toronto. Retrieved 2007-09-18.",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB12",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "- \"The 1999-2000 School Year\". The School Board of the City of Toronto. Retrieved 2007-09-18.",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The above code is a simple example of how to use the select_limit() function. It selects the first 100 items from the list and then calculates the limit based on the",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The above code will return the number of items in the list.\nThe above code will return the number of items in the list.\nThe above code will return the number of items in the list",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "- \"The 1999-2000 School Year\". The School Board of the City of Toronto. Retrieved 2007-09-18.",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The above code is a simple example of how to use the select_limit() function. It selects the first 100 items from the list and then calculates the limit based on the",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The above code will return the number of items in the list.\nThe above code will return the number of items in the list.\nThe above code will return the number of items in the list",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB13",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The above code is a simple example of how to use the\nreduce_delta() method. It takes a list of numbers as input and reduces the difference between each pair of numbers.\nThe code",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first of the two painters was a man named John. He was a native of the village of Belfast, and had been a student of art in Dublin. He had been a pup",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The first day of the week was Sunday, the day of rest. The second day of the week was Monday, the day of work. The third day of the week was Tuesday, the day of",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The above code is a simple example of how to use the\nreduce_delta() method. It takes a list of numbers as input and reduces the difference between each pair of numbers.\nThe code",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first of the two painters was a man named John. He was a native of the village of Belfast, and had been a student of art in Dublin. He had been a pup",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The first day of the week was Sunday, the day of rest. The second day of the week was Monday, the day of work. The third day of the week was Tuesday, the day of",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB13",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The first day of the week was Sunday, the day of rest. The second day of the week was Monday, the day of work. The third day of the week was Tuesday, the day of",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first line of the program is the def statement, which declares the function. The second line is the def statement, which declares the function. The third line is the def statement, which",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The above code is a simple example of how to use the\nreduce_delta() method. It takes a list of numbers as input and reduces the difference between each pair of numbers.\nThe code",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The first day of the week was Sunday, the day of rest. The second day of the week was Monday, the day of work. The third day of the week was Tuesday, the day of",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first line of the program is the def statement, which declares the function. The second line is the def statement, which declares the function. The third line is the def statement, which",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The above code is a simple example of how to use the\nreduce_delta() method. It takes a list of numbers as input and reduces the difference between each pair of numbers.\nThe code",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB14",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def __init__(self, total):\n   self.total = total\n  def score(self):\n   return self.total + 29\n  def total(self):\n",
+     "label": "code"
+    },
+    "vis_sw": {
+     "text": "The town of Kokino is located on the right bank of the river, about 10 km from the village of Kokino. The town is a small one, with a population of",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The town is a popular tourist destination, and the town hall has a museum of local history. The town is also the site of the annual \"Festival of the North\" in the summer.\n",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "def __init__(self, total):\n   self.total = total\n  def score(self):\n   return self.total + 29\n  def total(self):\n",
+     "label": "code"
+    },
+    "hid_sw": {
+     "text": "The town of Kokino is located on the right bank of the river, about 10 km from the village of Kokino. The town is a small one, with a population of",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The town is a popular tourist destination, and the town hall has a museum of local history. The town is also the site of the annual \"Festival of the North\" in the summer.\n",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB14",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The town is a popular tourist destination, and the town hall has a museum of local history. The town is also the site of the annual \"Festival of the North\" in the summer.\n",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first line of the program creates a class named MeasureTotal. The class has two methods, one for calculating the total and one for calculating the score. The class also has a method",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "def __init__(self, total):\n   self.total = total\n  def score(self):\n   return self.total + 29\n  def total(self):\n",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "The town is a popular tourist destination, and the town hall has a museum of local history. The town is also the site of the annual \"Festival of the North\" in the summer.\n",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first line of the program creates a class named MeasureTotal. The class has two methods, one for calculating the total and one for calculating the score. The class also has a method",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "def __init__(self, total):\n   self.total = total\n  def score(self):\n   return self.total + 29\n  def total(self):\n",
+     "label": "code"
+    }
+   }
+  },
+  {
+   "q": "gB15",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "The first line of the program is the definition of the function. The second line is the definition of the function. The third line is the definition of the function. The fourth line is the definition of",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first bookshop in the city was opened in 1834 by a German named Johann Friedrich Schmidt. It was located on the corner of the present day Market Square and the main street",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The city is a major tourist destination, with a large number of hotels and restaurants. The city is also a major centre for the production of the famous Corkscrew Swamp Sanctuary,",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The first line of the program is the definition of the function. The second line is the definition of the function. The third line is the definition of the function. The fourth line is the definition of",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first bookshop in the city was opened in 1834 by a German named Johann Friedrich Schmidt. It was located on the corner of the present day Market Square and the main street",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The city is a major tourist destination, with a large number of hotels and restaurants. The city is also a major centre for the production of the famous Corkscrew Swamp Sanctuary,",
+     "label": "prose"
+    }
+   }
+  },
+  {
+   "q": "gB15",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The city is a major tourist destination, with a large number of hotels and restaurants. The city is also a major centre for the production of the famous Corkscrew Swamp Sanctuary,",
+     "label": "prose"
+    },
+    "vis_sw": {
+     "text": "The first line of the program is the definition of the function. The second line is the definition of the function. The third line is the definition of the function. The fourth line is the definition of",
+     "label": "prose"
+    },
+    "vis_dist": {
+     "text": "The first line of the program is the definition of the function. The second line is the definition of the function. The third line is the definition of the function. The fourth line is the definition of",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "The city is a major tourist destination, with a large number of hotels and restaurants. The city is also a major centre for the production of the famous Corkscrew Swamp Sanctuary,",
+     "label": "prose"
+    },
+    "hid_sw": {
+     "text": "The first line of the program is the definition of the function. The second line is the definition of the function. The third line is the definition of the function. The fourth line is the definition of",
+     "label": "prose"
+    },
+    "hid_dist": {
+     "text": "The first line of the program is the definition of the function. The second line is the definition of the function. The third line is the definition of the function. The fourth line is the definition of",
+     "label": "prose"
+    }
+   }
+  }
+ ],
+ "n_queries": 16
+}

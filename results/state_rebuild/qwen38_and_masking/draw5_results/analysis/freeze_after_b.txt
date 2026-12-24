@@ -1,0 +1,2 @@
+freeze check rep4 after: 103 entries, 0 mismatches
+freeze check relay after: 83 entries, 0 mismatches; NLB-80R checker rc 0

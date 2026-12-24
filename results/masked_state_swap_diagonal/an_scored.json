@@ -1,0 +1,236 @@
+{
+ "families": {
+  "gla": {
+   "facts_by_draw": [
+    "GRADUAL",
+    "GRADUAL"
+   ],
+   "takeover_by_draw": [
+    "TAKEOVER",
+    "TAKEOVER"
+   ],
+   "topic_by_draw": [
+    "STAYS",
+    "STAYS"
+   ],
+   "saturation_by_draw": [
+    "NEAR-CEILING",
+    "UNSATURATED"
+   ],
+   "facts": "GRADUAL",
+   "takeover": "TAKEOVER",
+   "topic": "STAYS",
+   "R_pooled": {
+    "1": 0.3928,
+    "2": 0.3913,
+    "4": 0.1593,
+    "8": 0.1539
+   },
+   "R_pooled_ci": {
+    "1": [
+     0.3518,
+     0.4363
+    ],
+    "2": [
+     0.352,
+     0.4342
+    ],
+    "4": [
+     0.1371,
+     0.1802
+    ],
+    "8": [
+     0.1335,
+     0.1761
+    ]
+   },
+   "monotone": true,
+   "R_F_at_gap_t_pooled": {
+    "1": 0.5806,
+    "2": 0.6155,
+    "4": 0.2479,
+    "8": 0.1742
+   },
+   "R_T_pooled": {
+    "1": 1.0996,
+    "2": 1.0849,
+    "4": 0.971,
+    "8": 1.0535
+   },
+   "R_T_pooled_ci": {
+    "1": [
+     1.0466,
+     1.1626
+    ],
+    "2": [
+     1.0365,
+     1.1412
+    ],
+    "4": [
+     0.8954,
+     1.0557
+    ],
+    "8": [
+     1.0073,
+     1.1122
+    ]
+   },
+   "q3": "STAYS-NEAR-CEILING (not informative about the keyless split)"
+  },
+  "hgrn": {
+   "facts_by_draw": [
+    "GRADUAL",
+    "GRADUAL"
+   ],
+   "takeover_by_draw": [
+    "TAKEOVER",
+    "TAKEOVER"
+   ],
+   "topic_by_draw": [
+    "MIXED",
+    "MIXED"
+   ],
+   "saturation_by_draw": [
+    "NEAR-CEILING",
+    "UNSATURATED"
+   ],
+   "facts": "GRADUAL",
+   "takeover": "TAKEOVER",
+   "topic": "MIXED",
+   "R_pooled": {
+    "1": 0.4895,
+    "2": 0.2533,
+    "4": 0.0687,
+    "8": 0.0627
+   },
+   "R_pooled_ci": {
+    "1": [
+     0.4449,
+     0.5331
+    ],
+    "2": [
+     0.2326,
+     0.2754
+    ],
+    "4": [
+     0.0546,
+     0.0828
+    ],
+    "8": [
+     0.0514,
+     0.0732
+    ]
+   },
+   "monotone": true,
+   "R_F_at_gap_t_pooled": {
+    "1": 0.5029,
+    "2": 0.3578,
+    "4": 0.0852,
+    "8": 0.0754
+   },
+   "R_T_pooled": {
+    "1": 0.9563,
+    "2": 0.6763,
+    "4": 0.9584,
+    "8": 0.8242
+   },
+   "R_T_pooled_ci": {
+    "1": [
+     0.8992,
+     1.0111
+    ],
+    "2": [
+     0.6058,
+     0.7483
+    ],
+    "4": [
+     0.9006,
+     1.0126
+    ],
+    "8": [
+     0.7507,
+     0.8978
+    ]
+   },
+   "q3": "INCONCLUSIVE"
+  },
+  "ret": {
+   "facts_by_draw": [
+    "GRADUAL",
+    "GRADUAL"
+   ],
+   "takeover_by_draw": [
+    "TAKEOVER",
+    "TAKEOVER"
+   ],
+   "topic_by_draw": [
+    "STAYS",
+    "STAYS"
+   ],
+   "saturation_by_draw": [
+    "NEAR-CEILING",
+    "UNSATURATED"
+   ],
+   "facts": "GRADUAL",
+   "takeover": "TAKEOVER",
+   "topic": "STAYS",
+   "R_pooled": {
+    "1": 0.3641,
+    "2": 0.1011,
+    "4": 0.1385,
+    "8": 0.0521
+   },
+   "R_pooled_ci": {
+    "1": [
+     0.3272,
+     0.4021
+    ],
+    "2": [
+     0.0795,
+     0.1237
+    ],
+    "4": [
+     0.1174,
+     0.1596
+    ],
+    "8": [
+     0.0446,
+     0.0602
+    ]
+   },
+   "monotone": false,
+   "R_F_at_gap_t_pooled": {
+    "1": 0.546,
+    "2": 0.3421,
+    "4": 0.263,
+    "8": 0.1108
+   },
+   "R_T_pooled": {
+    "1": 1.1563,
+    "2": 1.0773,
+    "4": 0.9028,
+    "8": 0.8995
+   },
+   "R_T_pooled_ci": {
+    "1": [
+     1.0704,
+     1.2586
+    ],
+    "2": [
+     0.9798,
+     1.2018
+    ],
+    "4": [
+     0.8205,
+     1.0047
+    ],
+    "8": [
+     0.8185,
+     0.9899
+    ]
+   },
+   "q3": "STAYS-NEAR-CEILING (not informative about the keyless split)"
+  }
+ },
+ "cross_family_keyed": "KEYED_TAKEOVER_GENERAL"
+}

@@ -1,0 +1,197 @@
+{
+ "note": "32 distinct queries, 8 topics x 4; half A = 16 (2 per topic, derive mean differences), half B = 16 (4-per-topic complement, held out). Unit of analysis = query.",
+ "queries": [
+  {
+   "id": "q00",
+   "topic": "science",
+   "text": "Explain how vaccines train the immune system.",
+   "half": "A"
+  },
+  {
+   "id": "q01",
+   "topic": "science",
+   "text": "Explain why the ocean is salty.",
+   "half": "A"
+  },
+  {
+   "id": "q02",
+   "topic": "science",
+   "text": "Explain what causes the seasons on Earth.",
+   "half": "B"
+  },
+  {
+   "id": "q03",
+   "topic": "science",
+   "text": "Explain how a magnet works.",
+   "half": "B"
+  },
+  {
+   "id": "q04",
+   "topic": "cooking",
+   "text": "Describe how to bake a loaf of sourdough bread.",
+   "half": "A"
+  },
+  {
+   "id": "q05",
+   "topic": "cooking",
+   "text": "Explain why searing meat gives it flavour.",
+   "half": "A"
+  },
+  {
+   "id": "q06",
+   "topic": "cooking",
+   "text": "Describe how to make a good vegetable soup from scratch.",
+   "half": "B"
+  },
+  {
+   "id": "q07",
+   "topic": "cooking",
+   "text": "Explain how to keep fresh herbs from wilting.",
+   "half": "B"
+  },
+  {
+   "id": "q08",
+   "topic": "travel",
+   "text": "Describe what a first-time visitor should do during three days in a big city.",
+   "half": "A"
+  },
+  {
+   "id": "q09",
+   "topic": "travel",
+   "text": "Explain how to pack light for a two-week trip.",
+   "half": "A"
+  },
+  {
+   "id": "q10",
+   "topic": "travel",
+   "text": "Tell me how to plan a road trip across a country.",
+   "half": "B"
+  },
+  {
+   "id": "q11",
+   "topic": "travel",
+   "text": "Describe how to stay safe and comfortable while hiking in the mountains.",
+   "half": "B"
+  },
+  {
+   "id": "q12",
+   "topic": "history",
+   "text": "Describe how the printing press changed Europe.",
+   "half": "A"
+  },
+  {
+   "id": "q13",
+   "topic": "history",
+   "text": "Explain why the Roman Empire eventually declined.",
+   "half": "A"
+  },
+  {
+   "id": "q14",
+   "topic": "history",
+   "text": "Tell me about the construction of the pyramids of Egypt.",
+   "half": "B"
+  },
+  {
+   "id": "q15",
+   "topic": "history",
+   "text": "Explain what caused the First World War.",
+   "half": "B"
+  },
+  {
+   "id": "q16",
+   "topic": "advice",
+   "text": "Give me advice on how to prepare for a job interview.",
+   "half": "A"
+  },
+  {
+   "id": "q17",
+   "topic": "advice",
+   "text": "Give me advice on building a habit of daily exercise.",
+   "half": "A"
+  },
+  {
+   "id": "q18",
+   "topic": "advice",
+   "text": "How can I learn to manage my time better when I have too many tasks?",
+   "half": "B"
+  },
+  {
+   "id": "q19",
+   "topic": "advice",
+   "text": "Give me advice on how to study effectively for an exam.",
+   "half": "B"
+  },
+  {
+   "id": "q20",
+   "topic": "explanation",
+   "text": "Explain how the internet delivers a web page to your computer.",
+   "half": "A"
+  },
+  {
+   "id": "q21",
+   "topic": "explanation",
+   "text": "Explain how compound interest works.",
+   "half": "A"
+  },
+  {
+   "id": "q22",
+   "topic": "explanation",
+   "text": "Explain how a bill becomes a law in a parliamentary democracy.",
+   "half": "B"
+  },
+  {
+   "id": "q23",
+   "topic": "explanation",
+   "text": "Explain how airplanes stay in the air.",
+   "half": "B"
+  },
+  {
+   "id": "q24",
+   "topic": "nature",
+   "text": "Describe how bats find their way in the dark.",
+   "half": "A"
+  },
+  {
+   "id": "q25",
+   "topic": "nature",
+   "text": "Explain how trees survive the winter.",
+   "half": "A"
+  },
+  {
+   "id": "q26",
+   "topic": "nature",
+   "text": "Tell me how migrating birds find their way over long distances.",
+   "half": "B"
+  },
+  {
+   "id": "q27",
+   "topic": "nature",
+   "text": "Describe how coral reefs form and why they matter.",
+   "half": "B"
+  },
+  {
+   "id": "q28",
+   "topic": "culture",
+   "text": "Describe the role of music in everyday life.",
+   "half": "A"
+  },
+  {
+   "id": "q29",
+   "topic": "culture",
+   "text": "Explain why people tell stories around the world.",
+   "half": "A"
+  },
+  {
+   "id": "q30",
+   "topic": "culture",
+   "text": "Tell me how a symphony orchestra is organised.",
+   "half": "B"
+  },
+  {
+   "id": "q31",
+   "topic": "culture",
+   "text": "Explain how sports bring communities together.",
+   "half": "B"
+  }
+ ]
+}

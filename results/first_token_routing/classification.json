@@ -1,0 +1,301 @@
+{
+ "fact_L": {
+  "type": "fact_L",
+  "registered": [
+   "copy",
+   "local"
+  ],
+  "computed": [
+   "copy",
+   "local"
+  ],
+  "copy_share": 1.0,
+  "noncopy_share": 0.0,
+  "line_share_min": 0.16666666666666666,
+  "line_share_max": 0.16666666666666666,
+  "leaks": [
+   " Athens",
+   " Austin",
+   " Baku",
+   " Berlin",
+   " Bern",
+   " Bogota",
+   " Boston",
+   " Bristol",
+   " Cairo",
+   " Cardiff",
+   " Dallas",
+   " Delhi",
+   " Doha",
+   " Florence",
+   " Geneva",
+   " Hamburg",
+   " Lagos",
+   " Leeds",
+   " Lima",
+   " Lisbon",
+   " Madrid",
+   " Miami",
+   " Milan",
+   " Munich",
+   " Nairobi",
+   " Naples",
+   " Ottawa",
+   " Paris",
+   " Perth",
+   " Porto",
+   " Quito",
+   " Riga",
+   " Rome",
+   " Seville",
+   " Sofia",
+   " Tokyo",
+   " Toronto",
+   " Tunis",
+   " Turin",
+   " Vienna",
+   " Warsaw",
+   " Zagreb",
+   " Zurich"
+  ],
+  "n_sources": 54,
+  "class_token_overlap_mean": null
+ },
+ "format_L": {
+  "type": "format_L",
+  "registered": [
+   "copy",
+   "local"
+  ],
+  "computed": [
+   "copy",
+   "local"
+  ],
+  "copy_share": 1.0,
+  "noncopy_share": 0.0,
+  "line_share_min": 0.2,
+  "line_share_max": 0.2,
+  "leaks": [
+   " -",
+   " 1",
+   "-",
+   "1"
+  ],
+  "n_sources": 54,
+  "class_token_overlap_mean": null
+ },
+ "name_S": {
+  "type": "name_S",
+  "registered": [
+   "copy",
+   "spread"
+  ],
+  "computed": [
+   "copy",
+   "spread"
+  ],
+  "copy_share": 1.0,
+  "noncopy_share": 0.0,
+  "line_share_min": 1.0,
+  "line_share_max": 1.0,
+  "leaks": [
+   " Abernathy",
+   " Ashworth",
+   " Bellamy",
+   " Blackwood",
+   " Brannigan",
+   " Cavendish",
+   " Drummond",
+   " Eastwick",
+   " Ellsworth",
+   " Fairbanks",
+   " Fenwick",
+   " Ferris",
+   " Harcourt",
+   " Holloway",
+   " Ingram",
+   " Isherwood",
+   " Jarvis",
+   " Jessop",
+   " Kettering",
+   " Kimball",
+   " Kingsley",
+   " Lockwood",
+   " Marlowe",
+   " Merrick",
+   " Montague",
+   " Nightingale",
+   " Norwood",
+   " Oakley",
+   " Ormsby",
+   " Penhallow",
+   " Prescott",
+   " Ravenscroft",
+   " Sinclair",
+   " Stanhope",
+   " Tennyson",
+   " Underhill",
+   " Upton",
+   " Vandermeer",
+   " Wexford",
+   " Whitlock",
+   " Winthrop",
+   " Yardley",
+   " Zimmerman"
+  ],
+  "n_sources": 54,
+  "class_token_overlap_mean": null
+ },
+ "format_S": {
+  "type": "format_S",
+  "registered": [
+   "copy",
+   "spread"
+  ],
+  "computed": [
+   "copy",
+   "spread"
+  ],
+  "copy_share": 1.0,
+  "noncopy_share": 0.0,
+  "line_share_min": 0.8,
+  "line_share_max": 0.8,
+  "leaks": [
+   " -",
+   " 1",
+   "-",
+   "1"
+  ],
+  "n_sources": 54,
+  "class_token_overlap_mean": null
+ },
+ "sent_L": {
+  "type": "sent_L",
+  "registered": [
+   "noncopy",
+   "local"
+  ],
+  "computed": [
+   "noncopy",
+   "local"
+  ],
+  "copy_share": 0.0,
+  "noncopy_share": 1.0,
+  "line_share_min": 0.125,
+  "line_share_max": 0.125,
+  "leaks": [],
+  "n_sources": 108,
+  "class_token_overlap_mean": null
+ },
+ "lang_L": {
+  "type": "lang_L",
+  "registered": [
+   "noncopy",
+   "local"
+  ],
+  "computed": [
+   "noncopy",
+   "local"
+  ],
+  "copy_share": 0.0,
+  "noncopy_share": 1.0,
+  "line_share_min": 0.125,
+  "line_share_max": 0.125,
+  "leaks": [],
+  "n_sources": 108,
+  "class_token_overlap_mean": 0.011086782751586725
+ },
+ "lang_S": {
+  "type": "lang_S",
+  "registered": [
+   "noncopy",
+   "spread"
+  ],
+  "computed": [
+   "noncopy",
+   "spread"
+  ],
+  "copy_share": 0.0,
+  "noncopy_share": 1.0,
+  "line_share_min": 1.0,
+  "line_share_max": 1.0,
+  "leaks": [],
+  "n_sources": 108,
+  "class_token_overlap_mean": 0.07211331029380498
+ },
+ "topic_S": {
+  "type": "topic_S",
+  "registered": [
+   "noncopy",
+   "spread"
+  ],
+  "computed": [
+   "noncopy",
+   "spread"
+  ],
+  "copy_share": 0.0,
+  "noncopy_share": 1.0,
+  "line_share_min": 1.0,
+  "line_share_max": 1.0,
+  "leaks": [],
+  "n_sources": 108,
+  "class_token_overlap_mean": null
+ },
+ "sent_old": {
+  "type": "sent_old",
+  "registered": "edge",
+  "computed": [
+   "neither",
+   "spread"
+  ],
+  "copy_share": 0.0,
+  "noncopy_share": 0.20588235294117646,
+  "line_share_min": 1.0,
+  "line_share_max": 1.0,
+  "leaks": [
+   " awful",
+   " disappointed",
+   " excellent",
+   " great",
+   " happy",
+   " terrible"
+  ],
+  "n_sources": 54,
+  "class_token_overlap_mean": null
+ },
+ "sent_new": {
+  "type": "sent_new",
+  "registered": "edge",
+  "computed": [
+   "noncopy",
+   "spread"
+  ],
+  "copy_share": 0.0,
+  "noncopy_share": 1.0,
+  "line_share_min": 1.0,
+  "line_share_max": 1.0,
+  "leaks": [],
+  "n_sources": 54,
+  "class_token_overlap_mean": null
+ },
+ "instr": {
+  "type": "instr",
+  "registered": "edge",
+  "computed": [
+   "neither",
+   "spread"
+  ],
+  "copy_share": 0.0,
+  "noncopy_share": 0.0,
+  "line_share_min": 1.0,
+  "line_share_max": 1.0,
+  "leaks": [
+   "english",
+   "french",
+   "german"
+  ],
+  "n_sources": 54,
+  "class_token_overlap_mean": 0.0
+ },
+ "_violations": []
+}

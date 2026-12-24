@@ -1,0 +1,99 @@
+{
+ "fam": "ret",
+ "known": "lab_runs/pub39/zl3/known_ret.json",
+ "tags": [
+  "ret0",
+  "ret1",
+  "ret2",
+  "ret4",
+  "ret8"
+ ],
+ "S_a": {
+  "ret0": {
+   "plumbing": true,
+   "known_ok": true
+  },
+  "ret1": {
+   "plumbing": true,
+   "known_ok": true
+  },
+  "ret2": {
+   "plumbing": true,
+   "known_ok": true
+  },
+  "ret4": {
+   "plumbing": true,
+   "known_ok": true
+  },
+  "ret8": {
+   "plumbing": true,
+   "known_ok": true
+  }
+ },
+ "S_a_all": true,
+ "C_pure_screen": {
+  "32": 12.623,
+  "64": 11.441,
+  "128": 10.452,
+  "512": 10.936,
+  "1024": 1.341
+ },
+ "S_c_items": {
+  "A": 47,
+  "B": 42,
+  "ok": true
+ },
+ "facts_line_passed": true,
+ "facts_testable": true,
+ "facts_rule": "C(512) >= 1.0: default gaps",
+ "gaps_f_primary": [
+  128,
+  512,
+  1024
+ ],
+ "pilot_acc": {
+  "ret0": {
+   "16": 1.0,
+   "32": 0.975,
+   "64": 0.7,
+   "128": 0.525
+  },
+  "ret1": {
+   "16": 0.975,
+   "32": 0.975,
+   "64": 0.925,
+   "128": 0.575
+  },
+  "ret2": {
+   "16": 1.0,
+   "32": 0.95,
+   "64": 0.9,
+   "128": 0.4
+  },
+  "ret4": {
+   "16": 1.0,
+   "32": 0.925,
+   "64": 0.9,
+   "128": 0.75
+  },
+  "ret8": {
+   "16": 1.0,
+   "32": 0.975,
+   "64": 0.975,
+   "128": 0.85
+  }
+ },
+ "gap_t": 64,
+ "topic_pilot_pass": true,
+ "pilot_pure_in_band_at_gap_t": true,
+ "gaps_t": [
+  64,
+  128
+ ],
+ "gaps_f": [
+  64,
+  128,
+  512,
+  1024
+ ]
+}

@@ -1,0 +1,137 @@
+
+=== gla FACTS draw A: n_items 32 primary gaps [128, 512, 1024]  gate True  verdict GRADUAL  takeover TAKEOVER  R {1: 0.3865, 2: 0.4439, 4: 0.186, 8: 0.1665}
+  gla0: C_hid 7.72 [6.721, 8.6956]  C_hid_rsw 7.94  C_vis 7.72  hide 0.00  Pctx vis 0.33 hid 0.33
+  gla1: C_hid 2.98 [2.5741, 3.4472]  C_hid_rsw 3.07  C_vis 6.07  hide 5.07  Pctx vis 0.31 hid 0.03  R_hid 0.387 [0.3288, 0.4626] PARTIAL  R_vis 0.786  R_hid_rsw 0.386
+  gla2: C_hid 3.43 [2.8745, 3.9967]  C_hid_rsw 3.45  C_vis 4.24  hide 5.32  Pctx vis 0.50 hid 0.18  R_hid 0.444 [0.388, 0.5109] PARTIAL  R_vis 0.549  R_hid_rsw 0.435
+  gla4: C_hid 1.44 [1.1917, 1.6815]  C_hid_rsw 1.45  C_vis 1.78  hide 13.75  Pctx vis 0.98 hid 0.01  R_hid 0.186 [0.1573, 0.2205] EVICTED  R_vis 0.230  R_hid_rsw 0.182
+  gla8: C_hid 1.28 [1.0345, 1.5359]  C_hid_rsw 1.29  C_vis 1.10  hide 11.83  Pctx vis 0.75 hid 0.01  R_hid 0.167 [0.1364, 0.2027] EVICTED  R_vis 0.142  R_hid_rsw 0.163
+  [matched gap 64] R_F {1: 0.5709, 2: 0.6331, 4: 0.2664, 8: 0.1703}  (gate at that gap True)
+
+=== gla TOPIC draw A gap 64 (primary): n_pairs 16  gate True pure acc 1.0 NEAR-CEILING  verdict STAYS  testable rungs [1, 2, 4, 8]  [log-margin version: STAYS]
+  gla0: acc_vis 1.00  P_T 0.815 [0.748, 0.8787]  P_T_rsw 0.817  C_T 9.37  pdon hid_sw 0.84 rswm 0.03 dist 0.84 id 0.02
+  gla1: acc_vis 1.00  P_T 0.868 [0.8245, 0.9056]  P_T_rsw 0.870  C_T 9.72  pdon hid_sw 0.89 rswm 0.02 dist 0.89 id 0.01  R_T 1.065 [1.0109, 1.1308] testable True
+  gla2: acc_vis 1.00  P_T 0.838 [0.7605, 0.9102]  P_T_rsw 0.838  C_T 10.48  pdon hid_sw 0.86 rswm 0.02 dist 0.86 id 0.02  R_T 1.028 [0.9741, 1.0774] testable True
+  gla4: acc_vis 0.97  P_T 0.743 [0.6354, 0.8425]  P_T_rsw 0.743  C_T 8.68  pdon hid_sw 0.79 rswm 0.04 dist 0.78 id 0.04  R_T 0.912 [0.8236, 0.987] testable True
+  gla8: acc_vis 1.00  P_T 0.861 [0.798, 0.9123]  P_T_rsw 0.861  C_T 10.09  pdon hid_sw 0.88 rswm 0.02 dist 0.88 id 0.02  R_T 1.056 [1.0166, 1.1098] testable True
+  matched-gap R_T - R_F {'gla1': {'R_T_minus_R_F': 0.4946, 'ci': [0.4076, 0.5838]}, 'gla2': {'R_T_minus_R_F': 0.3951, 'ci': [0.3105, 0.4715]}, 'gla4': {'R_T_minus_R_F': 0.6453, 'ci': [0.5471, 0.729]}, 'gla8': {'R_T_minus_R_F': 0.8859, 'ci': [0.837, 0.9464]}}
+
+=== gla TOPIC draw A gap 128 (gap128): n_pairs 16  gate True pure acc 0.875 UNSATURATED  verdict STAYS  testable rungs [1, 2, 4, 8]  [log-margin version: STAYS]
+  gla0: acc_vis 0.88  P_T 0.548 [0.4726, 0.6252]  P_T_rsw 0.551  C_T 6.34  pdon hid_sw 0.60 rswm 0.06 dist 0.60 id 0.05
+  gla1: acc_vis 1.00  P_T 0.711 [0.6689, 0.7554]  P_T_rsw 0.716  C_T 7.77  pdon hid_sw 0.75 rswm 0.04 dist 0.75 id 0.03  R_T 1.298 [1.1432, 1.4742] testable True
+  gla2: acc_vis 0.94  P_T 0.663 [0.5868, 0.7399]  P_T_rsw 0.664  C_T 7.73  pdon hid_sw 0.70 rswm 0.04 dist 0.70 id 0.04  R_T 1.210 [1.0723, 1.3965] testable True
+  gla4: acc_vis 0.88  P_T 0.518 [0.4187, 0.6199]  P_T_rsw 0.519  C_T 6.23  pdon hid_sw 0.57 rswm 0.05 dist 0.56 id 0.04  R_T 0.946 [0.8029, 1.0883] testable True
+  gla8: acc_vis 1.00  P_T 0.644 [0.5764, 0.7111]  P_T_rsw 0.644  C_T 7.28  pdon hid_sw 0.68 rswm 0.03 dist 0.69 id 0.03  R_T 1.175 [1.0759, 1.2847] testable True
+
+=== gla FACTS draw B: n_items 32 primary gaps [128, 512, 1024]  gate True  verdict GRADUAL  takeover TAKEOVER  R {1: 0.3991, 2: 0.3385, 4: 0.1324, 8: 0.1413}
+  gla0: C_hid 7.68 [6.7425, 8.6351]  C_hid_rsw 7.90  C_vis 7.68  hide 0.00  Pctx vis 0.25 hid 0.25
+  gla1: C_hid 3.07 [2.5435, 3.6431]  C_hid_rsw 3.11  C_vis 5.90  hide 5.03  Pctx vis 0.33 hid 0.04  R_hid 0.399 [0.3455, 0.4591] PARTIAL  R_vis 0.768  R_hid_rsw 0.394
+  gla2: C_hid 2.60 [2.2302, 2.9902]  C_hid_rsw 2.63  C_vis 2.93  hide 5.22  Pctx vis 0.49 hid 0.14  R_hid 0.339 [0.2913, 0.3901] PARTIAL  R_vis 0.382  R_hid_rsw 0.334
+  gla4: C_hid 1.02 [0.8471, 1.2043]  C_hid_rsw 1.00  C_vis 2.03  hide 13.49  Pctx vis 0.99 hid 0.01  R_hid 0.132 [0.1081, 0.1597] EVICTED  R_vis 0.265  R_hid_rsw 0.127
+  gla8: C_hid 1.09 [0.88, 1.2988]  C_hid_rsw 1.09  C_vis 1.22  hide 11.99  Pctx vis 0.81 hid 0.00  R_hid 0.141 [0.1151, 0.1702] EVICTED  R_vis 0.159  R_hid_rsw 0.138
+  [matched gap 64] R_F {1: 0.5903, 2: 0.5979, 4: 0.2293, 8: 0.178}  (gate at that gap True)
+
+=== gla TOPIC draw B gap 64 (primary): n_pairs 16  gate True pure acc 0.875 UNSATURATED  verdict STAYS  testable rungs [1, 2, 4, 8]  [log-margin version: STAYS]
+  gla0: acc_vis 0.88  P_T 0.708 [0.6075, 0.7933]  P_T_rsw 0.710  C_T 9.31  pdon hid_sw 0.74 rswm 0.04 dist 0.74 id 0.03
+  gla1: acc_vis 0.97  P_T 0.806 [0.7387, 0.8646]  P_T_rsw 0.810  C_T 9.89  pdon hid_sw 0.83 rswm 0.03 dist 0.83 id 0.02  R_T 1.139 [1.0554, 1.2581] testable True
+  gla2: acc_vis 0.88  P_T 0.814 [0.748, 0.874]  P_T_rsw 0.814  C_T 11.39  pdon hid_sw 0.83 rswm 0.02 dist 0.83 id 0.02  R_T 1.150 [1.0688, 1.2562] testable True
+  gla4: acc_vis 0.97  P_T 0.735 [0.6514, 0.8162]  P_T_rsw 0.735  C_T 8.96  pdon hid_sw 0.76 rswm 0.02 dist 0.75 id 0.02  R_T 1.039 [0.9171, 1.1811] testable True
+  gla8: acc_vis 0.97  P_T 0.743 [0.6618, 0.8171]  P_T_rsw 0.744  C_T 10.01  pdon hid_sw 0.78 rswm 0.04 dist 0.80 id 0.03  R_T 1.050 [0.966, 1.1628] testable True
+  matched-gap R_T - R_F {'gla1': {'R_T_minus_R_F': 0.5486, 'ci': [0.4379, 0.6805]}, 'gla2': {'R_T_minus_R_F': 0.5522, 'ci': [0.4444, 0.6704]}, 'gla4': {'R_T_minus_R_F': 0.8099, 'ci': [0.6807, 0.9549]}, 'gla8': {'R_T_minus_R_F': 0.8725, 'ci': [0.7781, 0.9907]}}
+
+=== gla TOPIC draw B gap 128 (gap128): n_pairs 16  gate True pure acc 0.656 UNSATURATED  verdict STAYS  testable rungs [1, 2, 4, 8]  [log-margin version: STAYS]
+  gla0: acc_vis 0.66  P_T 0.536 [0.4248, 0.6514]  P_T_rsw 0.536  C_T 7.41  pdon hid_sw 0.57 rswm 0.03 dist 0.57 id 0.03
+  gla1: acc_vis 0.88  P_T 0.653 [0.5674, 0.7344]  P_T_rsw 0.659  C_T 7.97  pdon hid_sw 0.69 rswm 0.04 dist 0.69 id 0.02  R_T 1.218 [1.0869, 1.4012] testable True
+  gla2: acc_vis 0.81  P_T 0.652 [0.5708, 0.7325]  P_T_rsw 0.652  C_T 8.47  pdon hid_sw 0.67 rswm 0.02 dist 0.67 id 0.02  R_T 1.216 [1.0679, 1.4518] testable True
+  gla4: acc_vis 0.69  P_T 0.476 [0.3707, 0.5765]  P_T_rsw 0.476  C_T 6.17  pdon hid_sw 0.51 rswm 0.04 dist 0.51 id 0.04  R_T 0.887 [0.7485, 1.0188] testable True
+  gla8: acc_vis 0.94  P_T 0.609 [0.5, 0.7144]  P_T_rsw 0.609  C_T 7.84  pdon hid_sw 0.63 rswm 0.02 dist 0.64 id 0.02  R_T 1.136 [1.0458, 1.2701] testable True
+
+=== hgrn FACTS draw A: n_items 32 primary gaps [128, 512, 1024]  gate True  verdict GRADUAL  takeover TAKEOVER  R {1: 0.5512, 2: 0.276, 4: 0.0692, 8: 0.0646}
+  hgrn0: C_hid 8.88 [8.0856, 9.6879]  C_hid_rsw 8.97  C_vis 8.88  hide 0.00  Pctx vis 0.72 hid 0.72
+  hgrn1: C_hid 4.89 [4.3628, 5.453]  C_hid_rsw 4.86  C_vis 6.07  hide 4.43  Pctx vis 0.56 hid 0.05  R_hid 0.551 [0.4815, 0.6267] RETAINED  R_vis 0.683  R_hid_rsw 0.541
+  hgrn2: C_hid 2.45 [2.0806, 2.8449]  C_hid_rsw 2.48  C_vis 3.76  hide 8.76  Pctx vis 0.66 hid 0.01  R_hid 0.276 [0.2419, 0.3134] PARTIAL  R_vis 0.423  R_hid_rsw 0.276
+  hgrn4: C_hid 0.61 [0.3835, 0.8426]  C_hid_rsw 0.63  C_vis 0.51  hide 15.06  Pctx vis 0.97 hid 0.00  R_hid 0.069 [0.0458, 0.0907] EVICTED  R_vis 0.058  R_hid_rsw 0.070
+  hgrn8: C_hid 0.57 [0.4259, 0.723]  C_hid_rsw 0.58  C_vis 0.64  hide 12.52  Pctx vis 0.81 hid 0.00  R_hid 0.065 [0.0488, 0.0819] EVICTED  R_vis 0.072  R_hid_rsw 0.065
+  [matched gap 128] R_F {1: 0.5736, 2: 0.3902, 4: 0.0819, 8: 0.0783}  (gate at that gap True)
+
+=== hgrn TOPIC draw A gap 128 (primary): n_pairs 16  gate True pure acc 0.969 NEAR-CEILING  verdict MIXED  testable rungs [1, 2, 4, 8]  [log-margin version: MIXED]
+  hgrn0: acc_vis 0.97  P_T 0.854 [0.7991, 0.904]  P_T_rsw 0.846  C_T 10.48  pdon hid_sw 0.87 rswm 0.02 dist 0.87 id 0.02
+  hgrn1: acc_vis 0.84  P_T 0.764 [0.6564, 0.8629]  P_T_rsw 0.756  C_T 9.69  pdon hid_sw 0.79 rswm 0.02 dist 0.79 id 0.02  R_T 0.895 [0.8117, 0.9615] testable True
+  hgrn2: acc_vis 0.88  P_T 0.605 [0.5061, 0.6965]  P_T_rsw 0.607  C_T 6.53  pdon hid_sw 0.65 rswm 0.04 dist 0.65 id 0.06  R_T 0.708 [0.6156, 0.7845] testable True
+  hgrn4: acc_vis 0.88  P_T 0.797 [0.7082, 0.8779]  P_T_rsw 0.794  C_T 10.03  pdon hid_sw 0.82 rswm 0.02 dist 0.81 id 0.02  R_T 0.933 [0.8639, 1.0024] testable True
+  hgrn8: acc_vis 0.94  P_T 0.691 [0.591, 0.7806]  P_T_rsw 0.685  C_T 7.65  pdon hid_sw 0.72 rswm 0.03 dist 0.73 id 0.03  R_T 0.808 [0.698, 0.9067] testable True
+  matched-gap R_T - R_F {'hgrn1': {'R_T_minus_R_F': 0.3211, 'ci': [0.1933, 0.4321]}, 'hgrn2': {'R_T_minus_R_F': 0.3174, 'ci': [0.2138, 0.4087]}, 'hgrn4': {'R_T_minus_R_F': 0.8507, 'ci': [0.7766, 0.925]}, 'hgrn8': {'R_T_minus_R_F': 0.7302, 'ci': [0.6144, 0.8276]}}
+
+=== hgrn FACTS draw B: n_items 32 primary gaps [128, 512, 1024]  gate True  verdict GRADUAL  takeover TAKEOVER  R {1: 0.43, 2: 0.2314, 4: 0.0683, 8: 0.0609}
+  hgrn0: C_hid 9.19 [8.5049, 9.8739]  C_hid_rsw 9.47  C_vis 9.19  hide 0.00  Pctx vis 0.78 hid 0.78
+  hgrn1: C_hid 3.95 [3.5357, 4.3839]  C_hid_rsw 3.93  C_vis 5.56  hide 5.21  Pctx vis 0.60 hid 0.07  R_hid 0.430 [0.3875, 0.4745] PARTIAL  R_vis 0.605  R_hid_rsw 0.415
+  hgrn2: C_hid 2.13 [1.8253, 2.4345]  C_hid_rsw 2.14  C_vis 3.26  hide 8.85  Pctx vis 0.73 hid 0.00  R_hid 0.231 [0.2079, 0.2562] EVICTED  R_vis 0.354  R_hid_rsw 0.226
+  hgrn4: C_hid 0.63 [0.4648, 0.8084]  C_hid_rsw 0.63  C_vis 0.48  hide 14.43  Pctx vis 0.91 hid 0.00  R_hid 0.068 [0.0501, 0.0884] EVICTED  R_vis 0.052  R_hid_rsw 0.067
+  hgrn8: C_hid 0.56 [0.4213, 0.688]  C_hid_rsw 0.58  C_vis 0.68  hide 12.11  Pctx vis 0.86 hid 0.00  R_hid 0.061 [0.0464, 0.0754] EVICTED  R_vis 0.074  R_hid_rsw 0.061
+  [matched gap 128] R_F {1: 0.4306, 2: 0.3247, 4: 0.0885, 8: 0.0724}  (gate at that gap True)
+
+=== hgrn TOPIC draw B gap 128 (primary): n_pairs 16  gate True pure acc 0.875 UNSATURATED  verdict MIXED  testable rungs [1, 2, 4, 8]  [log-margin version: MIXED]
+  hgrn0: acc_vis 0.88  P_T 0.747 [0.6549, 0.8296]  P_T_rsw 0.731  C_T 9.48  pdon hid_sw 0.78 rswm 0.03 dist 0.78 id 0.02
+  hgrn1: acc_vis 0.91  P_T 0.767 [0.6704, 0.8516]  P_T_rsw 0.757  C_T 10.21  pdon hid_sw 0.79 rswm 0.03 dist 0.79 id 0.02  R_T 1.027 [0.9548, 1.1041] testable True
+  hgrn2: acc_vis 0.72  P_T 0.478 [0.3404, 0.6122]  P_T_rsw 0.475  C_T 6.23  pdon hid_sw 0.54 rswm 0.06 dist 0.54 id 0.05  R_T 0.640 [0.5028, 0.7588] testable True
+  hgrn4: acc_vis 0.91  P_T 0.738 [0.6212, 0.8401]  P_T_rsw 0.733  C_T 9.41  pdon hid_sw 0.76 rswm 0.02 dist 0.75 id 0.02  R_T 0.988 [0.8992, 1.0733] testable True
+  hgrn8: acc_vis 0.88  P_T 0.629 [0.5322, 0.7157]  P_T_rsw 0.627  C_T 7.57  pdon hid_sw 0.66 rswm 0.03 dist 0.67 id 0.03  R_T 0.842 [0.7361, 0.9385] testable True
+  matched-gap R_T - R_F {'hgrn1': {'R_T_minus_R_F': 0.5961, 'ci': [0.5008, 0.6913]}, 'hgrn2': {'R_T_minus_R_F': 0.3157, 'ci': [0.1678, 0.4426]}, 'hgrn4': {'R_T_minus_R_F': 0.8995, 'ci': [0.8071, 0.9917]}, 'hgrn8': {'R_T_minus_R_F': 0.7698, 'ci': [0.66, 0.8673]}}
+
+=== ret FACTS draw A: n_items 32 primary gaps [128, 512, 1024]  gate True  verdict GRADUAL  takeover TAKEOVER  R {1: 0.3429, 2: 0.1212, 4: 0.1654, 8: 0.0541}
+  ret0: C_hid 7.48 [6.7756, 8.1834]  C_hid_rsw 7.57  C_vis 7.48  hide 0.00  Pctx vis 0.45 hid 0.45
+  ret1: C_hid 2.57 [2.13, 3.0005]  C_hid_rsw 2.57  C_vis 4.48  hide 4.81  Pctx vis 0.36 hid 0.00  R_hid 0.343 [0.295, 0.3902] PARTIAL  R_vis 0.598  R_hid_rsw 0.339
+  ret2: C_hid 0.91 [0.6735, 1.1339]  C_hid_rsw 0.90  C_vis 0.52  hide 10.91  Pctx vis 0.77 hid 0.01  R_hid 0.121 [0.0961, 0.1452] EVICTED  R_vis 0.070  R_hid_rsw 0.119
+  ret4: C_hid 1.24 [0.959, 1.5421]  C_hid_rsw 1.23  C_vis 1.17  hide 11.59  Pctx vis 0.83 hid 0.00  R_hid 0.165 [0.136, 0.1954] EVICTED  R_vis 0.156  R_hid_rsw 0.163
+  ret8: C_hid 0.40 [0.3098, 0.507]  C_hid_rsw 0.40  C_vis 0.17  hide 13.67  Pctx vis 0.76 hid 0.00  R_hid 0.054 [0.042, 0.0678] EVICTED  R_vis 0.023  R_hid_rsw 0.053
+  [matched gap 64] R_F {1: 0.5056, 2: 0.3888, 4: 0.3136, 8: 0.1243}  (gate at that gap True)
+
+=== ret TOPIC draw A gap 64 (primary): n_pairs 16  gate True pure acc 0.969 NEAR-CEILING  verdict STAYS  testable rungs [1, 2, 4, 8]  [log-margin version: STAYS]
+  ret0: acc_vis 0.97  P_T 0.704 [0.6039, 0.797]  P_T_rsw 0.705  C_T 8.14  pdon hid_sw 0.74 rswm 0.04 dist 0.74 id 0.04
+  ret1: acc_vis 0.88  P_T 0.733 [0.6325, 0.827]  P_T_rsw 0.733  C_T 8.53  pdon hid_sw 0.78 rswm 0.04 dist 0.77 id 0.04  R_T 1.040 [0.9499, 1.1453] testable True
+  ret2: acc_vis 0.88  P_T 0.697 [0.6047, 0.7847]  P_T_rsw 0.697  C_T 8.48  pdon hid_sw 0.75 rswm 0.05 dist 0.73 id 0.05  R_T 0.990 [0.8901, 1.1202] testable True
+  ret4: acc_vis 0.94  P_T 0.632 [0.5382, 0.7113]  P_T_rsw 0.632  C_T 6.80  pdon hid_sw 0.69 rswm 0.05 dist 0.69 id 0.05  R_T 0.897 [0.8149, 0.9935] testable True
+  ret8: acc_vis 0.97  P_T 0.592 [0.4913, 0.6894]  P_T_rsw 0.592  C_T 7.00  pdon hid_sw 0.63 rswm 0.04 dist 0.63 id 0.04  R_T 0.840 [0.7303, 0.9689] testable True
+  matched-gap R_T - R_F {'ret1': {'R_T_minus_R_F': 0.5348, 'ci': [0.4282, 0.657]}, 'ret2': {'R_T_minus_R_F': 0.6011, 'ci': [0.4736, 0.7521]}, 'ret4': {'R_T_minus_R_F': 0.5838, 'ci': [0.4893, 0.6854]}, 'ret8': {'R_T_minus_R_F': 0.7161, 'ci': [0.6047, 0.8465]}}
+
+=== ret TOPIC draw A gap 128 (gap128): n_pairs 16  gate True pure acc 0.781 UNSATURATED  verdict MIXED  testable rungs [1, 4, 8]  [log-margin version: MIXED]
+  ret0: acc_vis 0.78  P_T 0.414 [0.331, 0.4972]  P_T_rsw 0.415  C_T 4.99  pdon hid_sw 0.49 rswm 0.08 dist 0.49 id 0.07
+  ret1: acc_vis 0.78  P_T 0.370 [0.3021, 0.44]  P_T_rsw 0.370  C_T 4.73  pdon hid_sw 0.44 rswm 0.07 dist 0.44 id 0.07  R_T 0.892 [0.6962, 1.1266] testable True
+  ret2: acc_vis 0.47  P_T 0.334 [0.2378, 0.4252]  P_T_rsw 0.334  C_T 4.52  pdon hid_sw 0.39 rswm 0.05 dist 0.38 id 0.05  R_T 0.807 [0.621, 1.0059] testable False
+  ret4: acc_vis 0.91  P_T 0.265 [0.2131, 0.3186]  P_T_rsw 0.265  C_T 3.86  pdon hid_sw 0.33 rswm 0.06 dist 0.32 id 0.06  R_T 0.639 [0.537, 0.7588] testable True
+  ret8: acc_vis 0.97  P_T 0.275 [0.2247, 0.3319]  P_T_rsw 0.275  C_T 3.47  pdon hid_sw 0.36 rswm 0.08 dist 0.34 id 0.09  R_T 0.665 [0.5558, 0.7946] testable True
+
+=== ret FACTS draw B: n_items 32 primary gaps [128, 512, 1024]  gate True  verdict GRADUAL  takeover TAKEOVER  R {1: 0.3873, 2: 0.0793, 4: 0.1093, 8: 0.05}
+  ret0: C_hid 6.86 [6.1429, 7.6004]  C_hid_rsw 6.94  C_vis 6.86  hide 0.00  Pctx vis 0.50 hid 0.50
+  ret1: C_hid 2.66 [2.1114, 3.2366]  C_hid_rsw 2.65  C_vis 4.59  hide 4.58  Pctx vis 0.44 hid 0.05  R_hid 0.387 [0.3282, 0.4493] PARTIAL  R_vis 0.669  R_hid_rsw 0.381
+  ret2: C_hid 0.54 [0.3161, 0.8355]  C_hid_rsw 0.54  C_vis 0.55  hide 10.62  Pctx vis 0.75 hid 0.00  R_hid 0.079 [0.0475, 0.1163] EVICTED  R_vis 0.080  R_hid_rsw 0.078
+  ret4: C_hid 0.75 [0.5852, 0.9186]  C_hid_rsw 0.74  C_vis 0.96  hide 11.47  Pctx vis 0.90 hid 0.00  R_hid 0.109 [0.088, 0.1308] EVICTED  R_vis 0.140  R_hid_rsw 0.107
+  ret8: C_hid 0.34 [0.2756, 0.4161]  C_hid_rsw 0.34  C_vis 0.34  hide 12.50  Pctx vis 0.81 hid 0.02  R_hid 0.050 [0.0409, 0.0601] EVICTED  R_vis 0.049  R_hid_rsw 0.049
+  [matched gap 64] R_F {1: 0.5884, 2: 0.293, 4: 0.2098, 8: 0.0965}  (gate at that gap True)
+
+=== ret TOPIC draw B gap 64 (primary): n_pairs 16  gate True pure acc 0.688 UNSATURATED  verdict STAYS  testable rungs [1, 2, 4, 8]  [log-margin version: STAYS]
+  ret0: acc_vis 0.69  P_T 0.552 [0.4162, 0.6782]  P_T_rsw 0.553  C_T 7.35  pdon hid_sw 0.58 rswm 0.03 dist 0.58 id 0.03
+  ret1: acc_vis 0.78  P_T 0.720 [0.6116, 0.8215]  P_T_rsw 0.721  C_T 9.41  pdon hid_sw 0.75 rswm 0.03 dist 0.75 id 0.02  R_T 1.304 [1.1677, 1.5275] testable True
+  ret2: acc_vis 0.88  P_T 0.657 [0.5547, 0.7516]  P_T_rsw 0.657  C_T 8.87  pdon hid_sw 0.69 rswm 0.03 dist 0.68 id 0.03  R_T 1.189 [1.02, 1.441] testable True
+  ret4: acc_vis 0.84  P_T 0.503 [0.4051, 0.6006]  P_T_rsw 0.503  C_T 6.72  pdon hid_sw 0.54 rswm 0.04 dist 0.54 id 0.04  R_T 0.910 [0.7587, 1.1287] testable True
+  ret8: acc_vis 0.91  P_T 0.539 [0.4336, 0.6379]  P_T_rsw 0.539  C_T 6.83  pdon hid_sw 0.57 rswm 0.04 dist 0.57 id 0.03  R_T 0.975 [0.8617, 1.1341] testable True
+  matched-gap R_T - R_F {'ret1': {'R_T_minus_R_F': 0.7157, 'ci': [0.5654, 0.9464]}, 'ret2': {'R_T_minus_R_F': 0.8958, 'ci': [0.7153, 1.1705]}, 'ret4': {'R_T_minus_R_F': 0.6999, 'ci': [0.5413, 0.916]}, 'ret8': {'R_T_minus_R_F': 0.8784, 'ci': [0.7632, 1.0404]}}
+
+=== ret TOPIC draw B gap 128 (gap128): n_pairs 16  gate False pure acc 0.562 UNTESTABLE-ACC  verdict NOT-TESTABLE  testable rungs [1, 4, 8]  [log-margin version: NOT-TESTABLE]
+  ret0: acc_vis 0.56  P_T 0.347 [0.2535, 0.4443]  P_T_rsw 0.347  C_T 4.66  pdon hid_sw 0.41 rswm 0.06 dist 0.41 id 0.06
+  ret1: acc_vis 0.75  P_T 0.452 [0.3358, 0.5743]  P_T_rsw 0.453  C_T 5.33  pdon hid_sw 0.50 rswm 0.05 dist 0.50 id 0.04  R_T 1.303 [1.0812, 1.5726] testable True
+  ret2: acc_vis 0.59  P_T 0.406 [0.2966, 0.5153]  P_T_rsw 0.406  C_T 5.22  pdon hid_sw 0.45 rswm 0.05 dist 0.45 id 0.05  R_T 1.169 [0.9237, 1.4623] testable False
+  ret4: acc_vis 0.69  P_T 0.266 [0.1759, 0.361]  P_T_rsw 0.266  C_T 3.97  pdon hid_sw 0.32 rswm 0.06 dist 0.32 id 0.06  R_T 0.766 [0.6433, 0.8703] testable True
+  ret8: acc_vis 0.75  P_T 0.262 [0.1731, 0.3602]  P_T_rsw 0.262  C_T 3.78  pdon hid_sw 0.31 rswm 0.05 dist 0.30 id 0.05  R_T 0.755 [0.5767, 0.9251] testable True
+
+=== VERDICTS
+gla: facts GRADUAL ['GRADUAL', 'GRADUAL']; keyed takeover TAKEOVER ['TAKEOVER', 'TAKEOVER']; topic STAYS ['STAYS', 'STAYS'] saturation ['NEAR-CEILING', 'UNSATURATED']; Q3 STAYS-NEAR-CEILING (not informative about the keyless split)
+    pooled R {1: 0.3928, 2: 0.3913, 4: 0.1593, 8: 0.1539} {1: [0.3518, 0.4363], 2: [0.352, 0.4342], 4: [0.1371, 0.1802], 8: [0.1335, 0.1761]} monotone True; R_F at gap_t {1: 0.5806, 2: 0.6155, 4: 0.2479, 8: 0.1742}
+    pooled R_T {1: 1.0996, 2: 1.0849, 4: 0.971, 8: 1.0535} {1: [1.0466, 1.1626], 2: [1.0365, 1.1412], 4: [0.8954, 1.0557], 8: [1.0073, 1.1122]}
+hgrn: facts GRADUAL ['GRADUAL', 'GRADUAL']; keyed takeover TAKEOVER ['TAKEOVER', 'TAKEOVER']; topic MIXED ['MIXED', 'MIXED'] saturation ['NEAR-CEILING', 'UNSATURATED']; Q3 INCONCLUSIVE
+    pooled R {1: 0.4895, 2: 0.2533, 4: 0.0687, 8: 0.0627} {1: [0.4449, 0.5331], 2: [0.2326, 0.2754], 4: [0.0546, 0.0828], 8: [0.0514, 0.0732]} monotone True; R_F at gap_t {1: 0.5029, 2: 0.3578, 4: 0.0852, 8: 0.0754}
+    pooled R_T {1: 0.9563, 2: 0.6763, 4: 0.9584, 8: 0.8242} {1: [0.8992, 1.0111], 2: [0.6058, 0.7483], 4: [0.9006, 1.0126], 8: [0.7507, 0.8978]}
+ret: facts GRADUAL ['GRADUAL', 'GRADUAL']; keyed takeover TAKEOVER ['TAKEOVER', 'TAKEOVER']; topic STAYS ['STAYS', 'STAYS'] saturation ['NEAR-CEILING', 'UNSATURATED']; Q3 STAYS-NEAR-CEILING (not informative about the keyless split)
+    pooled R {1: 0.3641, 2: 0.1011, 4: 0.1385, 8: 0.0521} {1: [0.3272, 0.4021], 2: [0.0795, 0.1237], 4: [0.1174, 0.1596], 8: [0.0446, 0.0602]} monotone False; R_F at gap_t {1: 0.546, 2: 0.3421, 4: 0.263, 8: 0.1108}
+    pooled R_T {1: 1.1563, 2: 1.0773, 4: 0.9028, 8: 0.8995} {1: [1.0704, 1.2586], 2: [0.9798, 1.2018], 4: [0.8205, 1.0047], 8: [0.8185, 0.9899]}
+
+Cross-family (keyed): KEYED_TAKEOVER_GENERAL  ({'gla': 'TAKEOVER', 'hgrn': 'TAKEOVER', 'ret': 'TAKEOVER'})

@@ -1,0 +1,616 @@
+{
+ "tag": "ret4",
+ "model": "m-a-p/1.3B-100B-RetNet-hybrid-6-1",
+ "family": "ret",
+ "softmax_layers": [
+  5,
+  11,
+  17,
+  23
+ ],
+ "n_linear": 20,
+ "linear_types": [
+  "MultiScaleRetention"
+ ],
+ "load_report": {
+  "missing_keys": [],
+  "unexpected_keys": [],
+  "mismatched_keys": [],
+  "allowed": "attn[.]D$",
+  "unmatched": 0
+ },
+ "stage": "run",
+ "checks": {
+  "plain_vs_seg_max": 2.765655517578125e-05,
+  "lam1_max": 1.430511474609375e-05,
+  "empty_hide_max": 0.0,
+  "hid_vs_vis_max": 11.43819808959961,
+  "topic_plain_vs_seg_max": 9.5367431640625e-06,
+  "topic_lam1_max": 1.33514404296875e-05,
+  "topic_empty_hide_max": 0.0,
+  "topic_hid_vs_vis_max": 6.819305419921875
+ },
+ "pad_ids": [
+  13
+ ],
+ "decision": {
+  "fam": "ret",
+  "known": "lab_runs/pub39/zl3/known_ret.json",
+  "tags": [
+   "ret0",
+   "ret1",
+   "ret2",
+   "ret4",
+   "ret8"
+  ],
+  "S_a": {
+   "ret0": {
+    "plumbing": true,
+    "known_ok": true
+   },
+   "ret1": {
+    "plumbing": true,
+    "known_ok": true
+   },
+   "ret2": {
+    "plumbing": true,
+    "known_ok": true
+   },
+   "ret4": {
+    "plumbing": true,
+    "known_ok": true
+   },
+   "ret8": {
+    "plumbing": true,
+    "known_ok": true
+   }
+  },
+  "S_a_all": true,
+  "C_pure_screen": {
+   "32": 12.623,
+   "64": 11.441,
+   "128": 10.452,
+   "512": 10.936,
+   "1024": 1.341
+  },
+  "S_c_items": {
+   "A": 47,
+   "B": 42,
+   "ok": true
+  },
+  "facts_line_passed": true,
+  "facts_testable": true,
+  "facts_rule": "C(512) >= 1.0: default gaps",
+  "gaps_f_primary": [
+   128,
+   512,
+   1024
+  ],
+  "pilot_acc": {
+   "ret0": {
+    "16": 1.0,
+    "32": 0.975,
+    "64": 0.7,
+    "128": 0.525
+   },
+   "ret1": {
+    "16": 0.975,
+    "32": 0.975,
+    "64": 0.925,
+    "128": 0.575
+   },
+   "ret2": {
+    "16": 1.0,
+    "32": 0.95,
+    "64": 0.9,
+    "128": 0.4
+   },
+   "ret4": {
+    "16": 1.0,
+    "32": 0.925,
+    "64": 0.9,
+    "128": 0.75
+   },
+   "ret8": {
+    "16": 1.0,
+    "32": 0.975,
+    "64": 0.975,
+    "128": 0.85
+   }
+  },
+  "gap_t": 64,
+  "topic_pilot_pass": true,
+  "pilot_pure_in_band_at_gap_t": true,
+  "gaps_t": [
+   64,
+   128
+  ],
+  "gaps_f": [
+   64,
+   128,
+   512,
+   1024
+  ]
+ },
+ "draw": "B",
+ "arm": "topic",
+ "conds": [
+  "vis_id",
+  "vis_sw",
+  "vis_rsw",
+  "vis_rswm",
+  "vis_dist",
+  "hid_id",
+  "hid_sw",
+  "hid_rsw",
+  "hid_rswm",
+  "hid_dist"
+ ],
+ "rows": [
+  {
+   "row": "tB00a",
+   "pair": "tB00",
+   "host": "medicine",
+   "donor": "gardening",
+   "host_para": 3,
+   "donor_para": 2,
+   "host_idx": 3,
+   "donor_idx": 7,
+   "pad_host": 8,
+   "pad_donor": 0
+  },
+  {
+   "row": "tB00b",
+   "pair": "tB00",
+   "host": "gardening",
+   "donor": "medicine",
+   "host_para": 2,
+   "donor_para": 3,
+   "host_idx": 7,
+   "donor_idx": 3,
+   "pad_host": 0,
+   "pad_donor": 8
+  },
+  {
+   "row": "tB01a",
+   "pair": "tB01",
+   "host": "sailing",
+   "donor": "chess",
+   "host_para": 3,
+   "donor_para": 3,
+   "host_idx": 4,
+   "donor_idx": 9,
+   "pad_host": 7,
+   "pad_donor": 0
+  },
+  {
+   "row": "tB01b",
+   "pair": "tB01",
+   "host": "chess",
+   "donor": "sailing",
+   "host_para": 3,
+   "donor_para": 3,
+   "host_idx": 9,
+   "donor_idx": 4,
+   "pad_host": 0,
+   "pad_donor": 7
+  },
+  {
+   "row": "tB02a",
+   "pair": "tB02",
+   "host": "cooking",
+   "donor": "banking",
+   "host_para": 2,
+   "donor_para": 2,
+   "host_idx": 0,
+   "donor_idx": 6,
+   "pad_host": 0,
+   "pad_donor": 3
+  },
+  {
+   "row": "tB02b",
+   "pair": "tB02",
+   "host": "banking",
+   "donor": "cooking",
+   "host_para": 2,
+   "donor_para": 2,
+   "host_idx": 6,
+   "donor_idx": 0,
+   "pad_host": 3,
+   "pad_donor": 0
+  },
+  {
+   "row": "tB03a",
+   "pair": "tB03",
+   "host": "cooking",
+   "donor": "medicine",
+   "host_para": 2,
+   "donor_para": 2,
+   "host_idx": 0,
+   "donor_idx": 3,
+   "pad_host": 0,
+   "pad_donor": 1
+  },
+  {
+   "row": "tB03b",
+   "pair": "tB03",
+   "host": "medicine",
+   "donor": "cooking",
+   "host_para": 2,
+   "donor_para": 2,
+   "host_idx": 3,
+   "donor_idx": 0,
+   "pad_host": 1,
+   "pad_donor": 0
+  },
+  {
+   "row": "tB04a",
+   "pair": "tB04",
+   "host": "medicine",
+   "donor": "banking",
+   "host_para": 2,
+   "donor_para": 3,
+   "host_idx": 3,
+   "donor_idx": 6,
+   "pad_host": 0,
+   "pad_donor": 7
+  },
+  {
+   "row": "tB04b",
+   "pair": "tB04",
+   "host": "banking",
+   "donor": "medicine",
+   "host_para": 3,
+   "donor_para": 2,
+   "host_idx": 6,
+   "donor_idx": 3,
+   "pad_host": 7,
+   "pad_donor": 0
+  },
+  {
+   "row": "tB05a",
+   "pair": "tB05",
+   "host": "football",
+   "donor": "medicine",
+   "host_para": 2,
+   "donor_para": 2,
+   "host_idx": 1,
+   "donor_idx": 3,
+   "pad_host": 6,
+   "pad_donor": 0
+  },
+  {
+   "row": "tB05b",
+   "pair": "tB05",
+   "host": "medicine",
+   "donor": "football",
+   "host_para": 2,
+   "donor_para": 2,
+   "host_idx": 3,
+   "donor_idx": 1,
+   "pad_host": 0,
+   "pad_donor": 6
+  },
+  {
+   "row": "tB06a",
+   "pair": "tB06",
+   "host": "banking",
+   "donor": "gardening",
+   "host_para": 2,
+   "donor_para": 3,
+   "host_idx": 6,
+   "donor_idx": 7,
+   "pad_host": 1,
+   "pad_donor": 0
+  },
+  {
+   "row": "tB06b",
+   "pair": "tB06",
+   "host": "gardening",
+   "donor": "banking",
+   "host_para": 3,
+   "donor_para": 2,
+   "host_idx": 7,
+   "donor_idx": 6,
+   "pad_host": 0,
+   "pad_donor": 1
+  },
+  {
+   "row": "tB07a",
+   "pair": "tB07",
+   "host": "music",
+   "donor": "chess",
+   "host_para": 2,
+   "donor_para": 2,
+   "host_idx": 5,
+   "donor_idx": 9,
+   "pad_host": 4,
+   "pad_donor": 0
+  },
+  {
+   "row": "tB07b",
+   "pair": "tB07",
+   "host": "chess",
+   "donor": "music",
+   "host_para": 2,
+   "donor_para": 2,
+   "host_idx": 9,
+   "donor_idx": 5,
+   "pad_host": 0,
+   "pad_donor": 4
+  },
+  {
+   "row": "tB08a",
+   "pair": "tB08",
+   "host": "music",
+   "donor": "aviation",
+   "host_para": 3,
+   "donor_para": 2,
+   "host_idx": 5,
+   "donor_idx": 8,
+   "pad_host": 2,
+   "pad_donor": 0
+  },
+  {
+   "row": "tB08b",
+   "pair": "tB08",
+   "host": "aviation",
+   "donor": "music",
+   "host_para": 2,
+   "donor_para": 3,
+   "host_idx": 8,
+   "donor_idx": 5,
+   "pad_host": 0,
+   "pad_donor": 2
+  },
+  {
+   "row": "tB09a",
+   "pair": "tB09",
+   "host": "football",
+   "donor": "aviation",
+   "host_para": 3,
+   "donor_para": 3,
+   "host_idx": 1,
+   "donor_idx": 8,
+   "pad_host": 2,
+   "pad_donor": 0
+  },
+  {
+   "row": "tB09b",
+   "pair": "tB09",
+   "host": "aviation",
+   "donor": "football",
+   "host_para": 3,
+   "donor_para": 3,
+   "host_idx": 8,
+   "donor_idx": 1,
+   "pad_host": 0,
+   "pad_donor": 2
+  },
+  {
+   "row": "tB10a",
+   "pair": "tB10",
+   "host": "astronomy",
+   "donor": "music",
+   "host_para": 2,
+   "donor_para": 3,
+   "host_idx": 2,
+   "donor_idx": 5,
+   "pad_host": 0,
+   "pad_donor": 1
+  },
+  {
+   "row": "tB10b",
+   "pair": "tB10",
+   "host": "music",
+   "donor": "astronomy",
+   "host_para": 3,
+   "donor_para": 2,
+   "host_idx": 5,
+   "donor_idx": 2,
+   "pad_host": 1,
+   "pad_donor": 0
+  },
+  {
+   "row": "tB11a",
+   "pair": "tB11",
+   "host": "cooking",
+   "donor": "sailing",
+   "host_para": 3,
+   "donor_para": 3,
+   "host_idx": 0,
+   "donor_idx": 4,
+   "pad_host": 7,
+   "pad_donor": 0
+  },
+  {
+   "row": "tB11b",
+   "pair": "tB11",
+   "host": "sailing",
+   "donor": "cooking",
+   "host_para": 3,
+   "donor_para": 3,
+   "host_idx": 4,
+   "donor_idx": 0,
+   "pad_host": 0,
+   "pad_donor": 7
+  },
+  {
+   "row": "tB12a",
+   "pair": "tB12",
+   "host": "football",
+   "donor": "music",
+   "host_para": 2,
+   "donor_para": 2,
+   "host_idx": 1,
+   "donor_idx": 5,
+   "pad_host": 5,
+   "pad_donor": 0
+  },
+  {
+   "row": "tB12b",
+   "pair": "tB12",
+   "host": "music",
+   "donor": "football",
+   "host_para": 2,
+   "donor_para": 2,
+   "host_idx": 5,
+   "donor_idx": 1,
+   "pad_host": 0,
+   "pad_donor": 5
+  },
+  {
+   "row": "tB13a",
+   "pair": "tB13",
+   "host": "cooking",
+   "donor": "music",
+   "host_para": 3,
+   "donor_para": 2,
+   "host_idx": 0,
+   "donor_idx": 5,
+   "pad_host": 6,
+   "pad_donor": 0
+  },
+  {
+   "row": "tB13b",
+   "pair": "tB13",
+   "host": "music",
+   "donor": "cooking",
+   "host_para": 2,
+   "donor_para": 3,
+   "host_idx": 5,
+   "donor_idx": 0,
+   "pad_host": 0,
+   "pad_donor": 6
+  },
+  {
+   "row": "tB14a",
+   "pair": "tB14",
+   "host": "sailing",
+   "donor": "gardening",
+   "host_para": 2,
+   "donor_para": 2,
+   "host_idx": 4,
+   "donor_idx": 7,
+   "pad_host": 2,
+   "pad_donor": 0
+  },
+  {
+   "row": "tB14b",
+   "pair": "tB14",
+   "host": "gardening",
+   "donor": "sailing",
+   "host_para": 2,
+   "donor_para": 2,
+   "host_idx": 7,
+   "donor_idx": 4,
+   "pad_host": 0,
+   "pad_donor": 2
+  },
+  {
+   "row": "tB15a",
+   "pair": "tB15",
+   "host": "astronomy",
+   "donor": "chess",
+   "host_para": 3,
+   "donor_para": 2,
+   "host_idx": 2,
+   "donor_idx": 9,
+   "pad_host": 5,
+   "pad_donor": 0
+  },
+  {
+   "row": "tB15b",
+   "pair": "tB15",
+   "host": "chess",
+   "donor": "astronomy",
+   "host_para": 2,
+   "donor_para": 3,
+   "host_idx": 9,
+   "donor_idx": 2,
+   "pad_host": 0,
+   "pad_donor": 5
+  }
+ ],
+ "gaps": [
+  64,
+  128
+ ],
+ "topics": [
+  "cooking",
+  "football",
+  "astronomy",
+  "medicine",
+  "sailing",
+  "music",
+  "banking",
+  "gardening",
+  "aviation",
+  "chess"
+ ],
+ "class_ids": {
+  "cooking": [
+   2887,
+   4014,
+   13198,
+   21116,
+   22411
+  ],
+  "football": [
+   6569,
+   8198,
+   8657,
+   22642
+  ],
+  "astronomy": [
+   2764,
+   7448,
+   15311,
+   28312
+  ],
+  "medicine": [
+   2528,
+   5714,
+   12502,
+   13500
+  ],
+  "sailing": [
+   1359,
+   11296,
+   12432,
+   19706
+  ],
+  "music": [
+   3427,
+   9184,
+   14493,
+   17937
+  ],
+  "banking": [
+   2445,
+   5206,
+   15978,
+   22265
+  ],
+  "gardening": [
+   8759,
+   9923,
+   11888,
+   13837
+  ],
+  "aviation": [
+   1182,
+   9314,
+   11470,
+   11475,
+   20387
+  ],
+  "chess": [
+   997,
+   2039,
+   3897
+  ]
+ },
+ "n_rows": 32,
+ "elapsed_s": 453.4904088973999
+}

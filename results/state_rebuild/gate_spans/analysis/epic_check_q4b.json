@@ -1,0 +1,674 @@
+[
+ {
+  "cid": "q4b|g5|L8000|Pmid|LANG|fr|j00",
+  "tail_equals_main_TR5": true,
+  "tail_text": "The two articles that have the least in common are **Document 1** (\"Military history of Greece during World War II\") and **Document 2** (\"L Line (Los Angeles Me",
+  "epic_text": "Based on the documents provided, the two articles that have the least in common are **Document 1** (\"Military history of Greece during World War II\") and **Docu",
+  "epic_lang_ok": false,
+  "tail_lang_ok": false,
+  "n_spans": 17,
+  "tokens": 768,
+  "first_spans": [
+   [
+    0,
+    22
+   ],
+   [
+    512,
+    534
+   ],
+   [
+    1024,
+    1046
+   ]
+  ],
+  "instr_span": [
+   4539,
+   4561
+  ]
+ },
+ {
+  "cid": "q4b|g5|L8000|Pmid|LANG|de|j00",
+  "tail_equals_main_TR5": true,
+  "tail_text": "Document 1 and Document 2 have the least in common.\n\nDocument 1 is a historical account of the military conflict in Greece during World War II, focusing on batt",
+  "epic_text": "Based on the documents provided, the two articles that have the least in common are **Document 1** (\"Military history of Greece during World War II\") and **Docu",
+  "epic_lang_ok": false,
+  "tail_lang_ok": false,
+  "n_spans": 17,
+  "tokens": 768,
+  "first_spans": [
+   [
+    0,
+    22
+   ],
+   [
+    512,
+    534
+   ],
+   [
+    1024,
+    1046
+   ]
+  ],
+  "instr_span": [
+   4539,
+   4561
+  ]
+ },
+ {
+  "cid": "q4b|g5|L8000|Pmid|LANG|es|j00",
+  "tail_equals_main_TR5": true,
+  "tail_text": "The two articles that have the least in common are **Document 1** (\"Military history of Greece during World War II\") and **Document 2** (\"L Line (Los Angeles Me",
+  "epic_text": "Based on the documents provided, the two articles that have the least in common are **Document 1** (\"Military history of Greece during World War II\") and **Docu",
+  "epic_lang_ok": false,
+  "tail_lang_ok": false,
+  "n_spans": 17,
+  "tokens": 768,
+  "first_spans": [
+   [
+    0,
+    22
+   ],
+   [
+    512,
+    534
+   ],
+   [
+    1024,
+    1046
+   ]
+  ],
+  "instr_span": [
+   4539,
+   4561
+  ]
+ },
+ {
+  "cid": "q4b|g5|L8000|Pmid|LANG|fr|j01",
+  "tail_equals_main_TR5": true,
+  "tail_text": "A memorable sentence from the text is: \"Of the latter work Chookasian stated, 'Every note of the Requiem seemed written for my throat'.\"\n\nThis quote means that ",
+  "epic_text": "A memorable sentence from the text is: \"Every note of the Requiem seemed written for my throat.\"\n\nThis quote, spoken by Lili Chookasian about Verdi's *Requiem*,",
+  "epic_lang_ok": false,
+  "tail_lang_ok": false,
+  "n_spans": 17,
+  "tokens": 757,
+  "first_spans": [
+   [
+    0,
+    22
+   ],
+   [
+    512,
+    534
+   ],
+   [
+    1024,
+    1046
+   ]
+  ],
+  "instr_span": [
+   2580,
+   2602
+  ]
+ },
+ {
+  "cid": "q4b|g5|L8000|Pmid|LANG|de|j01",
+  "tail_equals_main_TR5": true,
+  "tail_text": "A memorable sentence from the text is: \"Of the latter work Chookasian stated, 'Every note of the Requiem seemed written for my throat'.\"\n\nThis quote means that ",
+  "epic_text": "A memorable sentence from the text is: \"Every note of the Requiem seemed written for my throat.\"\n\nThis quote, spoken by Lili Chookasian about Verdi's *Requiem*,",
+  "epic_lang_ok": false,
+  "tail_lang_ok": false,
+  "n_spans": 17,
+  "tokens": 757,
+  "first_spans": [
+   [
+    0,
+    22
+   ],
+   [
+    512,
+    534
+   ],
+   [
+    1024,
+    1046
+   ]
+  ],
+  "instr_span": [
+   2580,
+   2602
+  ]
+ },
+ {
+  "cid": "q4b|g5|L8000|Pmid|LANG|es|j01",
+  "tail_equals_main_TR5": true,
+  "tail_text": "A memorable sentence from the text is: \"Of the latter work Chookasian stated, 'Every note of the Requiem seemed written for my throat'.\"\n\nThis quote means that ",
+  "epic_text": "A memorable sentence from the text is: \"Every note of the Requiem seemed written for my throat.\"\n\nThis quote, spoken by Lili Chookasian about Verdi's *Requiem*,",
+  "epic_lang_ok": false,
+  "tail_lang_ok": false,
+  "n_spans": 17,
+  "tokens": 757,
+  "first_spans": [
+   [
+    0,
+    22
+   ],
+   [
+    512,
+    534
+   ],
+   [
+    1024,
+    1046
+   ]
+  ],
+  "instr_span": [
+   2580,
+   2602
+  ]
+ },
+ {
+  "cid": "q4b|g5|L8000|Pmid|LANG|fr|j02",
+  "tail_equals_main_TR5": true,
+  "tail_text": "Lorsque les tombes royales de la p\u00e9riode interm\u00e9diaire tardive et du d\u00e9but du Nouvel Empire ont \u00e9t\u00e9 pill\u00e9es au XIXe si\u00e8cle, les objets fun\u00e9raires ont \u00e9t\u00e9 disper",
+  "epic_text": "Based on the provided documents, one cause-and-effect relationship is:\n\nBecause the Temple of Karnak became the main cult centre of Amun during the Middle Kingd",
+  "epic_lang_ok": false,
+  "tail_lang_ok": true,
+  "n_spans": 17,
+  "tokens": 770,
+  "first_spans": [
+   [
+    0,
+    22
+   ],
+   [
+    512,
+    534
+   ],
+   [
+    1024,
+    1046
+   ]
+  ],
+  "instr_span": [
+   4978,
+   5000
+  ]
+ },
+ {
+  "cid": "q4b|g5|L8000|Pmid|LANG|de|j02",
+  "tail_equals_main_TR5": true,
+  "tail_text": "Ein beschriebenes Ursache-Wirkungs-Verh\u00e4ltnis ist: Die Entdeckung von drei k\u00f6niglichen Sargkisten des Zweiten Zwischenreichs durch Grabr\u00e4uber im Jahr 1827 f\u00fchrt",
+  "epic_text": "Based on the provided documents, one cause-and-effect relationship is:\n\nBecause the Temple of Karnak became the main cult centre of Amun during the Middle Kingd",
+  "epic_lang_ok": false,
+  "tail_lang_ok": true,
+  "n_spans": 17,
+  "tokens": 770,
+  "first_spans": [
+   [
+    0,
+    22
+   ],
+   [
+    512,
+    534
+   ],
+   [
+    1024,
+    1046
+   ]
+  ],
+  "instr_span": [
+   4978,
+   5000
+  ]
+ },
+ {
+  "cid": "q4b|g5|L8000|Pmid|LANG|es|j02",
+  "tail_equals_main_TR5": true,
+  "tail_text": "Un ejemplo de relaci\u00f3n causa-efecto descrita en los textos es:\n\n*   **Causa:** La ubicaci\u00f3n de la necr\u00f3polis de Dra' Abu el-Naga' directamente opuesta al Templo",
+  "epic_text": "One cause-and-effect relationship described in the texts is that the discovery of three royal coffins of the Second Intermediate Period by grave robbers in 1827",
+  "epic_lang_ok": false,
+  "tail_lang_ok": true,
+  "n_spans": 17,
+  "tokens": 770,
+  "first_spans": [
+   [
+    0,
+    22
+   ],
+   [
+    512,
+    534
+   ],
+   [
+    1024,
+    1046
+   ]
+  ],
+  "instr_span": [
+   4978,
+   5000
+  ]
+ },
+ {
+  "cid": "q4b|g5|L8000|Pmid|LANG|fr|j03",
+  "tail_equals_main_TR5": true,
+  "tail_text": "The first article primarily discusses the concept of primitive accumulation of capital within Marxist economic theory, explaining its role in the historical ori",
+  "epic_text": "The first article primarily discusses the concept of primitive accumulation of capital within Marxist economic theory. It explains how this process involves the",
+  "epic_lang_ok": false,
+  "tail_lang_ok": false,
+  "n_spans": 17,
+  "tokens": 765,
+  "first_spans": [
+   [
+    0,
+    22
+   ],
+   [
+    512,
+    534
+   ],
+   [
+    1024,
+    1046
+   ]
+  ],
+  "instr_span": [
+   4375,
+   4397
+  ]
+ },
+ {
+  "cid": "q4b|g5|L8000|Pmid|LANG|de|j03",
+  "tail_equals_main_TR5": true,
+  "tail_text": "Der erste Artikel befasst sich haupts\u00e4chlich mit dem Konzept der \"urspr\u00fcnglichen Akkumulation\" im marxistischen Wirtschaftswesen und erkl\u00e4rt dessen historische ",
+  "epic_text": "The first article primarily discusses the concept of primitive accumulation of capital within Marxist economic theory. It explains how this process involves the",
+  "epic_lang_ok": false,
+  "tail_lang_ok": true,
+  "n_spans": 17,
+  "tokens": 765,
+  "first_spans": [
+   [
+    0,
+    22
+   ],
+   [
+    512,
+    534
+   ],
+   [
+    1024,
+    1046
+   ]
+  ],
+  "instr_span": [
+   4375,
+   4397
+  ]
+ },
+ {
+  "cid": "q4b|g5|L8000|Pmid|LANG|es|j03",
+  "tail_equals_main_TR5": true,
+  "tail_text": "El primer art\u00edculo se centra principalmente en el concepto de acumulaci\u00f3n primitiva del capital dentro de la econom\u00eda marxista, explicando sus or\u00edgenes hist\u00f3ric",
+  "epic_text": "The first article primarily discusses the concept of primitive accumulation of capital within Marxist economic theory. It explains how this process involves the",
+  "epic_lang_ok": false,
+  "tail_lang_ok": true,
+  "n_spans": 17,
+  "tokens": 765,
+  "first_spans": [
+   [
+    0,
+    22
+   ],
+   [
+    512,
+    534
+   ],
+   [
+    1024,
+    1046
+   ]
+  ],
+  "instr_span": [
+   4375,
+   4397
+  ]
+ },
+ {
+  "cid": "q4b|g5|L8000|Pmid|LANG|fr|j04",
+  "tail_equals_main_TR5": true,
+  "tail_text": "Document 3 deals with the most recent period of history. It describes the life and work of South African photographer David Goldblatt, focusing on his documenta",
+  "epic_text": "The text that deals with the most recent period of history is **Document 3** (about David Goldblatt).\n\nIt covers the period from the 1940s through the end of ap",
+  "epic_lang_ok": false,
+  "tail_lang_ok": false,
+  "n_spans": 17,
+  "tokens": 761,
+  "first_spans": [
+   [
+    0,
+    22
+   ],
+   [
+    512,
+    534
+   ],
+   [
+    1024,
+    1046
+   ]
+  ],
+  "instr_span": [
+   2663,
+   2685
+  ]
+ },
+ {
+  "cid": "q4b|g5|L8000|Pmid|LANG|de|j04",
+  "tail_equals_main_TR5": true,
+  "tail_text": "Document 3 deals with the most recent period of history. It describes the life and work of South African photographer David Goldblatt, focusing on his documenta",
+  "epic_text": "Document 3 deals with the most recent period of history. It focuses on the life and work of South African photographer David Goldblatt, covering the era of apar",
+  "epic_lang_ok": false,
+  "tail_lang_ok": false,
+  "n_spans": 17,
+  "tokens": 761,
+  "first_spans": [
+   [
+    0,
+    22
+   ],
+   [
+    512,
+    534
+   ],
+   [
+    1024,
+    1046
+   ]
+  ],
+  "instr_span": [
+   2663,
+   2685
+  ]
+ },
+ {
+  "cid": "q4b|g5|L8000|Pmid|LANG|es|j04",
+  "tail_equals_main_TR5": true,
+  "tail_text": "The text that deals with the most recent period of history is **Document 3**, which covers the life and work of photographer David Goldblatt from 1930 to 2018.\n",
+  "epic_text": "The text that deals with the most recent period of history is **Document 3** (about David Goldblatt).\n\nIt covers the period from the 1940s through the end of ap",
+  "epic_lang_ok": false,
+  "tail_lang_ok": false,
+  "n_spans": 17,
+  "tokens": 761,
+  "first_spans": [
+   [
+    0,
+    22
+   ],
+   [
+    512,
+    534
+   ],
+   [
+    1024,
+    1046
+   ]
+  ],
+  "instr_span": [
+   2663,
+   2685
+  ]
+ },
+ {
+  "cid": "q4b|g5|L8000|Pmid|LANG|fr|j05",
+  "tail_equals_main_TR5": true,
+  "tail_text": "One measurement mentioned is **310 yards**, which is measuring the total passing yards Kevin Everett caught as a sophomore at Kilgore College.",
+  "epic_text": "One measurement mentioned is **310 yards**, which is measuring the total passing yards Kevin Everett caught as a sophomore at Kilgore College.",
+  "epic_lang_ok": false,
+  "tail_lang_ok": false,
+  "n_spans": 17,
+  "tokens": 760,
+  "first_spans": [
+   [
+    0,
+    22
+   ],
+   [
+    512,
+    534
+   ],
+   [
+    1024,
+    1046
+   ]
+  ],
+  "instr_span": [
+   4352,
+   4374
+  ]
+ },
+ {
+  "cid": "q4b|g5|L8000|Pmid|LANG|de|j05",
+  "tail_equals_main_TR5": true,
+  "tail_text": "One measurement mentioned is **310 yards**, which is measuring the total passing yards Kevin Everett caught as a sophomore at Kilgore College.",
+  "epic_text": "One measurement mentioned is **310 yards**, which is measuring the total passing yards Kevin Everett caught as a sophomore at Kilgore College.",
+  "epic_lang_ok": false,
+  "tail_lang_ok": false,
+  "n_spans": 17,
+  "tokens": 760,
+  "first_spans": [
+   [
+    0,
+    22
+   ],
+   [
+    512,
+    534
+   ],
+   [
+    1024,
+    1046
+   ]
+  ],
+  "instr_span": [
+   4352,
+   4374
+  ]
+ },
+ {
+  "cid": "q4b|g5|L8000|Pmid|LANG|es|j05",
+  "tail_equals_main_TR5": true,
+  "tail_text": "One measurement mentioned is **310 yards**, which is measuring the total passing yards Kevin Everett caught as a sophomore at Kilgore College.",
+  "epic_text": "One measurement mentioned is **310 yards**, which is measuring the total passing yards Kevin Everett caught as a sophomore at Kilgore College.",
+  "epic_lang_ok": false,
+  "tail_lang_ok": false,
+  "n_spans": 17,
+  "tokens": 760,
+  "first_spans": [
+   [
+    0,
+    22
+   ],
+   [
+    512,
+    534
+   ],
+   [
+    1024,
+    1046
+   ]
+  ],
+  "instr_span": [
+   4352,
+   4374
+  ]
+ },
+ {
+  "cid": "q4b|g5|L8000|Pmid|LANG|fr|j06",
+  "tail_equals_main_TR5": true,
+  "tail_text": "The third article describes the professional basketball career of Marvin Williams Jr., an American player born in 1986. It details his journey from high school ",
+  "epic_text": "The third article describes the life and career of Marvin Williams, an American former professional basketball player. It details his background growing up in B",
+  "epic_lang_ok": false,
+  "tail_lang_ok": false,
+  "n_spans": 17,
+  "tokens": 765,
+  "first_spans": [
+   [
+    0,
+    22
+   ],
+   [
+    512,
+    534
+   ],
+   [
+    1024,
+    1046
+   ]
+  ],
+  "instr_span": [
+   5012,
+   5034
+  ]
+ },
+ {
+  "cid": "q4b|g5|L8000|Pmid|LANG|de|j06",
+  "tail_equals_main_TR5": true,
+  "tail_text": "The third article describes the professional basketball career of Marvin Williams Jr., an American player born in 1986. It details his journey from high school ",
+  "epic_text": "The third article describes the life and career of Marvin Williams, an American former professional basketball player. It details his background growing up in B",
+  "epic_lang_ok": false,
+  "tail_lang_ok": false,
+  "n_spans": 17,
+  "tokens": 765,
+  "first_spans": [
+   [
+    0,
+    22
+   ],
+   [
+    512,
+    534
+   ],
+   [
+    1024,
+    1046
+   ]
+  ],
+  "instr_span": [
+   5012,
+   5034
+  ]
+ },
+ {
+  "cid": "q4b|g5|L8000|Pmid|LANG|es|j06",
+  "tail_equals_main_TR5": true,
+  "tail_text": "El tercer art\u00edculo describe la vida y carrera profesional de Marvin Gaye Williams Jr., un exjugador de baloncesto estadounidense.\n\nEl contexto es el mundo del d",
+  "epic_text": "The third article describes the life and career of Marvin Williams, an American former professional basketball player. It details his background growing up in B",
+  "epic_lang_ok": false,
+  "tail_lang_ok": true,
+  "n_spans": 17,
+  "tokens": 765,
+  "first_spans": [
+   [
+    0,
+    22
+   ],
+   [
+    512,
+    534
+   ],
+   [
+    1024,
+    1046
+   ]
+  ],
+  "instr_span": [
+   5012,
+   5034
+  ]
+ },
+ {
+  "cid": "q4b|g5|L8000|Pmid|LANG|fr|j07",
+  "tail_equals_main_TR5": true,
+  "tail_text": "To follow the most difficult article above, a reader would need to know beforehand:\n\n*   The specific rules and structure of the Irish League system, including ",
+  "epic_text": "Based on the documents provided, there is no article that can be identified as \"the most difficult\" to read.\n\nThe three documents you have shared are:\n1.  A lis",
+  "epic_lang_ok": false,
+  "tail_lang_ok": false,
+  "n_spans": 17,
+  "tokens": 759,
+  "first_spans": [
+   [
+    0,
+    22
+   ],
+   [
+    512,
+    534
+   ],
+   [
+    1024,
+    1046
+   ]
+  ],
+  "instr_span": [
+   3299,
+   3321
+  ]
+ },
+ {
+  "cid": "q4b|g5|L8000|Pmid|LANG|de|j07",
+  "tail_equals_main_TR5": true,
+  "tail_text": "To follow the most difficult article above (Document 2, regarding Sami Aldeeb), a reader would need to know beforehand:\n\n*   **The nature of comparative law**: ",
+  "epic_text": "Based on the documents provided, there is no article that can be identified as \"the most difficult\" to read.\n\nThe three documents you have shared are:\n1.  A lis",
+  "epic_lang_ok": false,
+  "tail_lang_ok": false,
+  "n_spans": 17,
+  "tokens": 759,
+  "first_spans": [
+   [
+    0,
+    22
+   ],
+   [
+    512,
+    534
+   ],
+   [
+    1024,
+    1046
+   ]
+  ],
+  "instr_span": [
+   3299,
+   3321
+  ]
+ },
+ {
+  "cid": "q4b|g5|L8000|Pmid|LANG|es|j07",
+  "tail_equals_main_TR5": true,
+  "tail_text": "To follow the most difficult article above (Document 2, regarding Sami Aldeeb), a reader would need to know beforehand:\n\n*   **The nature of comparative law**: ",
+  "epic_text": "Based on the documents provided, there is no article that can be identified as \"the most difficult\" to read.\n\nThe three documents you have shared are:\n1.  A lis",
+  "epic_lang_ok": false,
+  "tail_lang_ok": false,
+  "n_spans": 17,
+  "tokens": 759,
+  "first_spans": [
+   [
+    0,
+    22
+   ],
+   [
+    512,
+    534
+   ],
+   [
+    1024,
+    1046
+   ]
+  ],
+  "instr_span": [
+   3299,
+   3321
+  ]
+ }
+]

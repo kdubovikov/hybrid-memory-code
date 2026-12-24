@@ -1,0 +1,74 @@
+{
+ "q4b|SECRET|FULL": {
+  "n": 48,
+  "killer": 46,
+  "main": 47,
+  "flag_flips": 3
+ },
+ "q4b|SECRET|ZERO": {
+  "n": 48,
+  "killer": 14,
+  "main": 14,
+  "flag_flips": 2
+ },
+ "q4b|SECRET|TR5": {
+  "n": 48,
+  "killer": 48,
+  "main": 48,
+  "flag_flips": 0
+ },
+ "q4b|KEY|FULL": {
+  "n": 48,
+  "killer": 48,
+  "main": 48,
+  "flag_flips": 0
+ },
+ "q4b|KEY|ZERO": {
+  "n": 48,
+  "killer": 24,
+  "main": 21,
+  "flag_flips": 3
+ },
+ "q4b|KEY|TR5": {
+  "n": 48,
+  "killer": 48,
+  "main": 48,
+  "flag_flips": 0
+ },
+ "q9b|SECRET|FULL": {
+  "n": 48,
+  "killer": 2,
+  "main": 3,
+  "flag_flips": 1
+ },
+ "q9b|SECRET|ZERO": {
+  "n": 48,
+  "killer": 5,
+  "main": 4,
+  "flag_flips": 1
+ },
+ "q9b|SECRET|TR5": {
+  "n": 48,
+  "killer": 18,
+  "main": 19,
+  "flag_flips": 3
+ },
+ "q9b|KEY|FULL": {
+  "n": 48,
+  "killer": 48,
+  "main": 48,
+  "flag_flips": 0
+ },
+ "q9b|KEY|ZERO": {
+  "n": 48,
+  "killer": 29,
+  "main": 28,
+  "flag_flips": 1
+ },
+ "q9b|KEY|TR5": {
+  "n": 48,
+  "killer": 48,
+  "main": 48,
+  "flag_flips": 0
+ }
+}

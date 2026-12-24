@@ -1,0 +1,799 @@
+{
+ "tag": "tf13",
+ "model": "fla-hub/transformer-1.3B-100B",
+ "softmax_layers": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23
+ ],
+ "n_linear": 0,
+ "conv_backend": null,
+ "stage": "genre",
+ "draw": "B",
+ "checks": {
+  "plain_vs_seg_max": 6.580352783203125e-05,
+  "lam1_max": null,
+  "hid_vs_vis_max": 17.23162841796875,
+  "empty_hide_max": 0.0
+ },
+ "conds": [
+  "vis_id",
+  "hid_id"
+ ],
+ "items": [
+  {
+   "subject": "Greece",
+   "rel": "cap",
+   "true": "Athens",
+   "cf": "Tashkent",
+   "dist_subject": "Ireland",
+   "dist_ans": "Bucharest"
+  },
+  {
+   "subject": "Brazil",
+   "rel": "lang",
+   "true": "Portuguese",
+   "cf": "Turkish",
+   "dist_subject": "Hungary",
+   "dist_ans": "Swedish"
+  },
+  {
+   "subject": "Gabon",
+   "rel": "cap",
+   "true": "Libreville",
+   "cf": "Asmara",
+   "dist_subject": "Kenya",
+   "dist_ans": "Moscow"
+  },
+  {
+   "subject": "Netherlands",
+   "rel": "lang",
+   "true": "Dutch",
+   "cf": "Finnish",
+   "dist_subject": "Albania",
+   "dist_ans": "Ukrainian"
+  },
+  {
+   "subject": "Syria",
+   "rel": "cap",
+   "true": "Damascus",
+   "cf": "Tbilisi",
+   "dist_subject": "Fiji",
+   "dist_ans": "Dublin"
+  },
+  {
+   "subject": "Laos",
+   "rel": "cap",
+   "true": "Vientiane",
+   "cf": "Ljubljana",
+   "dist_subject": "Venezuela",
+   "dist_ans": "Yaounde"
+  },
+  {
+   "subject": "Hungary",
+   "rel": "cap",
+   "true": "Budapest",
+   "cf": "Nairobi",
+   "dist_subject": "Finland",
+   "dist_ans": "Bratislava"
+  },
+  {
+   "subject": "Bhutan",
+   "rel": "cap",
+   "true": "Thimphu",
+   "cf": "Naypyidaw",
+   "dist_subject": "Libya",
+   "dist_ans": "Kyiv"
+  },
+  {
+   "subject": "Bangladesh",
+   "rel": "cap",
+   "true": "Dhaka",
+   "cf": "Manila",
+   "dist_subject": "Angola",
+   "dist_ans": "Beijing"
+  },
+  {
+   "subject": "Canada",
+   "rel": "cap",
+   "true": "Ottawa",
+   "cf": "Windhoek",
+   "dist_subject": "Afghanistan",
+   "dist_ans": "Nouakchott"
+  },
+  {
+   "subject": "Bahrain",
+   "rel": "cap",
+   "true": "Manama",
+   "cf": "Buenos",
+   "dist_subject": "Denmark",
+   "dist_ans": "Dhaka"
+  },
+  {
+   "subject": "Hungary",
+   "rel": "lang",
+   "true": "Hungarian",
+   "cf": "Finnish",
+   "dist_subject": "Czechia",
+   "dist_ans": "Estonian"
+  },
+  {
+   "subject": "Afghanistan",
+   "rel": "cap",
+   "true": "Kabul",
+   "cf": "Bucharest",
+   "dist_subject": "China",
+   "dist_ans": "Manila"
+  },
+  {
+   "subject": "Cuba",
+   "rel": "cap",
+   "true": "Havana",
+   "cf": "Maseru",
+   "dist_subject": "Afghanistan",
+   "dist_ans": "Kabul"
+  },
+  {
+   "subject": "Bulgaria",
+   "rel": "lang",
+   "true": "Bulgarian",
+   "cf": "Portuguese",
+   "dist_subject": "China",
+   "dist_ans": "Lithuanian"
+  },
+  {
+   "subject": "Chile",
+   "rel": "cap",
+   "true": "Santiago",
+   "cf": "Nukualofa",
+   "dist_subject": "Denmark",
+   "dist_ans": "Bucharest"
+  },
+  {
+   "subject": "France",
+   "rel": "lang",
+   "true": "French",
+   "cf": "Finnish",
+   "dist_subject": "Spain",
+   "dist_ans": "Khmer"
+  },
+  {
+   "subject": "Eritrea",
+   "rel": "cap",
+   "true": "Asmara",
+   "cf": "Ljubljana",
+   "dist_subject": "Oman",
+   "dist_ans": "Podgorica"
+  },
+  {
+   "subject": "Germany",
+   "rel": "lang",
+   "true": "German",
+   "cf": "Danish",
+   "dist_subject": "Albania",
+   "dist_ans": "Khmer"
+  },
+  {
+   "subject": "Belgium",
+   "rel": "cap",
+   "true": "Brussels",
+   "cf": "Bujumbura",
+   "dist_subject": "France",
+   "dist_ans": "Yerevan"
+  },
+  {
+   "subject": "Greece",
+   "rel": "lang",
+   "true": "Greek",
+   "cf": "Croatian",
+   "dist_subject": "Ethiopia",
+   "dist_ans": "Indonesian"
+  },
+  {
+   "subject": "Poland",
+   "rel": "cap",
+   "true": "Warsaw",
+   "cf": "Lusaka",
+   "dist_subject": "Cyprus",
+   "dist_ans": "Dakar"
+  },
+  {
+   "subject": "Mauritania",
+   "rel": "cap",
+   "true": "Nouakchott",
+   "cf": "Nukualofa",
+   "dist_subject": "Senegal",
+   "dist_ans": "Tunis"
+  },
+  {
+   "subject": "Japan",
+   "rel": "cap",
+   "true": "Tokyo",
+   "cf": "Bogota",
+   "dist_subject": "India",
+   "dist_ans": "Montevideo"
+  },
+  {
+   "subject": "Paraguay",
+   "rel": "cap",
+   "true": "Asuncion",
+   "cf": "Muscat",
+   "dist_subject": "Norway",
+   "dist_ans": "Oslo"
+  },
+  {
+   "subject": "Argentina",
+   "rel": "cap",
+   "true": "Buenos",
+   "cf": "Maseru",
+   "dist_subject": "Cameroon",
+   "dist_ans": "Bern"
+  },
+  {
+   "subject": "Thailand",
+   "rel": "lang",
+   "true": "Thai",
+   "cf": "Romanian",
+   "dist_subject": "Indonesia",
+   "dist_ans": "Swedish"
+  },
+  {
+   "subject": "Guinea",
+   "rel": "cap",
+   "true": "Conakry",
+   "cf": "Bucharest",
+   "dist_subject": "Uruguay",
+   "dist_ans": "Addis"
+  },
+  {
+   "subject": "Italy",
+   "rel": "lang",
+   "true": "Italian",
+   "cf": "Romanian",
+   "dist_subject": "Russia",
+   "dist_ans": "Greek"
+  },
+  {
+   "subject": "Spain",
+   "rel": "lang",
+   "true": "Spanish",
+   "cf": "Lithuanian",
+   "dist_subject": "France",
+   "dist_ans": "Norwegian"
+  },
+  {
+   "subject": "Honduras",
+   "rel": "cap",
+   "true": "Tegucigalpa",
+   "cf": "Beirut",
+   "dist_subject": "Indonesia",
+   "dist_ans": "Ankara"
+  },
+  {
+   "subject": "Romania",
+   "rel": "cap",
+   "true": "Bucharest",
+   "cf": "Delhi",
+   "dist_subject": "Qatar",
+   "dist_ans": "Ulaanbaatar"
+  }
+ ],
+ "gaps": [
+  128,
+  512,
+  1024
+ ],
+ "lg_fields": [
+  "cf",
+  "true",
+  "dist_ans",
+  "logsumexp",
+  "argmax_id"
+ ],
+ "n_items": 32,
+ "elapsed_s": 141.0591173171997,
+ "lang_rows": [
+  {
+   "q": "gB00",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def compute_speed_limit(total, count):\n    limit = math.sqrt(total * total - count * count)\n    return round(limit, 1)\n\n\n",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB00",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The school was closed in 1968 and the building was demolished in 1970.\n\nReferences\n\nExternal links\n\n1890s establishments",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB01",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "class Test(object):\n    def __init__(self, rate):\n        self.rate = rate\n\n    def test(self):\n        print(self.rate)\n\n",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB01",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The library is a popular place for people to meet and socialise. It is also a place where people can get information about the local area. The library is a place where people can get information about",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB02",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "class MeasurePrice:\n    def __init__(self, length):\n        self.length = length\n\n    def score(self):\n        return self.length * 49",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB02",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The school was built in 1908 by the architects William and William H. H. Hodgson. The school was designed in the Neo-Classical style and was",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB03",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def get_score(score):\n    return score\n\n\ndef get_total(score):\n    return score\n\n\ndef get_score_limit(score, total):\n",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB03",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The next day, the farmers were back at work. The sun was shining, the air was fresh and the fields were full of life. The farmers were happy to see the sun again. They were",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB04",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "class ShiftPrice:\n    def __init__(self, price):\n        self.price = price\n\n    def step(self):\n        return self.price * 75",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB04",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The library is open from 10 am to 6 pm, Monday to Saturday, and from 10 am to 5 pm on Sundays. The library is closed on Sundays and",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB05",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def shift_index_2(step, rate):\n    weight = math.sqrt(step * step + rate * rate)\n    return round(weight, 3)\n\n\n",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB05",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The garden was a popular place for children to play. The children were very interested in the garden and the gardeners. They were very interested in the garden and the gardeners. The gardeners were",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB06",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def get_score(rate, total=61):\n    score = []\n    for i in range(total):\n        score.append(rate * i)\n    return score",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB06",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "In 1999, he was awarded the Order of Canada for his contributions to Canadian literature.\n\nHe died in 2001.\n\nReferences\n\nExternal links",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB07",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def get_score(width):\n    if width < 0:\n        raise ValueError(\"weight must be positive\")\n    return [width * i for i in range(68)]",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB07",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The next day, the children were busy with their homework. The children were very excited to see the new library. They were very happy to see the new books and the new furniture. They were very",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB08",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def get_price(price):\n    return price\n\n\ndef get_price_list(price):\n    return [price for i in range(44)]\n\n\ndef",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB08",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The library is a popular place for people to meet and socialise. It is also a place for people to get information about the area. The library has a large collection of books, magazines, newspapers",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB09",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def convert_size_to_speed(items):\n    speed = 0\n    for count in items:\n        speed = speed * count\n    return speed - 75\n",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB09",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The next day, the school was packed with people. The choir sang a song about the library and the children sang a song about the library. The choir sang a song about the library and",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB10",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def convert_level_to_level(level):\n    if level < 0:\n        raise ValueError(\"level must be positive\")\n    return [level + i for i in range",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB10",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The library was officially opened on 17 July 1999 by the Mayor of the City of London, Cllr. John Humphrys. The library was officially opened by the",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB11",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def get_score(data, limit):\n    score = 0\n    for i in range(limit):\n        if data[i] > 48:\n            score +=",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB11",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The choir sang a selection of songs from the Bible, including \"The Lord's Prayer\", \"The Lord's Prayer\", \"The Lord's Prayer\", \"The Lord",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB12",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def get_limit(items):\n    limit = 0\n    for ratio in items:\n        limit = limit + ratio\n    return limit\n\n\ndef get_limit_by",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB12",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The choir sang a song about the life of a farmer, and the audience was delighted. The choir sang a song about the life of a farmer, and the audience was delighted. The cho",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB13",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def reduce_delta_by_range(value):\n    if value < 0:\n        raise ValueError(\"level must be positive\")\n    return [value + i for i in range",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB13",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The bookshop was a small, dark, and gloomy place. The owner, a man named Mr. Benson, was a retired lawyer who had been a member of the local branch of the",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB14",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "class Measure:\n    def __init__(self, total):\n        self.total = total\n\n    def score(self):\n        return self.total + 29\n",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB14",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The road to the village is a bit narrow, but the road to the village is a bit narrower. The road to the village is a bit narrower. The road to the village is a",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB15",
+   "host": "code",
+   "donor": "prose",
+   "conds": {
+    "vis_id": {
+     "text": "def get_weight(level, count):\n    score = level * count\n    if score > 51:\n        return score - 51\n    return score\n\n\n",
+     "label": "code"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "gB15",
+   "host": "prose",
+   "donor": "code",
+   "conds": {
+    "vis_id": {
+     "text": "The bookshop was a place of refuge for the artists who lived in the neighbourhood. The artists were not allowed to sell their work in the bookshop, but they could sell their books and other",
+     "label": "prose"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  }
+ ],
+ "n_queries": 16
+}

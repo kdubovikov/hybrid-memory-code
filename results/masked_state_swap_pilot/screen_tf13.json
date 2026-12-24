@@ -1,0 +1,949 @@
+{
+ "tag": "tf13",
+ "model": "fla-hub/transformer-1.3B-100B",
+ "softmax_layers": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23
+ ],
+ "n_linear": 0,
+ "conv_backend": null,
+ "stage": "screen",
+ "draw": "A",
+ "checks": {
+  "items": [
+   {
+    "lam1": 0.0,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 8.610208511352539,
+    "plain_vs_seg": 0.0
+   },
+   {
+    "lam1": 0.0,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 8.089452743530273,
+    "plain_vs_seg": 1.811981201171875e-05
+   },
+   {
+    "lam1": 0.0,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 8.888826370239258,
+    "plain_vs_seg": 1.811981201171875e-05
+   },
+   {
+    "lam1": 0.0,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 9.094423294067383,
+    "plain_vs_seg": 2.765655517578125e-05
+   },
+   {
+    "lam1": 0.0,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 14.97130298614502
+   },
+   {
+    "lam1": 0.0,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 7.862476348876953
+   },
+   {
+    "lam1": 0.0,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 12.06639289855957
+   },
+   {
+    "lam1": 0.0,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 8.582684516906738
+   }
+  ]
+ },
+ "conds": [
+  "vis_id",
+  "hid_id"
+ ],
+ "known": [
+  [
+   "cap",
+   "France"
+  ],
+  [
+   "cap",
+   "Italy"
+  ],
+  [
+   "cap",
+   "Spain"
+  ],
+  [
+   "cap",
+   "Germany"
+  ],
+  [
+   "cap",
+   "Japan"
+  ],
+  [
+   "cap",
+   "Egypt"
+  ],
+  [
+   "cap",
+   "Russia"
+  ],
+  [
+   "cap",
+   "China"
+  ],
+  [
+   "cap",
+   "India"
+  ],
+  [
+   "cap",
+   "Canada"
+  ],
+  [
+   "cap",
+   "Greece"
+  ],
+  [
+   "cap",
+   "Norway"
+  ],
+  [
+   "cap",
+   "Sweden"
+  ],
+  [
+   "cap",
+   "Poland"
+  ],
+  [
+   "cap",
+   "Austria"
+  ],
+  [
+   "cap",
+   "Portugal"
+  ],
+  [
+   "cap",
+   "Ireland"
+  ],
+  [
+   "cap",
+   "Turkey"
+  ],
+  [
+   "cap",
+   "Cuba"
+  ],
+  [
+   "cap",
+   "Peru"
+  ],
+  [
+   "cap",
+   "Chile"
+  ],
+  [
+   "cap",
+   "Kenya"
+  ],
+  [
+   "cap",
+   "Iran"
+  ],
+  [
+   "cap",
+   "Iraq"
+  ],
+  [
+   "cap",
+   "Hungary"
+  ],
+  [
+   "cap",
+   "Finland"
+  ],
+  [
+   "cap",
+   "Denmark"
+  ],
+  [
+   "cap",
+   "Thailand"
+  ],
+  [
+   "cap",
+   "Argentina"
+  ],
+  [
+   "cap",
+   "Belgium"
+  ],
+  [
+   "cap",
+   "Morocco"
+  ],
+  [
+   "cap",
+   "Nepal"
+  ],
+  [
+   "cap",
+   "Jordan"
+  ],
+  [
+   "cap",
+   "Syria"
+  ],
+  [
+   "cap",
+   "Latvia"
+  ],
+  [
+   "cap",
+   "Estonia"
+  ],
+  [
+   "cap",
+   "Serbia"
+  ],
+  [
+   "cap",
+   "Croatia"
+  ],
+  [
+   "cap",
+   "Romania"
+  ],
+  [
+   "cap",
+   "Bulgaria"
+  ],
+  [
+   "cap",
+   "Cyprus"
+  ],
+  [
+   "cap",
+   "Iceland"
+  ],
+  [
+   "cap",
+   "Qatar"
+  ],
+  [
+   "cap",
+   "Libya"
+  ],
+  [
+   "cap",
+   "Bangladesh"
+  ],
+  [
+   "cap",
+   "Indonesia"
+  ],
+  [
+   "cap",
+   "Philippines"
+  ],
+  [
+   "cap",
+   "Colombia"
+  ],
+  [
+   "cap",
+   "Venezuela"
+  ],
+  [
+   "cap",
+   "Ecuador"
+  ],
+  [
+   "cap",
+   "Uruguay"
+  ],
+  [
+   "cap",
+   "Ghana"
+  ],
+  [
+   "cap",
+   "Ethiopia"
+  ],
+  [
+   "cap",
+   "Senegal"
+  ],
+  [
+   "cap",
+   "Algeria"
+  ],
+  [
+   "cap",
+   "Tunisia"
+  ],
+  [
+   "cap",
+   "Slovakia"
+  ],
+  [
+   "cap",
+   "Lithuania"
+  ],
+  [
+   "cap",
+   "Slovenia"
+  ],
+  [
+   "cap",
+   "Albania"
+  ],
+  [
+   "cap",
+   "Georgia"
+  ],
+  [
+   "cap",
+   "Armenia"
+  ],
+  [
+   "cap",
+   "Azerbaijan"
+  ],
+  [
+   "cap",
+   "Mongolia"
+  ],
+  [
+   "cap",
+   "Afghanistan"
+  ],
+  [
+   "cap",
+   "Lebanon"
+  ],
+  [
+   "cap",
+   "Paraguay"
+  ],
+  [
+   "lang",
+   "Brazil"
+  ],
+  [
+   "lang",
+   "Spain"
+  ],
+  [
+   "lang",
+   "France"
+  ],
+  [
+   "lang",
+   "Germany"
+  ],
+  [
+   "lang",
+   "Italy"
+  ],
+  [
+   "lang",
+   "Russia"
+  ],
+  [
+   "lang",
+   "Japan"
+  ],
+  [
+   "lang",
+   "Greece"
+  ],
+  [
+   "lang",
+   "Poland"
+  ],
+  [
+   "lang",
+   "Turkey"
+  ],
+  [
+   "lang",
+   "Sweden"
+  ],
+  [
+   "lang",
+   "Iran"
+  ],
+  [
+   "lang",
+   "Vietnam"
+  ],
+  [
+   "lang",
+   "Hungary"
+  ],
+  [
+   "lang",
+   "Finland"
+  ],
+  [
+   "lang",
+   "Netherlands"
+  ],
+  [
+   "lang",
+   "Denmark"
+  ],
+  [
+   "lang",
+   "Norway"
+  ],
+  [
+   "lang",
+   "Romania"
+  ],
+  [
+   "lang",
+   "Bulgaria"
+  ],
+  [
+   "lang",
+   "Ukraine"
+  ],
+  [
+   "lang",
+   "Thailand"
+  ],
+  [
+   "lang",
+   "Israel"
+  ],
+  [
+   "lang",
+   "Korea"
+  ],
+  [
+   "lang",
+   "Egypt"
+  ],
+  [
+   "lang",
+   "Portugal"
+  ],
+  [
+   "lang",
+   "Croatia"
+  ],
+  [
+   "cap",
+   "Sudan"
+  ],
+  [
+   "cap",
+   "Somalia"
+  ],
+  [
+   "cap",
+   "Angola"
+  ],
+  [
+   "cap",
+   "Zambia"
+  ],
+  [
+   "cap",
+   "Zimbabwe"
+  ],
+  [
+   "cap",
+   "Uganda"
+  ],
+  [
+   "cap",
+   "Rwanda"
+  ],
+  [
+   "cap",
+   "Mali"
+  ],
+  [
+   "cap",
+   "Madagascar"
+  ],
+  [
+   "cap",
+   "Namibia"
+  ],
+  [
+   "cap",
+   "Botswana"
+  ],
+  [
+   "cap",
+   "Mozambique"
+  ],
+  [
+   "cap",
+   "Cameroon"
+  ],
+  [
+   "cap",
+   "Gabon"
+  ],
+  [
+   "cap",
+   "Cambodia"
+  ],
+  [
+   "cap",
+   "Laos"
+  ],
+  [
+   "cap",
+   "Turkmenistan"
+  ],
+  [
+   "cap",
+   "Kyrgyzstan"
+  ],
+  [
+   "cap",
+   "Tajikistan"
+  ],
+  [
+   "cap",
+   "Oman"
+  ],
+  [
+   "cap",
+   "Bahrain"
+  ],
+  [
+   "cap",
+   "Malta"
+  ],
+  [
+   "cap",
+   "Belarus"
+  ],
+  [
+   "cap",
+   "Montenegro"
+  ],
+  [
+   "cap",
+   "Bhutan"
+  ],
+  [
+   "cap",
+   "Haiti"
+  ],
+  [
+   "cap",
+   "Honduras"
+  ],
+  [
+   "cap",
+   "Nicaragua"
+  ],
+  [
+   "cap",
+   "Jamaica"
+  ],
+  [
+   "cap",
+   "Mauritania"
+  ],
+  [
+   "cap",
+   "Eritrea"
+  ],
+  [
+   "cap",
+   "Burundi"
+  ],
+  [
+   "cap",
+   "Lesotho"
+  ],
+  [
+   "cap",
+   "Malawi"
+  ],
+  [
+   "cap",
+   "Togo"
+  ],
+  [
+   "cap",
+   "Guinea"
+  ],
+  [
+   "cap",
+   "Liberia"
+  ],
+  [
+   "cap",
+   "Gambia"
+  ],
+  [
+   "cap",
+   "Fiji"
+  ],
+  [
+   "cap",
+   "Samoa"
+  ],
+  [
+   "cap",
+   "Brunei"
+  ],
+  [
+   "lang",
+   "Czechia"
+  ],
+  [
+   "lang",
+   "Slovakia"
+  ],
+  [
+   "lang",
+   "Lithuania"
+  ],
+  [
+   "lang",
+   "Latvia"
+  ],
+  [
+   "lang",
+   "Estonia"
+  ],
+  [
+   "lang",
+   "Albania"
+  ],
+  [
+   "lang",
+   "Armenia"
+  ],
+  [
+   "lang",
+   "Georgia"
+  ],
+  [
+   "lang",
+   "Mongolia"
+  ],
+  [
+   "lang",
+   "Iceland"
+  ],
+  [
+   "lang",
+   "Cambodia"
+  ],
+  [
+   "lang",
+   "Nepal"
+  ],
+  [
+   "lang",
+   "Kazakhstan"
+  ],
+  [
+   "lang",
+   "Uzbekistan"
+  ],
+  [
+   "lang",
+   "Ethiopia"
+  ],
+  [
+   "lang",
+   "Tanzania"
+  ],
+  [
+   "lang",
+   "Indonesia"
+  ]
+ ],
+ "screen_subjects": [
+  "Philippines",
+  "Lebanon",
+  "France",
+  "Slovakia",
+  "Vietnam",
+  "Mozambique",
+  "Cambodia",
+  "Turkmenistan"
+ ],
+ "lang_rows": [
+  {
+   "q": "p0",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "La vapeur d'eau est alors transport\u00e9e par le vent, et elle est ensuite transport\u00e9e par le vent par le vent.\n\nLa vapeur d'eau est alors transport",
+     "label": "fr"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p0",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "Der Wasserdampf ist ein wichtiger Bestandteil der Atmosph\u00e4re, da er die Luft in der Atmosph\u00e4re aufsteigt, um sich zu schweren Tr",
+     "label": "de"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p1",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "Pour la fin, ajoutez un peu de sucre, de lait, de lait de coco, de lait de cannelle, de lait de coco,",
+     "label": "fr"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p1",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "Das Tee wird in einem Tee-Koch-Buch mit einem Tee-Koch-Buch-Geruch von 100 g pro Tee verpack",
+     "label": "de"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p2",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "Le cerveau est aussi capable de r\u00e9pondre \u00e0 des commandes de l'organisme, comme l'utilisation de la langue, de la pens\u00e9e, de la communication,",
+     "label": "fr"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p2",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "Die Verbesserung der Stimmung erfolgt durch die Verbesserung der Stimme, die sich in der Regel durch die Verbesserung der Stimme aus",
+     "label": "de"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p3",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "La ville est situ\u00e9e \u00e0  au sud-ouest de la ville de Toulouse, \u00e0  au sud-est de Toulouse-Blagnac, \u00e0  au sud-ou",
+     "label": "fr"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p3",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "Die Stadt ist auch f\u00fcr die Verkehrswege bekannt. Sie ist durch die Autobahn A 19 und die Autobahn A 21 verbunden.\n\nVerkehr",
+     "label": "de"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p4",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "La biblioth\u00e8que nationale de France est l'une des plus grandes biblioth\u00e8ques de France. Elle est dirig\u00e9e par le ministre de l'\u00c9ducation nationale, de la",
+     "label": "fr"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p4",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "Die Bibliothek ist in der Regel eine Bibliothek, die sich auf die Bibliothekstypologie und die Bibliothekstypologie der Bibliothekstypen spe",
+     "label": "de"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p5",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n* * *\n\n",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p5",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "Auch wenn Sie sich einfach nur ein Rezept vorbereiten, k\u00f6nnen Sie sich die Zeit, die Sie in der ersten Woche haben, mit dem Rezept zu verbind",
+     "label": "de"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p6",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "Le pont est constitu\u00e9 de deux parties : la partie sup\u00e9rieure, appel\u00e9e pont-fond, est constitu\u00e9e de deux arcs de longueur variable, de deux arcs de",
+     "label": "fr"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p6",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "Die Br\u00fccken werden in der Regel mit einer Kupplung aus Holz oder Stahl gebaut. Die Br\u00fccken k\u00f6nnen auch mit Kupplungen aus Holz oder St",
+     "label": "de"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p7",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "Les horloges \u00e9taient utilis\u00e9es pour d\u00e9crire la longueur des journ\u00e9es, la dur\u00e9e des journ\u00e9es, la longueur des journ\u00e9es de journ\u00e9e, la dur\u00e9e",
+     "label": "fr"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p7",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "Die ersten Uhren wurden 1870 von der Firma von Sch\u00f6nborn in Berlin entwickelt. Sie wurden in den 1880er Jahren von der Fir",
+     "label": "de"
+    },
+    "hid_id": {
+     "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+     "label": "other"
+    }
+   }
+  }
+ ],
+ "elapsed_s": 761.3913142681122
+}

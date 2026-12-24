@@ -1,0 +1,98 @@
+{
+ "l8_q4b": {
+  "n_new_sets": 32,
+  "n_old_sets": 32,
+  "seed_new": 20261215,
+  "seed_old": 20261225,
+  "identical_ordered_sets": [],
+  "same_article_multiset_sets": [],
+  "max_jaccard_mean": 0.18839285714285722,
+  "max_jaccard_max": 0.3333333333333333,
+  "n_articles_new": 71,
+  "n_articles_old": 73,
+  "n_articles_shared": 35,
+  "within_new_duplicate_sets": 0,
+  "n_ctx_new": 240,
+  "n_ctx_old": 240,
+  "cid_overlap": 240,
+  "b_mean_new": 8436.766666666666,
+  "b_mean_old": 8395.0875,
+  "lang_counts": {
+   "fr": 64,
+   "de": 64,
+   "es": 64
+  }
+ },
+ "l8_q9b": {
+  "n_new_sets": 32,
+  "n_old_sets": 32,
+  "seed_new": 20261215,
+  "seed_old": 20261225,
+  "identical_ordered_sets": [],
+  "same_article_multiset_sets": [],
+  "max_jaccard_mean": 0.18839285714285722,
+  "max_jaccard_max": 0.3333333333333333,
+  "n_articles_new": 71,
+  "n_articles_old": 73,
+  "n_articles_shared": 35,
+  "within_new_duplicate_sets": 0,
+  "n_ctx_new": 144,
+  "n_ctx_old": 144,
+  "cid_overlap": 144,
+  "b_mean_new": 8433.319444444445,
+  "b_mean_old": 8389.6875,
+  "lang_counts": {
+   "fr": 32,
+   "de": 32,
+   "es": 32
+  }
+ },
+ "s30_q9b": {
+  "n_new_sets": 32,
+  "n_old_sets": 32,
+  "seed_new": 20261215,
+  "seed_old": 20261226,
+  "identical_ordered_sets": [],
+  "same_article_multiset_sets": [],
+  "max_jaccard_mean": 0.14361001317523056,
+  "max_jaccard_max": 0.21739130434782608,
+  "n_articles_new": 162,
+  "n_articles_old": 159,
+  "n_articles_shared": 148,
+  "within_new_duplicate_sets": 0,
+  "n_ctx_new": 120,
+  "n_ctx_old": 120,
+  "cid_overlap": 120,
+  "b_mean_new": 29997.366666666665,
+  "b_mean_old": 30033.641666666666,
+  "lang_counts": {
+   "fr": 32,
+   "de": 32,
+   "es": 32
+  }
+ },
+ "s30_q35m": {
+  "n_new_sets": 32,
+  "n_old_sets": 32,
+  "seed_new": 20261215,
+  "seed_old": 20261226,
+  "identical_ordered_sets": [],
+  "same_article_multiset_sets": [],
+  "max_jaccard_mean": 0.14361001317523056,
+  "max_jaccard_max": 0.21739130434782608,
+  "n_articles_new": 162,
+  "n_articles_old": 159,
+  "n_articles_shared": 148,
+  "within_new_duplicate_sets": 0,
+  "n_ctx_new": 120,
+  "n_ctx_old": 120,
+  "cid_overlap": 120,
+  "b_mean_new": 29997.366666666665,
+  "b_mean_old": 30033.641666666666,
+  "lang_counts": {
+   "fr": 32,
+   "de": 32,
+   "es": 32
+  }
+ }
+}

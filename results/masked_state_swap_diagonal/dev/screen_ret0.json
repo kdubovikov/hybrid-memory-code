@@ -1,0 +1,432 @@
+{
+ "tag": "ret0",
+ "model": "m-a-p/1.3B-100B-RetNet-pure",
+ "family": "ret",
+ "softmax_layers": [],
+ "n_linear": 24,
+ "linear_types": [
+  "MultiScaleRetention"
+ ],
+ "load_report": {
+  "missing_keys": [],
+  "unexpected_keys": [],
+  "mismatched_keys": [],
+  "allowed": "attn[.]D$",
+  "unmatched": 0
+ },
+ "stage": "screen",
+ "checks": {
+  "fact_items": [
+   {
+    "lam1": 1.239776611328125e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 0.0,
+    "plain_vs_seg": 1.52587890625e-05,
+    "pure_swap_vs_donor": 0.0
+   },
+   {
+    "lam1": 1.239776611328125e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 0.0,
+    "plain_vs_seg": 9.5367431640625e-07,
+    "pure_swap_vs_donor": 0.0
+   },
+   {
+    "lam1": 1.049041748046875e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 0.0,
+    "plain_vs_seg": 3.814697265625e-06,
+    "pure_swap_vs_donor": 0.0
+   }
+  ],
+  "topic_items": [
+   {
+    "lam1": 1.239776611328125e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 0.0,
+    "plain_vs_seg": 2.86102294921875e-06,
+    "pure_swap_vs_donor": 0.0
+   },
+   {
+    "lam1": 1.049041748046875e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 0.0,
+    "plain_vs_seg": 5.7220458984375e-06,
+    "pure_swap_vs_donor": 0.0
+   },
+   {
+    "lam1": 1.0013580322265625e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 0.0,
+    "pure_swap_vs_donor": 0.0
+   },
+   {
+    "lam1": 1.1920928955078125e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 0.0,
+    "pure_swap_vs_donor": 0.0
+   }
+  ]
+ },
+ "pad_ids": [
+  13
+ ],
+ "known": [
+  [
+   "cap",
+   "France"
+  ],
+  [
+   "cap",
+   "Italy"
+  ],
+  [
+   "cap",
+   "Spain"
+  ],
+  [
+   "cap",
+   "Germany"
+  ],
+  [
+   "cap",
+   "Japan"
+  ],
+  [
+   "cap",
+   "Egypt"
+  ],
+  [
+   "cap",
+   "Russia"
+  ],
+  [
+   "cap",
+   "China"
+  ],
+  [
+   "cap",
+   "Canada"
+  ],
+  [
+   "cap",
+   "Greece"
+  ],
+  [
+   "cap",
+   "Norway"
+  ],
+  [
+   "cap",
+   "Sweden"
+  ],
+  [
+   "cap",
+   "Poland"
+  ],
+  [
+   "cap",
+   "Austria"
+  ],
+  [
+   "cap",
+   "Portugal"
+  ],
+  [
+   "cap",
+   "Ireland"
+  ],
+  [
+   "cap",
+   "Turkey"
+  ],
+  [
+   "cap",
+   "Cuba"
+  ],
+  [
+   "cap",
+   "Peru"
+  ],
+  [
+   "cap",
+   "Chile"
+  ],
+  [
+   "cap",
+   "Kenya"
+  ],
+  [
+   "cap",
+   "Iran"
+  ],
+  [
+   "cap",
+   "Iraq"
+  ],
+  [
+   "cap",
+   "Hungary"
+  ],
+  [
+   "cap",
+   "Finland"
+  ],
+  [
+   "cap",
+   "Denmark"
+  ],
+  [
+   "cap",
+   "Thailand"
+  ],
+  [
+   "cap",
+   "Vietnam"
+  ],
+  [
+   "cap",
+   "Argentina"
+  ],
+  [
+   "cap",
+   "Ukraine"
+  ],
+  [
+   "cap",
+   "Belgium"
+  ],
+  [
+   "cap",
+   "Switzerland"
+  ],
+  [
+   "cap",
+   "Nepal"
+  ],
+  [
+   "cap",
+   "Jordan"
+  ],
+  [
+   "cap",
+   "Syria"
+  ],
+  [
+   "cap",
+   "Latvia"
+  ],
+  [
+   "cap",
+   "Estonia"
+  ],
+  [
+   "cap",
+   "Serbia"
+  ]
+ ],
+ "fact_conds": [
+  "vis_id",
+  "vis_sw",
+  "vis_rsw",
+  "vis_rswm",
+  "vis_dist",
+  "hid_id",
+  "hid_sw",
+  "hid_rsw",
+  "hid_rswm",
+  "hid_dist"
+ ],
+ "fact_gaps": [
+  128
+ ],
+ "screen_subjects": [
+  "France",
+  "Sweden",
+  "Italy"
+ ],
+ "fact_pads": [
+  [
+   2,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ]
+ ],
+ "pilot_gaps": [
+  32
+ ],
+ "pilot_rows": [
+  {
+   "topic": "cooking",
+   "topic_idx": 0,
+   "para": 4,
+   "seed": 0
+  },
+  {
+   "topic": "cooking",
+   "topic_idx": 0,
+   "para": 4,
+   "seed": 1
+  },
+  {
+   "topic": "cooking",
+   "topic_idx": 0,
+   "para": 5,
+   "seed": 0
+  },
+  {
+   "topic": "cooking",
+   "topic_idx": 0,
+   "para": 5,
+   "seed": 1
+  },
+  {
+   "topic": "football",
+   "topic_idx": 1,
+   "para": 4,
+   "seed": 0
+  },
+  {
+   "topic": "football",
+   "topic_idx": 1,
+   "para": 4,
+   "seed": 1
+  }
+ ],
+ "topic_conds": [
+  "vis_id",
+  "vis_sw",
+  "vis_rsw",
+  "vis_rswm",
+  "vis_dist",
+  "hid_id",
+  "hid_sw",
+  "hid_rsw",
+  "hid_rswm",
+  "hid_dist"
+ ],
+ "topic_rows": [
+  {
+   "row": "tS00a",
+   "pair": "tS00",
+   "host": "astronomy",
+   "donor": "music",
+   "host_para": 4,
+   "donor_para": 4,
+   "host_idx": 2,
+   "donor_idx": 5,
+   "pad_host": 0,
+   "pad_donor": 8
+  },
+  {
+   "row": "tS00b",
+   "pair": "tS00",
+   "host": "music",
+   "donor": "astronomy",
+   "host_para": 4,
+   "donor_para": 4,
+   "host_idx": 5,
+   "donor_idx": 2,
+   "pad_host": 8,
+   "pad_donor": 0
+  },
+  {
+   "row": "tS01a",
+   "pair": "tS01",
+   "host": "sailing",
+   "donor": "music",
+   "host_para": 4,
+   "donor_para": 4,
+   "host_idx": 4,
+   "donor_idx": 5,
+   "pad_host": 0,
+   "pad_donor": 1
+  },
+  {
+   "row": "tS01b",
+   "pair": "tS01",
+   "host": "music",
+   "donor": "sailing",
+   "host_para": 4,
+   "donor_para": 4,
+   "host_idx": 5,
+   "donor_idx": 4,
+   "pad_host": 1,
+   "pad_donor": 0
+  }
+ ],
+ "topic_gaps": [
+  32
+ ],
+ "class_ids": {
+  "cooking": [
+   2887,
+   4014,
+   13198,
+   21116,
+   22411
+  ],
+  "football": [
+   6569,
+   8198,
+   8657,
+   22642
+  ],
+  "astronomy": [
+   2764,
+   7448,
+   15311,
+   28312
+  ],
+  "medicine": [
+   2528,
+   5714,
+   12502,
+   13500
+  ],
+  "sailing": [
+   1359,
+   11296,
+   12432,
+   19706
+  ],
+  "music": [
+   3427,
+   9184,
+   14493,
+   17937
+  ],
+  "banking": [
+   2445,
+   5206,
+   15978,
+   22265
+  ],
+  "gardening": [
+   8759,
+   9923,
+   11888,
+   13837
+  ],
+  "aviation": [
+   1182,
+   9314,
+   11470,
+   11475,
+   20387
+  ],
+  "chess": [
+   997,
+   2039,
+   3897
+  ]
+ },
+ "elapsed_s": 89.24820375442505
+}

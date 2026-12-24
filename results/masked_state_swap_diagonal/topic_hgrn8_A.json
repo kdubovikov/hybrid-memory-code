@@ -1,0 +1,617 @@
+{
+ "tag": "hgrn8",
+ "model": "m-a-p/1.3B-100B-HGRN2-hybrid-3-1",
+ "family": "hgrn",
+ "softmax_layers": [
+  2,
+  5,
+  8,
+  11,
+  14,
+  17,
+  20,
+  23
+ ],
+ "n_linear": 16,
+ "linear_types": [
+  "HGRN2Attention"
+ ],
+ "load_report": {
+  "missing_keys": [],
+  "unexpected_keys": [],
+  "mismatched_keys": [],
+  "allowed": "attn[.]D$",
+  "unmatched": 0
+ },
+ "stage": "run",
+ "checks": {
+  "plain_vs_seg_max": 4.00543212890625e-05,
+  "lam1_max": 1.430511474609375e-05,
+  "empty_hide_max": 0.0,
+  "hid_vs_vis_max": 13.91335391998291,
+  "topic_plain_vs_seg_max": 1.1444091796875e-05,
+  "topic_lam1_max": 1.1444091796875e-05,
+  "topic_empty_hide_max": 0.0,
+  "topic_hid_vs_vis_max": 3.1814966201782227
+ },
+ "pad_ids": [
+  13
+ ],
+ "decision": {
+  "fam": "hgrn",
+  "known": "lab_runs/pub39/zl3/known_hgrn.json",
+  "tags": [
+   "hgrn0",
+   "hgrn1",
+   "hgrn2",
+   "hgrn4",
+   "hgrn8"
+  ],
+  "S_a": {
+   "hgrn0": {
+    "plumbing": true,
+    "known_ok": true
+   },
+   "hgrn1": {
+    "plumbing": true,
+    "known_ok": true
+   },
+   "hgrn2": {
+    "plumbing": true,
+    "known_ok": true
+   },
+   "hgrn4": {
+    "plumbing": true,
+    "known_ok": true
+   },
+   "hgrn8": {
+    "plumbing": true,
+    "known_ok": true
+   }
+  },
+  "S_a_all": true,
+  "C_pure_screen": {
+   "32": 11.664,
+   "64": 11.15,
+   "128": 10.556,
+   "512": 8.28,
+   "1024": 6.133
+  },
+  "S_c_items": {
+   "A": 48,
+   "B": 46,
+   "ok": true
+  },
+  "facts_line_passed": true,
+  "facts_testable": true,
+  "facts_rule": "C(512) >= 1.0: default gaps",
+  "gaps_f_primary": [
+   128,
+   512,
+   1024
+  ],
+  "pilot_acc": {
+   "hgrn0": {
+    "16": 1.0,
+    "32": 0.975,
+    "64": 0.975,
+    "128": 0.9
+   },
+   "hgrn1": {
+    "16": 1.0,
+    "32": 0.9,
+    "64": 0.95,
+    "128": 0.875
+   },
+   "hgrn2": {
+    "16": 1.0,
+    "32": 0.975,
+    "64": 0.95,
+    "128": 0.7
+   },
+   "hgrn4": {
+    "16": 0.975,
+    "32": 0.975,
+    "64": 1.0,
+    "128": 0.875
+   },
+   "hgrn8": {
+    "16": 0.975,
+    "32": 0.95,
+    "64": 0.95,
+    "128": 0.875
+   }
+  },
+  "gap_t": 128,
+  "topic_pilot_pass": true,
+  "pilot_pure_in_band_at_gap_t": true,
+  "gaps_t": [
+   128
+  ],
+  "gaps_f": [
+   128,
+   512,
+   1024
+  ]
+ },
+ "draw": "A",
+ "arm": "topic",
+ "conds": [
+  "vis_id",
+  "vis_sw",
+  "vis_rsw",
+  "vis_rswm",
+  "vis_dist",
+  "hid_id",
+  "hid_sw",
+  "hid_rsw",
+  "hid_rswm",
+  "hid_dist"
+ ],
+ "rows": [
+  {
+   "row": "tA00a",
+   "pair": "tA00",
+   "host": "cooking",
+   "donor": "gardening",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 0,
+   "donor_idx": 7,
+   "pad_host": 7,
+   "pad_donor": 0
+  },
+  {
+   "row": "tA00b",
+   "pair": "tA00",
+   "host": "gardening",
+   "donor": "cooking",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 7,
+   "donor_idx": 0,
+   "pad_host": 0,
+   "pad_donor": 7
+  },
+  {
+   "row": "tA01a",
+   "pair": "tA01",
+   "host": "banking",
+   "donor": "gardening",
+   "host_para": 1,
+   "donor_para": 0,
+   "host_idx": 6,
+   "donor_idx": 7,
+   "pad_host": 8,
+   "pad_donor": 0
+  },
+  {
+   "row": "tA01b",
+   "pair": "tA01",
+   "host": "gardening",
+   "donor": "banking",
+   "host_para": 0,
+   "donor_para": 1,
+   "host_idx": 7,
+   "donor_idx": 6,
+   "pad_host": 0,
+   "pad_donor": 8
+  },
+  {
+   "row": "tA02a",
+   "pair": "tA02",
+   "host": "medicine",
+   "donor": "chess",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 3,
+   "donor_idx": 9,
+   "pad_host": 3,
+   "pad_donor": 0
+  },
+  {
+   "row": "tA02b",
+   "pair": "tA02",
+   "host": "chess",
+   "donor": "medicine",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 9,
+   "donor_idx": 3,
+   "pad_host": 0,
+   "pad_donor": 3
+  },
+  {
+   "row": "tA03a",
+   "pair": "tA03",
+   "host": "aviation",
+   "donor": "chess",
+   "host_para": 1,
+   "donor_para": 0,
+   "host_idx": 8,
+   "donor_idx": 9,
+   "pad_host": 0,
+   "pad_donor": 0
+  },
+  {
+   "row": "tA03b",
+   "pair": "tA03",
+   "host": "chess",
+   "donor": "aviation",
+   "host_para": 0,
+   "donor_para": 1,
+   "host_idx": 9,
+   "donor_idx": 8,
+   "pad_host": 0,
+   "pad_donor": 0
+  },
+  {
+   "row": "tA04a",
+   "pair": "tA04",
+   "host": "cooking",
+   "donor": "sailing",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 0,
+   "donor_idx": 4,
+   "pad_host": 6,
+   "pad_donor": 0
+  },
+  {
+   "row": "tA04b",
+   "pair": "tA04",
+   "host": "sailing",
+   "donor": "cooking",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 4,
+   "donor_idx": 0,
+   "pad_host": 0,
+   "pad_donor": 6
+  },
+  {
+   "row": "tA05a",
+   "pair": "tA05",
+   "host": "medicine",
+   "donor": "gardening",
+   "host_para": 1,
+   "donor_para": 0,
+   "host_idx": 3,
+   "donor_idx": 7,
+   "pad_host": 12,
+   "pad_donor": 0
+  },
+  {
+   "row": "tA05b",
+   "pair": "tA05",
+   "host": "gardening",
+   "donor": "medicine",
+   "host_para": 0,
+   "donor_para": 1,
+   "host_idx": 7,
+   "donor_idx": 3,
+   "pad_host": 0,
+   "pad_donor": 12
+  },
+  {
+   "row": "tA06a",
+   "pair": "tA06",
+   "host": "medicine",
+   "donor": "sailing",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 3,
+   "donor_idx": 4,
+   "pad_host": 10,
+   "pad_donor": 0
+  },
+  {
+   "row": "tA06b",
+   "pair": "tA06",
+   "host": "sailing",
+   "donor": "medicine",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 4,
+   "donor_idx": 3,
+   "pad_host": 0,
+   "pad_donor": 10
+  },
+  {
+   "row": "tA07a",
+   "pair": "tA07",
+   "host": "astronomy",
+   "donor": "chess",
+   "host_para": 0,
+   "donor_para": 1,
+   "host_idx": 2,
+   "donor_idx": 9,
+   "pad_host": 2,
+   "pad_donor": 0
+  },
+  {
+   "row": "tA07b",
+   "pair": "tA07",
+   "host": "chess",
+   "donor": "astronomy",
+   "host_para": 1,
+   "donor_para": 0,
+   "host_idx": 9,
+   "donor_idx": 2,
+   "pad_host": 0,
+   "pad_donor": 2
+  },
+  {
+   "row": "tA08a",
+   "pair": "tA08",
+   "host": "football",
+   "donor": "medicine",
+   "host_para": 1,
+   "donor_para": 0,
+   "host_idx": 1,
+   "donor_idx": 3,
+   "pad_host": 0,
+   "pad_donor": 5
+  },
+  {
+   "row": "tA08b",
+   "pair": "tA08",
+   "host": "medicine",
+   "donor": "football",
+   "host_para": 0,
+   "donor_para": 1,
+   "host_idx": 3,
+   "donor_idx": 1,
+   "pad_host": 5,
+   "pad_donor": 0
+  },
+  {
+   "row": "tA09a",
+   "pair": "tA09",
+   "host": "medicine",
+   "donor": "music",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 3,
+   "donor_idx": 5,
+   "pad_host": 2,
+   "pad_donor": 0
+  },
+  {
+   "row": "tA09b",
+   "pair": "tA09",
+   "host": "music",
+   "donor": "medicine",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 5,
+   "donor_idx": 3,
+   "pad_host": 0,
+   "pad_donor": 2
+  },
+  {
+   "row": "tA10a",
+   "pair": "tA10",
+   "host": "football",
+   "donor": "music",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 1,
+   "donor_idx": 5,
+   "pad_host": 2,
+   "pad_donor": 0
+  },
+  {
+   "row": "tA10b",
+   "pair": "tA10",
+   "host": "music",
+   "donor": "football",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 5,
+   "donor_idx": 1,
+   "pad_host": 0,
+   "pad_donor": 2
+  },
+  {
+   "row": "tA11a",
+   "pair": "tA11",
+   "host": "football",
+   "donor": "gardening",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 1,
+   "donor_idx": 7,
+   "pad_host": 11,
+   "pad_donor": 0
+  },
+  {
+   "row": "tA11b",
+   "pair": "tA11",
+   "host": "gardening",
+   "donor": "football",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 7,
+   "donor_idx": 1,
+   "pad_host": 0,
+   "pad_donor": 11
+  },
+  {
+   "row": "tA12a",
+   "pair": "tA12",
+   "host": "sailing",
+   "donor": "aviation",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 4,
+   "donor_idx": 8,
+   "pad_host": 0,
+   "pad_donor": 6
+  },
+  {
+   "row": "tA12b",
+   "pair": "tA12",
+   "host": "aviation",
+   "donor": "sailing",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 8,
+   "donor_idx": 4,
+   "pad_host": 6,
+   "pad_donor": 0
+  },
+  {
+   "row": "tA13a",
+   "pair": "tA13",
+   "host": "astronomy",
+   "donor": "banking",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 2,
+   "donor_idx": 6,
+   "pad_host": 0,
+   "pad_donor": 4
+  },
+  {
+   "row": "tA13b",
+   "pair": "tA13",
+   "host": "banking",
+   "donor": "astronomy",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 6,
+   "donor_idx": 2,
+   "pad_host": 4,
+   "pad_donor": 0
+  },
+  {
+   "row": "tA14a",
+   "pair": "tA14",
+   "host": "cooking",
+   "donor": "banking",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 0,
+   "donor_idx": 6,
+   "pad_host": 0,
+   "pad_donor": 1
+  },
+  {
+   "row": "tA14b",
+   "pair": "tA14",
+   "host": "banking",
+   "donor": "cooking",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 6,
+   "donor_idx": 0,
+   "pad_host": 1,
+   "pad_donor": 0
+  },
+  {
+   "row": "tA15a",
+   "pair": "tA15",
+   "host": "football",
+   "donor": "chess",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 1,
+   "donor_idx": 9,
+   "pad_host": 3,
+   "pad_donor": 0
+  },
+  {
+   "row": "tA15b",
+   "pair": "tA15",
+   "host": "chess",
+   "donor": "football",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 9,
+   "donor_idx": 1,
+   "pad_host": 0,
+   "pad_donor": 3
+  }
+ ],
+ "gaps": [
+  128
+ ],
+ "topics": [
+  "cooking",
+  "football",
+  "astronomy",
+  "medicine",
+  "sailing",
+  "music",
+  "banking",
+  "gardening",
+  "aviation",
+  "chess"
+ ],
+ "class_ids": {
+  "cooking": [
+   2887,
+   4014,
+   13198,
+   21116,
+   22411
+  ],
+  "football": [
+   6569,
+   8198,
+   8657,
+   22642
+  ],
+  "astronomy": [
+   2764,
+   7448,
+   15311,
+   28312
+  ],
+  "medicine": [
+   2528,
+   5714,
+   12502,
+   13500
+  ],
+  "sailing": [
+   1359,
+   11296,
+   12432,
+   19706
+  ],
+  "music": [
+   3427,
+   9184,
+   14493,
+   17937
+  ],
+  "banking": [
+   2445,
+   5206,
+   15978,
+   22265
+  ],
+  "gardening": [
+   8759,
+   9923,
+   11888,
+   13837
+  ],
+  "aviation": [
+   1182,
+   9314,
+   11470,
+   11475,
+   20387
+  ],
+  "chess": [
+   997,
+   2039,
+   3897
+  ]
+ },
+ "n_rows": 32,
+ "elapsed_s": 209.52083659172058
+}

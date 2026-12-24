@@ -1,0 +1,97 @@
+{
+ "fam": "hgrn",
+ "known": "lab_runs/pub39/zl3/known_hgrn.json",
+ "tags": [
+  "hgrn0",
+  "hgrn1",
+  "hgrn2",
+  "hgrn4",
+  "hgrn8"
+ ],
+ "S_a": {
+  "hgrn0": {
+   "plumbing": true,
+   "known_ok": true
+  },
+  "hgrn1": {
+   "plumbing": true,
+   "known_ok": true
+  },
+  "hgrn2": {
+   "plumbing": true,
+   "known_ok": true
+  },
+  "hgrn4": {
+   "plumbing": true,
+   "known_ok": true
+  },
+  "hgrn8": {
+   "plumbing": true,
+   "known_ok": true
+  }
+ },
+ "S_a_all": true,
+ "C_pure_screen": {
+  "32": 11.664,
+  "64": 11.15,
+  "128": 10.556,
+  "512": 8.28,
+  "1024": 6.133
+ },
+ "S_c_items": {
+  "A": 48,
+  "B": 46,
+  "ok": true
+ },
+ "facts_line_passed": true,
+ "facts_testable": true,
+ "facts_rule": "C(512) >= 1.0: default gaps",
+ "gaps_f_primary": [
+  128,
+  512,
+  1024
+ ],
+ "pilot_acc": {
+  "hgrn0": {
+   "16": 1.0,
+   "32": 0.975,
+   "64": 0.975,
+   "128": 0.9
+  },
+  "hgrn1": {
+   "16": 1.0,
+   "32": 0.9,
+   "64": 0.95,
+   "128": 0.875
+  },
+  "hgrn2": {
+   "16": 1.0,
+   "32": 0.975,
+   "64": 0.95,
+   "128": 0.7
+  },
+  "hgrn4": {
+   "16": 0.975,
+   "32": 0.975,
+   "64": 1.0,
+   "128": 0.875
+  },
+  "hgrn8": {
+   "16": 0.975,
+   "32": 0.95,
+   "64": 0.95,
+   "128": 0.875
+  }
+ },
+ "gap_t": 128,
+ "topic_pilot_pass": true,
+ "pilot_pure_in_band_at_gap_t": true,
+ "gaps_t": [
+  128
+ ],
+ "gaps_f": [
+  128,
+  512,
+  1024
+ ]
+}

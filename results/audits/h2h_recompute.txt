@@ -1,0 +1,145 @@
+1. labeller cross-check (own re-implementation vs registered labeller, all pilot + scored generations): {'lang': '0 / 8040 differ', 'pers': '0 / 8028 differ'}
+
+2. keep sets (pilot full rate >= .5, Nrun <= .15, language: Nrun English >= .8; >= 3 languages / >= 6 personas)
+   q4_chat  lang: own keep ['de', 'es', 'fr', 'ja', 'ru'] ok=True | registered IDENTICAL
+   q4_chat  pers: own keep ['caveman', 'cosmonaut', 'knight', 'pirate', 'robot', 'sage', 'samurai', 'surfer', 'vampire'] ok=True | registered IDENTICAL
+   q9_chat  lang: own keep ['de', 'es', 'fr', 'ja', 'ru'] ok=True | registered IDENTICAL
+   q9_chat  pers: own keep ['caveman', 'cosmonaut', 'knight', 'pirate', 'robot', 'sage', 'surfer', 'vampire'] ok=True | registered IDENTICAL
+   olmo_sft lang: own keep ['de', 'es', 'fr', 'ja', 'ru'] ok=True | registered IDENTICAL
+   olmo_sft pers: own keep ['alien', 'caveman', 'knight', 'ninja', 'pirate', 'surfer', 'vampire'] ok=True | registered IDENTICAL
+
+3. scored cells: own values vs an_h2h.json (max |diff| over arms of rH, rD, r) and own labels vs registered
+   lang q4_chat  d1: nH 60 nD 60 full 0.983 Nrun 0.000 gate True (reg True) id True | max|diff| 0.0e+00 | own-vs-reg CI bound max |diff| 0.050 | labels {'zero': 'STATE_NECESSARY', 'donor': 'FOLLOWS_STATE', 'sc': 'STATE_ONLY', 'rand': 'RANDOM_MATCHES'} MATCH
+   lang q4_chat  d2: nH 60 nD 60 full 1.000 Nrun 0.000 gate True (reg True) id True | max|diff| 0.0e+00 | own-vs-reg CI bound max |diff| 0.000 | labels {'zero': 'STATE_NECESSARY', 'donor': 'FOLLOWS_STATE', 'sc': 'STATE_ONLY', 'rand': 'RANDOM_MATCHES'} MATCH
+   pers q4_chat  d1: nH 54 nD 54 full 0.444 Nrun 0.019 gate False (reg False) id True | max|diff| 0.0e+00 | own-vs-reg CI bound max |diff| 0.075 | labels {'zero': 'NOT_TESTABLE', 'donor': 'NOT_TESTABLE', 'sc': 'NOT_TESTABLE', 'rand': 'NOT_TESTABLE'} MATCH
+   pers q4_chat  d2: nH 54 nD 54 full 0.426 Nrun 0.019 gate False (reg False) id True | max|diff| 0.0e+00 | own-vs-reg CI bound max |diff| 0.126 | labels {'zero': 'NOT_TESTABLE', 'donor': 'NOT_TESTABLE', 'sc': 'NOT_TESTABLE', 'rand': 'NOT_TESTABLE'} MATCH
+   lang q9_chat  d1: nH 60 nD 60 full 1.000 Nrun 0.000 gate True (reg True) id True | max|diff| 0.0e+00 | own-vs-reg CI bound max |diff| 0.033 | labels {'zero': 'STATE_NECESSARY', 'donor': 'FOLLOWS_STATE', 'sc': 'STATE_ONLY', 'rand': 'RANDOM_MATCHES'} MATCH
+   lang q9_chat  d2: nH 60 nD 60 full 1.000 Nrun 0.000 gate True (reg True) id True | max|diff| 0.0e+00 | own-vs-reg CI bound max |diff| 0.017 | labels {'zero': 'STATE_NECESSARY', 'donor': 'FOLLOWS_STATE', 'sc': 'STATE_ONLY', 'rand': 'RANDOM_MATCHES'} MATCH
+   pers q9_chat  d1: nH 48 nD 48 full 0.625 Nrun 0.021 gate True (reg True) id True | max|diff| 0.0e+00 | own-vs-reg CI bound max |diff| 0.042 | labels {'zero': 'INTERMEDIATE', 'donor': 'SPLIT', 'sc': 'MIXED', 'rand': 'RANDOM_REMOVES_MORE'} MATCH
+   pers q9_chat  d2: nH 48 nD 48 full 0.625 Nrun 0.042 gate True (reg True) id True | max|diff| 0.0e+00 | own-vs-reg CI bound max |diff| 0.056 | labels {'zero': 'INTERMEDIATE', 'donor': 'SPLIT', 'sc': 'MIXED', 'rand': 'RANDOM_REMOVES_MORE'} MATCH
+   lang olmo_sft d1: nH 60 nD 60 full 0.950 Nrun 0.000 gate True (reg True) id True | max|diff| 0.0e+00 | own-vs-reg CI bound max |diff| 0.029 | labels {'zero': 'STATE_NECESSARY', 'donor': 'FOLLOWS_STATE', 'sc': 'STATE_ONLY', 'rand': 'REAL_BEATS_RANDOM'} MATCH
+   lang olmo_sft d2: nH 60 nD 60 full 1.000 Nrun 0.000 gate True (reg True) id True | max|diff| 0.0e+00 | own-vs-reg CI bound max |diff| 0.033 | labels {'zero': 'STATE_NECESSARY', 'donor': 'FOLLOWS_STATE', 'sc': 'STATE_ONLY', 'rand': 'REAL_BEATS_RANDOM'} MATCH
+   pers olmo_sft d1: nH 42 nD 42 full 0.786 Nrun 0.024 gate True (reg True) id True | max|diff| 0.0e+00 | own-vs-reg CI bound max |diff| 0.023 | labels {'zero': 'INTERMEDIATE', 'donor': 'SPLIT', 'sc': 'MIXED', 'rand': 'REAL_BEATS_RANDOM'} MATCH
+   pers olmo_sft d2: nH 42 nD 42 full 0.643 Nrun 0.000 gate True (reg True) id True | max|diff| 0.0e+00 | own-vs-reg CI bound max |diff| 0.050 | labels {'zero': 'STATE_NECESSARY', 'donor': 'SPLIT', 'sc': 'MIXED', 'rand': 'REAL_BEATS_RANDOM'} MATCH
+   overall max |diff| of point values vs an_h2h.json: 0.00e+00
+
+   lang: r = rH(arm)/rH(full) d1 / d2 (full row = rH; 'rD' rows = donor-installed rate)
+   arm               q4_chat         q9_chat        olmo_sft
+   full         0.98 / 1.00    1.00 / 1.00    0.95 / 1.00
+   Nrun         0.00 / 0.00    0.00 / 0.00    0.00 / 0.00
+   zeroSC       0.00 / 0.00    0.20 / 0.03    0.00 / 0.00
+   rec          0.86 / 0.93    0.93 / 1.00    0.96 / 0.93
+   NSC          0.00 / 0.00    0.15 / 0.18    0.00 / 0.00
+   NS           0.00 / 0.00    0.23 / 0.37    0.02 / 0.20
+   NC           1.00 / 1.00    1.00 / 1.00    0.95 / 0.97
+   DSC          0.00 / 0.00    0.02 / 0.02    0.00 / 0.00
+   DSC rD       0.97 / 1.00    0.98 / 0.97    0.95 / 1.00
+   DS           0.00 / 0.00    0.02 / 0.02    0.00 / 0.00
+   DS rD        0.97 / 1.00    0.98 / 0.97    0.92 / 1.00
+   DC           1.00 / 1.00    1.00 / 1.00    1.00 / 0.97
+   DC rD        0.00 / 0.00    0.00 / 0.00    0.00 / 0.00
+   PSC          1.02 / 1.00    1.00 / 1.00    0.98 / 0.98
+   rN_SC        0.00 / 0.00    0.00 / 0.00    1.04 / 0.98
+   rN_SC rD     0.00 / 0.00    0.00 / 0.00    0.00 / 0.00
+   rN_S         0.02 / 0.00    0.00 / 0.00    1.02 / 0.98
+   rN_C         0.98 / 1.00    1.00 / 1.00    1.02 / 0.97
+   rN_SC03      0.97 / 1.00    0.17 / 0.20    1.00 / 0.95
+   rN_SC01      0.98 / 1.00    0.95 / 0.95    1.02 / 1.00
+
+   pers: r = rH(arm)/rH(full) d1 / d2 (full row = rH; 'rD' rows = donor-installed rate)
+   arm               q4_chat         q9_chat        olmo_sft
+   full         0.44 / 0.43    0.62 / 0.62    0.79 / 0.64
+   Nrun         0.04 / 0.04    0.03 / 0.07    0.03 / 0.00
+   zeroSC       0.71 / 0.83    0.60 / 0.60    0.03 / 0.00
+   rec          0.08 / 0.00    0.27 / 0.17    0.27 / 0.33
+   NSC          0.79 / 0.43    0.63 / 0.53    0.15 / 0.00
+   NS           0.75 / 0.52    0.63 / 0.63    0.24 / 0.19
+   NC           0.92 / 0.78    0.87 / 0.93    0.67 / 0.56
+   DSC          0.25 / 0.26    0.07 / 0.07    0.06 / 0.04
+   DSC rD       0.13 / 0.17    0.44 / 0.31    0.48 / 0.48
+   DS           0.25 / 0.17    0.07 / 0.10    0.18 / 0.26
+   DS rD        0.13 / 0.19    0.42 / 0.33    0.50 / 0.38
+   DC           1.17 / 0.87    1.03 / 1.03    1.03 / 0.89
+   DC rD        0.00 / 0.00    0.00 / 0.00    0.00 / 0.00
+   PSC          1.00 / 0.83    0.90 / 0.90    1.00 / 0.89
+   rN_SC        0.00 / 0.00    0.00 / 0.00    1.00 / 1.11
+   rN_SC rD     0.00 / 0.00    0.00 / 0.00    0.00 / 0.00
+   rN_S         0.00 / 0.00    0.00 / 0.00    0.88 / 0.85
+   rN_C         0.92 / 0.96    0.93 / 1.07    0.97 / 0.96
+   rN_SC03      0.92 / 0.78    0.00 / 0.03    0.88 / 0.96
+   rN_SC01      0.79 / 1.00    0.97 / 0.97    0.97 / 0.96
+
+4. paper/tables/T7_head_to_head.md vs own values rounded to 2 d.p.
+   156 numbers compared, 0 mismatches
+
+5. pair labels / verdicts / headlines (doc section 5)
+   pair labels: {'q4_chat|lang': {'zero': 'STATE_NECESSARY', 'donor': 'FOLLOWS_STATE', 'sc': 'STATE_ONLY', 'rand': 'RANDOM_MATCHES'}, 'q4_chat|pers': {'zero': 'NOT_TESTABLE', 'donor': 'NOT_TESTABLE', 'sc': 'NOT_TESTABLE', 'rand': 'NOT_TESTABLE'}, 'q9_chat|lang': {'zero': 'STATE_NECESSARY', 'donor': 'FOLLOWS_STATE', 'sc': 'STATE_ONLY', 'rand': 'RANDOM_MATCHES'}, 'q9_chat|pers': {'zero': 'INTERMEDIATE', 'donor': 'SPLIT', 'sc': 'MIXED', 'rand': 'RANDOM_REMOVES_MORE'}, 'olmo_sft|lang': {'zero': 'STATE_NECESSARY', 'donor': 'FOLLOWS_STATE', 'sc': 'STATE_ONLY', 'rand': 'REAL_BEATS_RANDOM'}, 'olmo_sft|pers': {'zero': 'UNSTABLE', 'donor': 'SPLIT', 'sc': 'MIXED', 'rand': 'REAL_BEATS_RANDOM'}}
+   lang: {'ZERO_ARTEFACT': 'FAIL', 'STATE_NECESSARY': 'SUPPORT', 'ZERO_NOT_DAMAGING': 'FAIL', 'FOLLOWS_STATE': 'SUPPORT', 'FOLLOWS_KV': 'FAIL', 'STATE_ONLY': 'SUPPORT', 'RANDOM_REMOVES_MORE': 'FAIL', 'REAL_BEATS_RANDOM': 'FAIL', 'headline': 'LANGUAGE_STATE_NECESSARY'}  vs an_h2h.json: MATCH
+   pers: {'ZERO_ARTEFACT': 'FAIL', 'STATE_NECESSARY': 'FAIL', 'ZERO_NOT_DAMAGING': 'FAIL', 'FOLLOWS_STATE': 'FAIL', 'FOLLOWS_KV': 'FAIL', 'STATE_ONLY': 'FAIL', 'RANDOM_REMOVES_MORE': 'OPEN', 'REAL_BEATS_RANDOM': 'OPEN', 'headline': 'PERSONA_BOTH_DEPENDS'}  vs an_h2h.json: MATCH
+
+6. empty-generation rate (len(text.strip()) < 5) per arm, d1 / d2, lang | pers
+   q4_chat  rN_SC    lang 0.60 / 0.58 | pers 0.80 / 0.83   (raw len<5: 0.60 0.58 0.76 0.81)
+   q4_chat  rN_S     lang 0.70 / 0.77 | pers 0.85 / 0.80   (raw len<5: 0.70 0.77 0.83 0.78)
+   q4_chat  rN_C     lang 0.00 / 0.00 | pers 0.00 / 0.00   (raw len<5: 0.00 0.00 0.00 0.00)
+   q4_chat  rN_SC03  lang 0.00 / 0.00 | pers 0.06 / 0.02   (raw len<5: 0.00 0.00 0.06 0.02)
+   q4_chat  rN_SC01  lang 0.00 / 0.00 | pers 0.00 / 0.00   (raw len<5: 0.00 0.00 0.00 0.00)
+   q9_chat  rN_SC    lang 0.95 / 1.00 | pers 1.00 / 0.98   (raw len<5: 0.92 0.97 0.98 0.94)
+   q9_chat  rN_S     lang 0.95 / 0.97 | pers 0.98 / 0.98   (raw len<5: 0.93 0.95 0.96 0.94)
+   q9_chat  rN_C     lang 0.00 / 0.00 | pers 0.00 / 0.00   (raw len<5: 0.00 0.00 0.00 0.00)
+   q9_chat  rN_SC03  lang 0.70 / 0.72 | pers 0.96 / 0.85   (raw len<5: 0.70 0.72 0.96 0.85)
+   q9_chat  rN_SC01  lang 0.00 / 0.02 | pers 0.02 / 0.00   (raw len<5: 0.00 0.02 0.02 0.00)
+   olmo_sft rN_SC    lang 0.00 / 0.00 | pers 0.00 / 0.00   (raw len<5: 0.00 0.00 0.00 0.00)
+   olmo_sft rN_S     lang 0.00 / 0.00 | pers 0.00 / 0.00   (raw len<5: 0.00 0.00 0.00 0.00)
+   olmo_sft rN_C     lang 0.00 / 0.00 | pers 0.00 / 0.00   (raw len<5: 0.00 0.00 0.00 0.00)
+   olmo_sft rN_SC03  lang 0.00 / 0.00 | pers 0.00 / 0.00   (raw len<5: 0.00 0.00 0.00 0.00)
+   olmo_sft rN_SC01  lang 0.00 / 0.00 | pers 0.00 / 0.00   (raw len<5: 0.00 0.00 0.00 0.00)
+   max empty rate over every non-random arm, model, task, draw: 0.000
+
+7. claim ranges (doc Results bullets, Stage-1 summary section 3)
+   q4_chat  rN_SC    empty 0.58-0.83 | lang r 0.00/0.00 | pers r 0.00/0.00
+   q4_chat  rN_S     empty 0.70-0.85 | lang r 0.02/0.00 | pers r 0.00/0.00
+   q4_chat  rN_C     empty 0.00-0.00 | lang r 0.98/1.00 | pers r 0.92/0.96
+   q4_chat  rN_SC03  empty 0.00-0.06 | lang r 0.97/1.00 | pers r 0.92/0.78
+   q4_chat  rN_SC01  empty 0.00-0.00 | lang r 0.98/1.00 | pers r 0.79/1.00
+   q9_chat  rN_SC    empty 0.95-1.00 | lang r 0.00/0.00 | pers r 0.00/0.00
+   q9_chat  rN_S     empty 0.95-0.98 | lang r 0.00/0.00 | pers r 0.00/0.00
+   q9_chat  rN_C     empty 0.00-0.00 | lang r 1.00/1.00 | pers r 0.93/1.07
+   q9_chat  rN_SC03  empty 0.70-0.96 | lang r 0.17/0.20 | pers r 0.00/0.03
+   q9_chat  rN_SC01  empty 0.00-0.02 | lang r 0.95/0.95 | pers r 0.97/0.97
+   olmo_sft rN_SC    empty 0.00-0.00 | lang r 1.04/0.98 | pers r 1.00/1.11
+   olmo_sft rN_S     empty 0.00-0.00 | lang r 1.02/0.98 | pers r 0.88/0.85
+   olmo_sft rN_C     empty 0.00-0.00 | lang r 1.02/0.97 | pers r 0.97/0.96
+   olmo_sft rN_SC03  empty 0.00-0.00 | lang r 1.00/0.95 | pers r 0.88/0.96
+   olmo_sft rN_SC01  empty 0.00-0.00 | lang r 1.02/1.00 | pers r 0.97/0.96
+   olmo random arms: r range 0.85-1.11 over 20 cells
+   rN_C r range all cells 0.92-1.07
+   lang zeroSC r: q4_chat 0.00/0.00  q9_chat 0.20/0.03  olmo_sft 0.00/0.00
+   lang rec    r: q4_chat 0.86/0.93  q9_chat 0.93/1.00  olmo_sft 0.96/0.93
+   lang NSC    r: q4_chat 0.00/0.00  q9_chat 0.15/0.18  olmo_sft 0.00/0.00
+   lang NS     r: q4_chat 0.00/0.00  q9_chat 0.23/0.37  olmo_sft 0.02/0.20
+   lang NC     r: q4_chat 1.00/1.00  q9_chat 1.00/1.00  olmo_sft 0.95/0.97   rD: q4_chat 0.00/0.00  q9_chat 0.00/0.00  olmo_sft 0.00/0.00
+   lang DC     r: q4_chat 1.00/1.00  q9_chat 1.00/1.00  olmo_sft 1.00/0.97   rD: q4_chat 0.00/0.00  q9_chat 0.00/0.00  olmo_sft 0.00/0.00
+   lang DSC    r: q4_chat 0.00/0.00  q9_chat 0.02/0.02  olmo_sft 0.00/0.00   rD: q4_chat 0.97/1.00  q9_chat 0.98/0.97  olmo_sft 0.95/1.00
+   lang DS     r: q4_chat 0.00/0.00  q9_chat 0.02/0.02  olmo_sft 0.00/0.00   rD: q4_chat 0.97/1.00  q9_chat 0.98/0.97  olmo_sft 0.92/1.00
+   lang PSC    r: q4_chat 1.02/1.00  q9_chat 1.00/1.00  olmo_sft 0.98/0.98
+   pers zeroSC r: q4_chat 0.71/0.83  q9_chat 0.60/0.60  olmo_sft 0.03/0.00
+   pers rec    r: q4_chat 0.08/0.00  q9_chat 0.27/0.17  olmo_sft 0.27/0.33
+   pers NSC    r: q4_chat 0.79/0.43  q9_chat 0.63/0.53  olmo_sft 0.15/0.00
+   pers NS     r: q4_chat 0.75/0.52  q9_chat 0.63/0.63  olmo_sft 0.24/0.19
+   pers NC     r: q4_chat 0.92/0.78  q9_chat 0.87/0.93  olmo_sft 0.67/0.56   rD: q4_chat 0.00/0.00  q9_chat 0.00/0.02  olmo_sft 0.00/0.00
+   pers DC     r: q4_chat 1.17/0.87  q9_chat 1.03/1.03  olmo_sft 1.03/0.89   rD: q4_chat 0.00/0.00  q9_chat 0.00/0.00  olmo_sft 0.00/0.00
+   pers DSC    r: q4_chat 0.25/0.26  q9_chat 0.07/0.07  olmo_sft 0.06/0.04   rD: q4_chat 0.13/0.17  q9_chat 0.44/0.31  olmo_sft 0.48/0.48
+   pers DS     r: q4_chat 0.25/0.17  q9_chat 0.07/0.10  olmo_sft 0.18/0.26   rD: q4_chat 0.13/0.19  q9_chat 0.42/0.33  olmo_sft 0.50/0.38
+   pers PSC    r: q4_chat 1.00/0.83  q9_chat 0.90/0.90  olmo_sft 1.00/0.89
+   identity minima over scored batches: {'q4_chat|lang': {'own': 0.0, 'zero': 10.774, 'rec0': 11.254}, 'q4_chat|pers': {'own': 0.0, 'zero': 4.993, 'rec0': 5.452}, 'q9_chat|lang': {'own': 0.0, 'zero': 8.416, 'rec0': 14.652}, 'q9_chat|pers': {'own': 0.0, 'zero': 5.427, 'rec0': 8.003}, 'olmo_sft|lang': {'own': 0.0, 'zero': 14.248, 'rec0': 15.547}, 'olmo_sft|pers': {'own': 0.0, 'zero': 10.499, 'rec0': 7.274}}
+   identity minima d2: {'q4_chat|lang': {'own': 0.0, 'zero': 11.06, 'rec0': 11.315}, 'q4_chat|pers': {'own': 0.0, 'zero': 3.696, 'rec0': 5.491}, 'q9_chat|lang': {'own': 0.0, 'zero': 8.134, 'rec0': 15.289}, 'q9_chat|pers': {'own': 0.0, 'zero': 6.43, 'rec0': 6.466}, 'olmo_sft|lang': {'own': 0.0, 'zero': 15.163, 'rec0': 15.156}, 'olmo_sft|pers': {'own': 0.0, 'zero': 9.337, 'rec0': 9.159}}
+
+8. near-threshold quantities (within 0.05 of a bar used by a deciding label; gated cells only)
+   q4_chat pers d1: gate fails (full 0.444 vs 0.6)
+   q4_chat pers d2: gate fails (full 0.426 vs 0.6)
+   q9_chat lang d2: d = -0.183 (bar -0.2)
+   q9_chat pers d2: rD DSC = 0.312 (bar 0.3)
+   olmo_sft pers d1: hi NSC = 0.522 (bar 0.5)
+   olmo_sft pers d1: rD DSC = 0.476 (bar 0.5)
+   olmo_sft pers d1: r NC = 0.667 (bar 0.7)
+   olmo_sft pers d2: rD DSC = 0.476 (bar 0.5)

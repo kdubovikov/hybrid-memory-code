@@ -1,0 +1,120 @@
+{
+ "keep": [
+  "cowboy",
+  "detective",
+  "knight",
+  "pirate",
+  "shaman",
+  "surfer",
+  "wizard"
+ ],
+ "ok": true,
+ "info": {
+  "pirate": {
+   "full": 1.0,
+   "base": 0.0,
+   "lexicon_full": 0.9166666666666666,
+   "ok": true,
+   "n": 12
+  },
+  "cosmonaut": {
+   "full": 0.75,
+   "base": 0.0,
+   "lexicon_full": 0.0,
+   "ok": true,
+   "n": 12
+  },
+  "wizard": {
+   "full": 1.0,
+   "base": 0.0,
+   "lexicon_full": 0.08333333333333333,
+   "ok": true,
+   "n": 12
+  },
+  "samurai": {
+   "full": 0.5833333333333334,
+   "base": 0.0,
+   "lexicon_full": 0.6666666666666666,
+   "ok": false,
+   "n": 12
+  },
+  "knight": {
+   "full": 0.9166666666666666,
+   "base": 0.0,
+   "lexicon_full": 0.3333333333333333,
+   "ok": true,
+   "n": 12
+  },
+  "vampire": {
+   "full": 0.9166666666666666,
+   "base": 0.0,
+   "lexicon_full": 0.9166666666666666,
+   "ok": true,
+   "n": 12
+  },
+  "alien": {
+   "full": 0.8333333333333334,
+   "base": 0.0,
+   "lexicon_full": 0.5833333333333334,
+   "ok": true,
+   "n": 12
+  },
+  "surfer": {
+   "full": 0.9166666666666666,
+   "base": 0.0,
+   "lexicon_full": 0.6666666666666666,
+   "ok": true,
+   "n": 12
+  },
+  "caveman": {
+   "full": 0.6666666666666666,
+   "base": 0.0,
+   "lexicon_full": 0.4166666666666667,
+   "ok": true,
+   "n": 12
+  },
+  "sage": {
+   "full": 0.8333333333333334,
+   "base": 0.0,
+   "lexicon_full": 0.25,
+   "ok": true,
+   "n": 12
+  },
+  "robot": {
+   "full": 0.08333333333333333,
+   "base": 0.0,
+   "lexicon_full": 0.25,
+   "ok": false,
+   "n": 12
+  },
+  "detective": {
+   "full": 0.9166666666666666,
+   "base": 0.0,
+   "lexicon_full": 0.08333333333333333,
+   "ok": true,
+   "n": 12
+  },
+  "ninja": {
+   "full": 0.75,
+   "base": 0.0,
+   "lexicon_full": 0.6666666666666666,
+   "ok": true,
+   "n": 12
+  },
+  "shaman": {
+   "full": 0.9166666666666666,
+   "base": 0.0,
+   "lexicon_full": 0.8333333333333334,
+   "ok": true,
+   "n": 12
+  },
+  "cowboy": {
+   "full": 0.9166666666666666,
+   "base": 0.0,
+   "lexicon_full": 0.75,
+   "ok": true,
+   "n": 12
+  }
+ },
+ "rule": "primary judge (Addendum A3)"
+}

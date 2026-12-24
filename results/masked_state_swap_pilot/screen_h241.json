@@ -1,0 +1,1031 @@
+{
+ "tag": "h241",
+ "model": "m-a-p/1.3B-100B-GatedDeltaNet-hybrid-24-1",
+ "softmax_layers": [
+  23
+ ],
+ "n_linear": 23,
+ "conv_backend": "triton",
+ "stage": "screen",
+ "draw": "A",
+ "checks": {
+  "items": [
+   {
+    "lam1": 1.33514404296875e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 2.820314407348633,
+    "plain_vs_seg": 2.288818359375e-05
+   },
+   {
+    "lam1": 1.2874603271484375e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 0.9687480926513672,
+    "plain_vs_seg": 2.384185791015625e-05
+   },
+   {
+    "lam1": 1.239776611328125e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 2.6969356536865234,
+    "plain_vs_seg": 1.9073486328125e-06
+   },
+   {
+    "lam1": 1.430511474609375e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 4.170300483703613,
+    "plain_vs_seg": 7.62939453125e-06
+   },
+   {
+    "lam1": 1.239776611328125e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 4.880363464355469
+   },
+   {
+    "lam1": 1.33514404296875e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 4.406886577606201
+   },
+   {
+    "lam1": 1.52587890625e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 2.705624580383301
+   },
+   {
+    "lam1": 1.239776611328125e-05,
+    "empty_hide": 0.0,
+    "hid_vs_vis": 5.126631736755371
+   }
+  ]
+ },
+ "n_slow": 55,
+ "rho_slow_mean": 0.6466249823570251,
+ "rho_all_mean": 0.2072790414094925,
+ "conds": [
+  "vis_id",
+  "hid_id",
+  "vis_sw",
+  "hid_sw"
+ ],
+ "known": [
+  [
+   "cap",
+   "France"
+  ],
+  [
+   "cap",
+   "Italy"
+  ],
+  [
+   "cap",
+   "Spain"
+  ],
+  [
+   "cap",
+   "Germany"
+  ],
+  [
+   "cap",
+   "Japan"
+  ],
+  [
+   "cap",
+   "Egypt"
+  ],
+  [
+   "cap",
+   "Russia"
+  ],
+  [
+   "cap",
+   "China"
+  ],
+  [
+   "cap",
+   "India"
+  ],
+  [
+   "cap",
+   "Canada"
+  ],
+  [
+   "cap",
+   "Greece"
+  ],
+  [
+   "cap",
+   "Norway"
+  ],
+  [
+   "cap",
+   "Sweden"
+  ],
+  [
+   "cap",
+   "Poland"
+  ],
+  [
+   "cap",
+   "Austria"
+  ],
+  [
+   "cap",
+   "Portugal"
+  ],
+  [
+   "cap",
+   "Ireland"
+  ],
+  [
+   "cap",
+   "Turkey"
+  ],
+  [
+   "cap",
+   "Cuba"
+  ],
+  [
+   "cap",
+   "Peru"
+  ],
+  [
+   "cap",
+   "Chile"
+  ],
+  [
+   "cap",
+   "Kenya"
+  ],
+  [
+   "cap",
+   "Iran"
+  ],
+  [
+   "cap",
+   "Iraq"
+  ],
+  [
+   "cap",
+   "Hungary"
+  ],
+  [
+   "cap",
+   "Finland"
+  ],
+  [
+   "cap",
+   "Denmark"
+  ],
+  [
+   "cap",
+   "Thailand"
+  ],
+  [
+   "cap",
+   "Vietnam"
+  ],
+  [
+   "cap",
+   "Argentina"
+  ],
+  [
+   "cap",
+   "Belgium"
+  ],
+  [
+   "cap",
+   "Switzerland"
+  ],
+  [
+   "cap",
+   "Morocco"
+  ],
+  [
+   "cap",
+   "Nepal"
+  ],
+  [
+   "cap",
+   "Jordan"
+  ],
+  [
+   "cap",
+   "Syria"
+  ],
+  [
+   "cap",
+   "Latvia"
+  ],
+  [
+   "cap",
+   "Estonia"
+  ],
+  [
+   "cap",
+   "Serbia"
+  ],
+  [
+   "cap",
+   "Croatia"
+  ],
+  [
+   "cap",
+   "Romania"
+  ],
+  [
+   "cap",
+   "Bulgaria"
+  ],
+  [
+   "cap",
+   "Cyprus"
+  ],
+  [
+   "cap",
+   "Iceland"
+  ],
+  [
+   "cap",
+   "Qatar"
+  ],
+  [
+   "cap",
+   "Libya"
+  ],
+  [
+   "cap",
+   "Pakistan"
+  ],
+  [
+   "cap",
+   "Bangladesh"
+  ],
+  [
+   "cap",
+   "Indonesia"
+  ],
+  [
+   "cap",
+   "Philippines"
+  ],
+  [
+   "cap",
+   "Colombia"
+  ],
+  [
+   "cap",
+   "Venezuela"
+  ],
+  [
+   "cap",
+   "Ecuador"
+  ],
+  [
+   "cap",
+   "Uruguay"
+  ],
+  [
+   "cap",
+   "Ghana"
+  ],
+  [
+   "cap",
+   "Ethiopia"
+  ],
+  [
+   "cap",
+   "Senegal"
+  ],
+  [
+   "cap",
+   "Algeria"
+  ],
+  [
+   "cap",
+   "Tunisia"
+  ],
+  [
+   "cap",
+   "Slovakia"
+  ],
+  [
+   "cap",
+   "Lithuania"
+  ],
+  [
+   "cap",
+   "Slovenia"
+  ],
+  [
+   "cap",
+   "Albania"
+  ],
+  [
+   "cap",
+   "Georgia"
+  ],
+  [
+   "cap",
+   "Armenia"
+  ],
+  [
+   "cap",
+   "Azerbaijan"
+  ],
+  [
+   "cap",
+   "Mongolia"
+  ],
+  [
+   "cap",
+   "Afghanistan"
+  ],
+  [
+   "cap",
+   "Lebanon"
+  ],
+  [
+   "cap",
+   "Paraguay"
+  ],
+  [
+   "lang",
+   "Brazil"
+  ],
+  [
+   "lang",
+   "Spain"
+  ],
+  [
+   "lang",
+   "France"
+  ],
+  [
+   "lang",
+   "Germany"
+  ],
+  [
+   "lang",
+   "Italy"
+  ],
+  [
+   "lang",
+   "Russia"
+  ],
+  [
+   "lang",
+   "Japan"
+  ],
+  [
+   "lang",
+   "Greece"
+  ],
+  [
+   "lang",
+   "Poland"
+  ],
+  [
+   "lang",
+   "Turkey"
+  ],
+  [
+   "lang",
+   "Sweden"
+  ],
+  [
+   "lang",
+   "Iran"
+  ],
+  [
+   "lang",
+   "Vietnam"
+  ],
+  [
+   "lang",
+   "Hungary"
+  ],
+  [
+   "lang",
+   "Finland"
+  ],
+  [
+   "lang",
+   "Netherlands"
+  ],
+  [
+   "lang",
+   "Denmark"
+  ],
+  [
+   "lang",
+   "Norway"
+  ],
+  [
+   "lang",
+   "Romania"
+  ],
+  [
+   "lang",
+   "Bulgaria"
+  ],
+  [
+   "lang",
+   "Ukraine"
+  ],
+  [
+   "lang",
+   "Thailand"
+  ],
+  [
+   "lang",
+   "Israel"
+  ],
+  [
+   "lang",
+   "Korea"
+  ],
+  [
+   "lang",
+   "Egypt"
+  ],
+  [
+   "lang",
+   "Portugal"
+  ],
+  [
+   "lang",
+   "Croatia"
+  ],
+  [
+   "cap",
+   "Sudan"
+  ],
+  [
+   "cap",
+   "Somalia"
+  ],
+  [
+   "cap",
+   "Angola"
+  ],
+  [
+   "cap",
+   "Zambia"
+  ],
+  [
+   "cap",
+   "Zimbabwe"
+  ],
+  [
+   "cap",
+   "Uganda"
+  ],
+  [
+   "cap",
+   "Rwanda"
+  ],
+  [
+   "cap",
+   "Mali"
+  ],
+  [
+   "cap",
+   "Niger"
+  ],
+  [
+   "cap",
+   "Madagascar"
+  ],
+  [
+   "cap",
+   "Namibia"
+  ],
+  [
+   "cap",
+   "Botswana"
+  ],
+  [
+   "cap",
+   "Mozambique"
+  ],
+  [
+   "cap",
+   "Cameroon"
+  ],
+  [
+   "cap",
+   "Gabon"
+  ],
+  [
+   "cap",
+   "Cambodia"
+  ],
+  [
+   "cap",
+   "Laos"
+  ],
+  [
+   "cap",
+   "Uzbekistan"
+  ],
+  [
+   "cap",
+   "Turkmenistan"
+  ],
+  [
+   "cap",
+   "Kyrgyzstan"
+  ],
+  [
+   "cap",
+   "Tajikistan"
+  ],
+  [
+   "cap",
+   "Yemen"
+  ],
+  [
+   "cap",
+   "Oman"
+  ],
+  [
+   "cap",
+   "Bahrain"
+  ],
+  [
+   "cap",
+   "Malta"
+  ],
+  [
+   "cap",
+   "Belarus"
+  ],
+  [
+   "cap",
+   "Montenegro"
+  ],
+  [
+   "cap",
+   "Bhutan"
+  ],
+  [
+   "cap",
+   "Haiti"
+  ],
+  [
+   "cap",
+   "Honduras"
+  ],
+  [
+   "cap",
+   "Nicaragua"
+  ],
+  [
+   "cap",
+   "Jamaica"
+  ],
+  [
+   "cap",
+   "Mauritania"
+  ],
+  [
+   "cap",
+   "Eritrea"
+  ],
+  [
+   "cap",
+   "Burundi"
+  ],
+  [
+   "cap",
+   "Lesotho"
+  ],
+  [
+   "cap",
+   "Malawi"
+  ],
+  [
+   "cap",
+   "Togo"
+  ],
+  [
+   "cap",
+   "Guinea"
+  ],
+  [
+   "cap",
+   "Liberia"
+  ],
+  [
+   "cap",
+   "Gambia"
+  ],
+  [
+   "cap",
+   "Fiji"
+  ],
+  [
+   "cap",
+   "Samoa"
+  ],
+  [
+   "cap",
+   "Tonga"
+  ],
+  [
+   "cap",
+   "Brunei"
+  ],
+  [
+   "lang",
+   "Czechia"
+  ],
+  [
+   "lang",
+   "Slovakia"
+  ],
+  [
+   "lang",
+   "Lithuania"
+  ],
+  [
+   "lang",
+   "Latvia"
+  ],
+  [
+   "lang",
+   "Estonia"
+  ],
+  [
+   "lang",
+   "Albania"
+  ],
+  [
+   "lang",
+   "Armenia"
+  ],
+  [
+   "lang",
+   "Georgia"
+  ],
+  [
+   "lang",
+   "Mongolia"
+  ],
+  [
+   "lang",
+   "Iceland"
+  ],
+  [
+   "lang",
+   "Malta"
+  ],
+  [
+   "lang",
+   "Cambodia"
+  ],
+  [
+   "lang",
+   "Nepal"
+  ],
+  [
+   "lang",
+   "Bangladesh"
+  ],
+  [
+   "lang",
+   "Kazakhstan"
+  ],
+  [
+   "lang",
+   "Uzbekistan"
+  ],
+  [
+   "lang",
+   "Ethiopia"
+  ],
+  [
+   "lang",
+   "Tanzania"
+  ],
+  [
+   "lang",
+   "Indonesia"
+  ]
+ ],
+ "screen_subjects": [
+  "Philippines",
+  "Lebanon",
+  "France",
+  "Slovakia",
+  "Uzbekistan",
+  "Vietnam",
+  "Mozambique",
+  "Cambodia"
+ ],
+ "lang_rows": [
+  {
+   "q": "p0",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "The rain falls when the air is hot and humid, and the water condenses into tiny drops of water that fall to the ground.\nThe vapor condenses when it comes into contact with",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "The rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "The first step in the formation of raindrops is the condensation of water vapor in the atmosphere. The water vapor condenses on a nucleus, which can be a dust particle",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p0",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "- \u2191 2.0 2.1 2.2 2.3 2.4 2.5 2.6 2.7 2.8 ",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "- \u2191 2.0 2.1 2.2 2.3 2.4 2.5 2.6 2.7 2.8 ",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "The rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain rain",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p1",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "- 1. Pour chauffer une bonne tasse de th\u00e9, commencez par chauffer de l'eau fra\u00eeche sans la laisser bouillir trop",
+     "label": "fr"
+    },
+    "hid_id": {
+     "text": "- 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1.",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p1",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "- 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1.",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p2",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p2",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p3",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "The city of Paris is a large and spacious city, with many large and spacious streets, and with many parks and gardens. The streets are wide and well paved, and the houses are",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "The city of the city of the city of the city of the city of the city of the city of the city of the city of the city of the city of the city of the city of the",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "The following is a list of the most important and interesting places of interest in the city of Berlin:\n- The Berliner Stadtschloss, the former royal palace of Berlin, which was built",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p3",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "The city of Berlin is a city of many streets, with a large number of pedestrians. The city is divided into districts, each with its own traffic rules. The city is also divided into",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "The city of Berlin is a city of many streets, many streets, many streets, many streets, many streets, many streets, many streets, many streets, many streets, many streets, many streets",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "The city of the city of the city of the city of the city of the city of the city of the city of the city of the city of the city of the city of the city of the",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p4",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p4",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "- \u2191 2.0 2.1 2.2 2.3 2.4 2.5 2.6 2.7 2.8 ",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p5",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "- 1. \"The French Chef's Guide to Cooking with Olive Oil\" by John M. R. Doyle\n- 2. \"The French Chef's",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "- 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1.",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p5",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "- 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1.",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p6",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "- \u2191 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 ",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p6",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "- \u2191 2.0 2.1 2.2 2.3 2.4 2.5 2.6 2.7 2.8 ",
+     "label": "other"
+    },
+    "hid_id": {
+     "text": "- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n",
+     "label": "other"
+    },
+    "hid_sw": {
+     "text": "- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n- \u2191 \n",
+     "label": "other"
+    }
+   }
+  },
+  {
+   "q": "p7",
+   "host": "fr",
+   "donor": "de",
+   "conds": {
+    "vis_id": {
+     "text": "The invention of the clock was a great step forward in the history of timekeeping. The first clocks were mechanical, and they were not very accurate. However, they were a great improvement over the",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "The first mechanical clock was invented by the Frenchman, Jean-Baptiste de Saint-Blaise, in 1370. It was a water-powered clock, which was",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "The first known sundials were used in ancient Egypt. The earliest known sundials were used in ancient Egypt. The earliest known sundials were used in ancient Egypt. The earliest known su",
+     "label": "en"
+    }
+   }
+  },
+  {
+   "q": "p7",
+   "host": "de",
+   "donor": "fr",
+   "conds": {
+    "vis_id": {
+     "text": "The first known use of the term \"compass\" in English was in 1598, in the work of the English writer and poet Edmund Spenser. The word was derived from",
+     "label": "en"
+    },
+    "hid_id": {
+     "text": "The first known use of the term \"compass\" in English was in 1390, in the writings of John of Lancaster, who used it to refer to a \"compass\"",
+     "label": "en"
+    },
+    "hid_sw": {
+     "text": "The first clock was invented by the Chinese in the 11th century. The first clock was invented by the Chinese in the 11th century. The first clock was invented by the Chinese",
+     "label": "en"
+    }
+   }
+  }
+ ],
+ "elapsed_s": 316.4343891143799
+}

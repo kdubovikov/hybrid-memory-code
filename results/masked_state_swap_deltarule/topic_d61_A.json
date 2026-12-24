@@ -1,0 +1,443 @@
+{
+ "tag": "d61",
+ "model": "m-a-p/1.3B-100B-DeltaNet-hybrid-6-1",
+ "family": "dn",
+ "softmax_layers": [
+  6,
+  11,
+  17,
+  23
+ ],
+ "n_linear": 20,
+ "conv_backend": "triton",
+ "stage": "run",
+ "checks": {
+  "plain_vs_seg_max": 2.765655517578125e-05,
+  "lam1_max": 6.9141387939453125e-06,
+  "empty_hide_max": 0.0,
+  "hid_vs_vis_max": 13.569504737854004,
+  "topic_plain_vs_seg_max": 2.288818359375e-05,
+  "topic_lam1_max": 4.76837158203125e-06,
+  "topic_empty_hide_max": 0.0,
+  "topic_hid_vs_vis_max": 3.987407684326172
+ },
+ "arm": "topic",
+ "draw": "A",
+ "conds": [
+  "vis_id",
+  "vis_sw",
+  "vis_rsw",
+  "vis_rswm",
+  "vis_dist",
+  "hid_id",
+  "hid_sw",
+  "hid_rsw",
+  "hid_rswm",
+  "hid_dist"
+ ],
+ "rows": [
+  {
+   "row": "tA00a",
+   "pair": "tA00",
+   "host": "cooking",
+   "donor": "gardening",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 0,
+   "donor_idx": 7
+  },
+  {
+   "row": "tA00b",
+   "pair": "tA00",
+   "host": "gardening",
+   "donor": "cooking",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 7,
+   "donor_idx": 0
+  },
+  {
+   "row": "tA01a",
+   "pair": "tA01",
+   "host": "banking",
+   "donor": "gardening",
+   "host_para": 1,
+   "donor_para": 0,
+   "host_idx": 6,
+   "donor_idx": 7
+  },
+  {
+   "row": "tA01b",
+   "pair": "tA01",
+   "host": "gardening",
+   "donor": "banking",
+   "host_para": 0,
+   "donor_para": 1,
+   "host_idx": 7,
+   "donor_idx": 6
+  },
+  {
+   "row": "tA02a",
+   "pair": "tA02",
+   "host": "medicine",
+   "donor": "chess",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 3,
+   "donor_idx": 9
+  },
+  {
+   "row": "tA02b",
+   "pair": "tA02",
+   "host": "chess",
+   "donor": "medicine",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 9,
+   "donor_idx": 3
+  },
+  {
+   "row": "tA03a",
+   "pair": "tA03",
+   "host": "aviation",
+   "donor": "chess",
+   "host_para": 1,
+   "donor_para": 0,
+   "host_idx": 8,
+   "donor_idx": 9
+  },
+  {
+   "row": "tA03b",
+   "pair": "tA03",
+   "host": "chess",
+   "donor": "aviation",
+   "host_para": 0,
+   "donor_para": 1,
+   "host_idx": 9,
+   "donor_idx": 8
+  },
+  {
+   "row": "tA04a",
+   "pair": "tA04",
+   "host": "cooking",
+   "donor": "sailing",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 0,
+   "donor_idx": 4
+  },
+  {
+   "row": "tA04b",
+   "pair": "tA04",
+   "host": "sailing",
+   "donor": "cooking",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 4,
+   "donor_idx": 0
+  },
+  {
+   "row": "tA05a",
+   "pair": "tA05",
+   "host": "medicine",
+   "donor": "gardening",
+   "host_para": 1,
+   "donor_para": 0,
+   "host_idx": 3,
+   "donor_idx": 7
+  },
+  {
+   "row": "tA05b",
+   "pair": "tA05",
+   "host": "gardening",
+   "donor": "medicine",
+   "host_para": 0,
+   "donor_para": 1,
+   "host_idx": 7,
+   "donor_idx": 3
+  },
+  {
+   "row": "tA06a",
+   "pair": "tA06",
+   "host": "medicine",
+   "donor": "sailing",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 3,
+   "donor_idx": 4
+  },
+  {
+   "row": "tA06b",
+   "pair": "tA06",
+   "host": "sailing",
+   "donor": "medicine",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 4,
+   "donor_idx": 3
+  },
+  {
+   "row": "tA07a",
+   "pair": "tA07",
+   "host": "astronomy",
+   "donor": "chess",
+   "host_para": 0,
+   "donor_para": 1,
+   "host_idx": 2,
+   "donor_idx": 9
+  },
+  {
+   "row": "tA07b",
+   "pair": "tA07",
+   "host": "chess",
+   "donor": "astronomy",
+   "host_para": 1,
+   "donor_para": 0,
+   "host_idx": 9,
+   "donor_idx": 2
+  },
+  {
+   "row": "tA08a",
+   "pair": "tA08",
+   "host": "football",
+   "donor": "medicine",
+   "host_para": 1,
+   "donor_para": 0,
+   "host_idx": 1,
+   "donor_idx": 3
+  },
+  {
+   "row": "tA08b",
+   "pair": "tA08",
+   "host": "medicine",
+   "donor": "football",
+   "host_para": 0,
+   "donor_para": 1,
+   "host_idx": 3,
+   "donor_idx": 1
+  },
+  {
+   "row": "tA09a",
+   "pair": "tA09",
+   "host": "medicine",
+   "donor": "music",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 3,
+   "donor_idx": 5
+  },
+  {
+   "row": "tA09b",
+   "pair": "tA09",
+   "host": "music",
+   "donor": "medicine",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 5,
+   "donor_idx": 3
+  },
+  {
+   "row": "tA10a",
+   "pair": "tA10",
+   "host": "football",
+   "donor": "music",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 1,
+   "donor_idx": 5
+  },
+  {
+   "row": "tA10b",
+   "pair": "tA10",
+   "host": "music",
+   "donor": "football",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 5,
+   "donor_idx": 1
+  },
+  {
+   "row": "tA11a",
+   "pair": "tA11",
+   "host": "football",
+   "donor": "gardening",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 1,
+   "donor_idx": 7
+  },
+  {
+   "row": "tA11b",
+   "pair": "tA11",
+   "host": "gardening",
+   "donor": "football",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 7,
+   "donor_idx": 1
+  },
+  {
+   "row": "tA12a",
+   "pair": "tA12",
+   "host": "sailing",
+   "donor": "aviation",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 4,
+   "donor_idx": 8
+  },
+  {
+   "row": "tA12b",
+   "pair": "tA12",
+   "host": "aviation",
+   "donor": "sailing",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 8,
+   "donor_idx": 4
+  },
+  {
+   "row": "tA13a",
+   "pair": "tA13",
+   "host": "astronomy",
+   "donor": "banking",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 2,
+   "donor_idx": 6
+  },
+  {
+   "row": "tA13b",
+   "pair": "tA13",
+   "host": "banking",
+   "donor": "astronomy",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 6,
+   "donor_idx": 2
+  },
+  {
+   "row": "tA14a",
+   "pair": "tA14",
+   "host": "cooking",
+   "donor": "banking",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 0,
+   "donor_idx": 6
+  },
+  {
+   "row": "tA14b",
+   "pair": "tA14",
+   "host": "banking",
+   "donor": "cooking",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 6,
+   "donor_idx": 0
+  },
+  {
+   "row": "tA15a",
+   "pair": "tA15",
+   "host": "football",
+   "donor": "chess",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 1,
+   "donor_idx": 9
+  },
+  {
+   "row": "tA15b",
+   "pair": "tA15",
+   "host": "chess",
+   "donor": "football",
+   "host_para": 0,
+   "donor_para": 0,
+   "host_idx": 9,
+   "donor_idx": 1
+  }
+ ],
+ "gaps": [
+  0,
+  128,
+  512,
+  1024
+ ],
+ "topics": [
+  "cooking",
+  "football",
+  "astronomy",
+  "medicine",
+  "sailing",
+  "music",
+  "banking",
+  "gardening",
+  "aviation",
+  "chess"
+ ],
+ "class_ids": {
+  "cooking": [
+   2887,
+   4014,
+   13198,
+   21116,
+   22411
+  ],
+  "football": [
+   6569,
+   8198,
+   8657,
+   22642
+  ],
+  "astronomy": [
+   2764,
+   7448,
+   15311,
+   28312
+  ],
+  "medicine": [
+   2528,
+   5714,
+   12502,
+   13500
+  ],
+  "sailing": [
+   1359,
+   11296,
+   12432,
+   19706
+  ],
+  "music": [
+   3427,
+   9184,
+   14493,
+   17937
+  ],
+  "banking": [
+   2445,
+   5206,
+   15978,
+   22265
+  ],
+  "gardening": [
+   8759,
+   9923,
+   11888,
+   13837
+  ],
+  "aviation": [
+   1182,
+   9314,
+   11470,
+   11475,
+   20387
+  ],
+  "chess": [
+   997,
+   2039,
+   3897
+  ]
+ },
+ "n_rows": 32,
+ "elapsed_s": 654.3703875541687
+}

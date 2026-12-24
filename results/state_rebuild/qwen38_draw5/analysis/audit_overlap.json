@@ -1,0 +1,41 @@
+{
+ "cells": {
+  "q27b": {
+   "L30000|LANG": 96,
+   "L30000|KEY": 24
+  },
+  "q36d": {
+   "L30000|LANG": 96,
+   "L30000|KEY": 24
+  },
+  "q38d": {
+   "L8000|LANG": 96,
+   "L8000|KEY": 24,
+   "L30000|LANG": 96,
+   "L30000|KEY": 24
+  }
+ },
+ "seed_d5": [
+  20261230
+ ],
+ "seed_d4": [
+  20261217
+ ],
+ "n_sys_d5": [
+  20,
+  21,
+  26
+ ],
+ "doc_sets_d5": 128,
+ "doc_sets_sharing_text_hash_with_d4": 0,
+ "questions_d5": 16,
+ "questions_shared_with_d4": 0,
+ "cids_shared": 0,
+ "key_codes_shared": 0,
+ "articles_per_set_30K_mean": 13.2,
+ "article_set_max_jaccard_vs_any_d4_30K_set": {
+  "mean": 0.136,
+  "max": 0.238
+ },
+ "identical_ordered_article_lists_d5_vs_d4": 0
+}

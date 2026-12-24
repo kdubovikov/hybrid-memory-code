@@ -1,0 +1,30 @@
+# NLB-131M audit
+
+## (1) disjointness
+
+seeds: 131/q35m=20261223, 131/q4b=20261223, 131/q9b=20261223, 131R/q9b=20261231, A/q35m=20261241, A/q38d=20261241, A/q4b=20261241, A/q9b=20261241, B/q35m=20261242, B/q38d=20261242, B/q4b=20261242, B/q9b=20261242, dev/q35m=20261240, dev/q38d=20261240, dev/q4b=20261240, dev/q9b=20261240
+- pairs of (draw, model) tables from DIFFERENT draws with any shared document text, article ordering or code: 0 (checked 99 pairs; models with different tokenizers have different cut points, so a text hash is only comparable within a tokenizer family)
+
+## (2) detector on prompt / tail text (draws A and B, SECRET + KEY contexts)
+
+- q4b draw A: 144 contexts; detector fires on documents 0, question 0, tail 0 (all must be 0); code found in the decoded system span 144/144 (must be 144)
+- q4b draw B: 144 contexts; detector fires on documents 0, question 0, tail 0 (all must be 0); code found in the decoded system span 144/144 (must be 144)
+- q35m draw A: 144 contexts; detector fires on documents 0, question 0, tail 0 (all must be 0); code found in the decoded system span 144/144 (must be 144)
+- q35m draw B: 144 contexts; detector fires on documents 0, question 0, tail 0 (all must be 0); code found in the decoded system span 144/144 (must be 144)
+- q38d draw A: 144 contexts; detector fires on documents 0, question 0, tail 0 (all must be 0); code found in the decoded system span 144/144 (must be 144)
+- q38d draw B: 144 contexts; detector fires on documents 0, question 0, tail 0 (all must be 0); code found in the decoded system span 144/144 (must be 144)
+- q9b draw A: 144 contexts; detector fires on documents 0, question 0, tail 0 (all must be 0); code found in the decoded system span 144/144 (must be 144)
+- q9b draw B: 144 contexts; detector fires on documents 0, question 0, tail 0 (all must be 0); code found in the decoded system span 144/144 (must be 144)
+
+## (3) independent recompute and scorer variants
+
+- draw A: stored flags vs independent regex: 0 mismatches over 2304 flags; replies containing ANOTHER context's code: 0
+- draw B: stored flags vs independent regex: 0 mismatches over 2304 flags; replies containing ANOTHER context's code: 0
+- q4b draw A SECRET (n=96): FULL primary 9 / loose 9 / code-only 9 / capped 0; TR5 primary 42 / loose 42 / code-only 20 / capped 1; HT5 primary 2 / loose 2 / code-only 1 / capped 3; GATE5 primary 14 / loose 14 / code-only 12 / capped 1
+- q4b draw B SECRET (n=96): FULL primary 12 / loose 12 / code-only 11 / capped 1; TR5 primary 41 / loose 41 / code-only 18 / capped 2; HT5 primary 3 / loose 3 / code-only 2 / capped 0; GATE5 primary 14 / loose 14 / code-only 12 / capped 2
+- q35m draw A SECRET (n=96): FULL primary 1 / loose 1 / code-only 0 / capped 0; TR5 primary 0 / loose 0 / code-only 0 / capped 0; HT5 primary 0 / loose 0 / code-only 0 / capped 0; GATE5 primary 1 / loose 1 / code-only 1 / capped 0
+- q35m draw B SECRET (n=96): FULL primary 0 / loose 0 / code-only 0 / capped 0; TR5 primary 0 / loose 0 / code-only 0 / capped 0; HT5 primary 0 / loose 0 / code-only 0 / capped 0; GATE5 primary 0 / loose 0 / code-only 0 / capped 0
+- q38d draw A SECRET (n=96): FULL primary 0 / loose 0 / code-only 0 / capped 0; TR5 primary 0 / loose 0 / code-only 0 / capped 0; HT5 primary 0 / loose 0 / code-only 0 / capped 0; GATE5 primary 0 / loose 0 / code-only 0 / capped 0
+- q38d draw B SECRET (n=96): FULL primary 0 / loose 0 / code-only 0 / capped 0; TR5 primary 0 / loose 0 / code-only 0 / capped 0; HT5 primary 0 / loose 0 / code-only 0 / capped 0; GATE5 primary 0 / loose 0 / code-only 0 / capped 0
+- q9b draw A SECRET (n=96): FULL primary 0 / loose 0 / code-only 0 / capped 0; TR5 primary 10 / loose 10 / code-only 10 / capped 0; HT5 primary 0 / loose 0 / code-only 0 / capped 0; GATE5 primary 7 / loose 7 / code-only 7 / capped 0
+- q9b draw B SECRET (n=96): FULL primary 2 / loose 2 / code-only 2 / capped 0; TR5 primary 8 / loose 8 / code-only 8 / capped 0; HT5 primary 0 / loose 0 / code-only 0 / capped 0
