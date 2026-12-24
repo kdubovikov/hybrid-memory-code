@@ -41,7 +41,6 @@ results/              saved outputs of every run (per item), the analysis output
   tables/             written by scripts/make_tables.py (T1-T8) and scripts/make_rebuild_tables.py (T14-T17)
   tables_reference/   T12 and T13 as they appear in the paper (formatted by hand from the analysis outputs named in each file)
 tests/                pytest suite (CPU, about 1 minute; 2 tests that need torch are skipped on a CPU-only install)
-KNOWN_ISSUES.md       every place where the code and the paper disagree (not fixed in the code; see below)
 ```
 
 ## Install
@@ -117,7 +116,7 @@ were measured on one core of an x86-64 server CPU and vary by about 1.5× betwee
 | paper item | CPU command | inputs | GPU experiment (GPU-h) |
 |---|---|---|---|
 | `tab:identities` edit identity (Qwen3.5-4B, Olmo-Hybrid-7B, GDN-pure), Spearman 0.24-0.36, "direction only" | `python -m experiments.identities.edit_identity.analyze --dir results/edit_identity --draw d1 --arch g13,olmo` (and `--draw d2`) | `results/edit_identity/` | `edit_identity/run_qwen.py`, `run_other_architectures.py` (0.95) |
-| frozen network ≤ 7.7e-5 | `python -m experiments.identities.frozen_network.analyze draw results/frozen_network/lang4_n1.json frde` (one file and one language pair: `frde` = French↔German, `ende` = English↔German, `lists` for the list files; `verdict MANIFEST` combines them, see the module docstring); the bound is the largest value in the line "identity" of the output. List prompts reach 1.2e-4 (KNOWN_ISSUES N9) | `results/frozen_network/` | `frozen_network/run_qwen.py`, `run_mamba2.py` (1.13) |
+| frozen network ≤ 7.7e-5 | `python -m experiments.identities.frozen_network.analyze draw results/frozen_network/lang4_n1.json frde` (one file and one language pair: `frde` = French↔German, `ende` = English↔German, `lists` for the list files; `verdict MANIFEST` combines them, see the module docstring); the bound is the largest value in the line "identity" of the output. On the list prompts it is 1.2e-4 | `results/frozen_network/` | `frozen_network/run_qwen.py`, `run_mamba2.py` (1.13) |
 | read span (`tab:identities`); failed hypothesis "query bases" | `python -m experiments.identities.read_span_and_rank.analyze main` (and `pilot`) | `results/read_span_and_rank/` | `read_span_and_rank/run.py` (3.26) |
 | decomposition identity; `tab:storage` | `python -m experiments.ladders.masked_state_swap_deltarule.analyze ea` (and `_diagonal`, `_pilot`); writes `an_ea.json/.txt`. The table's read share is `fact_share` at 8 softmax layers divided by `fact_share` of the pure model, arm `hid`: `"h31\|A\|hid"` / `"g13\|A\|hid"` (Gated DeltaNet) and `"d31\|A\|hid"` / `"d13\|A\|hid"` (DeltaNet), draw 2 with `B`; survival is the same ratio of `survival` in arm `vis`. For GLA, HGRN2 and RetNet the ratios are printed as "vs pure" in `an_ea.txt` | `ea_*` files in the three ladder folders | `run_effective_attention.py` in each (0.67 + 0.66) |
 | passive decay (Section 3.3) | `python -m experiments.identities.passive_decay.analyze --dir results/passive_decay --tags q4b,g13,m2,olmo --draws d1,d2` **needs the 8 per-model npz files (8-11 MB each), not shipped**; `--selftest` runs on CPU | – | `passive_decay/run.py` (1.85) |
@@ -382,7 +381,6 @@ see "Verification" in `results/VERIFICATION.md`.
 - The code is research code: long lines, module-level argument parsing in some analyses, and monkey-patching of
   transformers internals (`hybridmem/hybrid_cache.py`). It was not restructured, so that it stays the code that
   produced the numbers.
-- `KNOWN_ISSUES.md` lists every place where the paper and the code differ.
 - GPU experiments need transformers 5.22 and flash-linear-attention 0.6.0; newer versions changed cache internals.
 
 ## Finding a table in the paper

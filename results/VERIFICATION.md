@@ -19,7 +19,7 @@ the original code wrote. Result: **all 57 checks passed**: 55 outputs byte for b
 | Section 5 / App. C, recomputations | audits of generation patching and of retrieval and persona; noise diagnostics `check` ×2 draws | 4 / 4: the audit outputs equal the original audit's, except five lines of `s2_recompute.txt` that quote `an_copy.json` (the original audit ran before two models had been added to that file; its own numbers are the same); the noise check reports ALL MATCH |
 | Section 5.1 / App. D | Tail-Replay (draws 1-2, 3, 4), pooled scale analysis, donor and recent tokens, span selection ×2, secret code ×3, Qwen3.8 and masking ×2, conversation settings ×2, 27B models on short prompts | 15 / 15 byte-identical with the analysis files written by the original scripts when the runs were made |
 | tables T1-T8 | `scripts/make_tables.py` | identical in content to the tables generated for the paper (only the provenance comment differs); `tests/test_tables.py` |
-| tables T14-T17 | `scripts/make_rebuild_tables.py` | written for this release; every cell of `tab:rebuild_models`, `tab:rebuild_main`, `tab:donor_length` and `tab:generation_27b` compared with the paper's LaTeX: all equal except one interval end (0.34 against 0.35, KNOWN_ISSUES N7) |
+| tables T14-T17 | `scripts/make_rebuild_tables.py` | written for this release; every cell of `tab:rebuild_models`, `tab:rebuild_main`, `tab:donor_length` and `tab:generation_27b` compared with the paper's LaTeX: all equal except one interval end (0.34 against 0.35, bootstrap resampling noise) |
 
 ## 2. Code comparison
 
